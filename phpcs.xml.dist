@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Coding standards for the custom code. Run: vendor/bin/phpcs -->
+<ruleset name="maroc_olympique">
+  <description>Drupal and DrupalPractice standards for custom code.</description>
+  <file>web/modules/custom</file>
+  <file>web/themes/custom</file>
+  <!-- JavaScript is linted with ESLint in Drupal, not phpcs. -->
+  <arg name="extensions" value="php,module,inc,install,test,profile,theme,info,yml,css"/>
+  <arg name="colors"/>
+  <arg value="sp"/>
+  <rule ref="Drupal"/>
+  <rule ref="DrupalPractice"/>
+</ruleset>

@@ -1,0 +1,796 @@
+result_id,title,athlete_id,edition_id,sport_id,event,rank,medal,source
+1960-ete-K9848-athletics-men-s-10-000-metres,"Rhadi Ben Abdesselam — Athletics Men's 10,000 metres (1960)",K9848,1960-ete,athletics,"Athletics Men's 10,000 metres",,,kaggle
+1960-ete-K32064-athletics-men-s-100-metres,Embark Bouchaib El-Maachi — Athletics Men's 100 metres (1960),K32064,1960-ete,athletics,Athletics Men's 100 metres,,,kaggle
+1960-ete-K32064-athletics-men-s-200-metres,Embark Bouchaib El-Maachi — Athletics Men's 200 metres (1960),K32064,1960-ete,athletics,Athletics Men's 200 metres,,,kaggle
+1960-ete-K65913-athletics-men-s-3-000-metres-steeplechase,"Mohamed Lahcen — Athletics Men's 3,000 metres Steeplechase (1960)",K65913,1960-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+1960-ete-K135276-athletics-men-s-400-metres-hurdles,Mohamed Zouaki Ben Tahar — Athletics Men's 400 metres Hurdles (1960),K135276,1960-ete,athletics,Athletics Men's 400 metres Hurdles,,,kaggle
+1960-ete-K104342-athletics-men-s-5-000-metres,"Mohamed Sad — Athletics Men's 5,000 metres (1960)",K104342,1960-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+1960-ete-K67443-athletics-men-s-800-metres,Ahmed Lazreg — Athletics Men's 800 metres (1960),K67443,1960-ete,athletics,Athletics Men's 800 metres,,,kaggle
+1960-ete-K105683-athletics-men-s-marathon,Allah Saoudi — Athletics Men's Marathon (1960),K105683,1960-ete,athletics,Athletics Men's Marathon,,,kaggle
+1960-ete-K9849-athletics-men-s-marathon,Bakir Ben Aissa — Athletics Men's Marathon (1960),K9849,1960-ete,athletics,Athletics Men's Marathon,,,kaggle
+1960-ete-K9848-athletics-men-s-marathon,Rhadi Ben Abdesselam — Athletics Men's Marathon (1960),K9848,1960-ete,athletics,Athletics Men's Marathon,,silver,kaggle
+1960-ete-K13905-boxing-men-s-bantamweight,Ahmed Bouazza — Boxing Men's Bantamweight (1960),K13905,1960-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+1960-ete-K46492-boxing-men-s-featherweight,Mohamed Hassane — Boxing Men's Featherweight (1960),K46492,1960-ete,boxing,Boxing Men's Featherweight,,,kaggle
+1960-ete-K9592-boxing-men-s-flyweight,Abdel Kader Belghiti — Boxing Men's Flyweight (1960),K9592,1960-ete,boxing,Boxing Men's Flyweight,,,kaggle
+1960-ete-K13910-boxing-men-s-light-welterweight,Mohamed Boubekeur — Boxing Men's Light-Welterweight (1960),K13910,1960-ete,boxing,Boxing Men's Light-Welterweight,,,kaggle
+1960-ete-K38350-boxing-men-s-lightweight,Abdel Kader Gangani — Boxing Men's Lightweight (1960),K38350,1960-ete,boxing,Boxing Men's Lightweight,,,kaggle
+1960-ete-K9902-boxing-men-s-middleweight,Moustafa Ben Lahbib — Boxing Men's Middleweight (1960),K9902,1960-ete,boxing,Boxing Men's Middleweight,,,kaggle
+1960-ete-K5837-boxing-men-s-welterweight,Mohamed Atmani — Boxing Men's Welterweight (1960),K5837,1960-ete,boxing,Boxing Men's Welterweight,,,kaggle
+1960-ete-K65936-cycling-men-s-100-kilometres-team-time-trial,Abdallah Lahoucine — Cycling Men's 100 kilometres Team Time Trial (1960),K65936,1960-ete,cycling,Cycling Men's 100 kilometres Team Time Trial,,,kaggle
+1960-ete-K89048-cycling-men-s-100-kilometres-team-time-trial,Ahmed Omar — Cycling Men's 100 kilometres Team Time Trial (1960),K89048,1960-ete,cycling,Cycling Men's 100 kilometres Team Time Trial,,,kaggle
+1960-ete-K31889-cycling-men-s-100-kilometres-team-time-trial,Mohamed Ben Mohamed El Gourch — Cycling Men's 100 kilometres Team Time Trial (1960),K31889,1960-ete,cycling,Cycling Men's 100 kilometres Team Time Trial,,,kaggle
+1960-ete-K65723-cycling-men-s-100-kilometres-team-time-trial,Mohamed Gandoura Lacheb — Cycling Men's 100 kilometres Team Time Trial (1960),K65723,1960-ete,cycling,Cycling Men's 100 kilometres Team Time Trial,,,kaggle
+1960-ete-K65936-cycling-men-s-road-race-individual,"Abdallah Lahoucine — Cycling Men's Road Race, Individual (1960)",K65936,1960-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+1960-ete-K89048-cycling-men-s-road-race-individual,"Ahmed Omar — Cycling Men's Road Race, Individual (1960)",K89048,1960-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+1960-ete-K31889-cycling-men-s-road-race-individual,"Mohamed Ben Mohamed El Gourch — Cycling Men's Road Race, Individual (1960)",K31889,1960-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+1960-ete-K65723-cycling-men-s-road-race-individual,"Mohamed Gandoura Lacheb — Cycling Men's Road Race, Individual (1960)",K65723,1960-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+1960-ete-K31969-fencing-men-s-foil-individual,"Abderraouf El-Fassy — Fencing Men's Foil, Individual (1960)",K31969,1960-ete,fencing,"Fencing Men's Foil, Individual",,,kaggle
+1960-ete-K31999-fencing-men-s-foil-individual,"Charles El-Gressy — Fencing Men's Foil, Individual (1960)",K31999,1960-ete,fencing,"Fencing Men's Foil, Individual",,,kaggle
+1960-ete-K9892-fencing-men-s-foil-individual,"Mohamed Ben Joullon — Fencing Men's Foil, Individual (1960)",K9892,1960-ete,fencing,"Fencing Men's Foil, Individual",,,kaggle
+1960-ete-K45954-fencing-men-s-foil-team,"Abbes Harchi — Fencing Men's Foil, Team (1960)",K45954,1960-ete,fencing,"Fencing Men's Foil, Team",,,kaggle
+1960-ete-K108130-fencing-men-s-foil-team,"Abderrahman Sebti — Fencing Men's Foil, Team (1960)",K108130,1960-ete,fencing,"Fencing Men's Foil, Team",,,kaggle
+1960-ete-K31969-fencing-men-s-foil-team,"Abderraouf El-Fassy — Fencing Men's Foil, Team (1960)",K31969,1960-ete,fencing,"Fencing Men's Foil, Team",,,kaggle
+1960-ete-K31999-fencing-men-s-foil-team,"Charles El-Gressy — Fencing Men's Foil, Team (1960)",K31999,1960-ete,fencing,"Fencing Men's Foil, Team",,,kaggle
+1960-ete-K9881-fencing-men-s-foil-team,"Jacques Ben Gualid — Fencing Men's Foil, Team (1960)",K9881,1960-ete,fencing,"Fencing Men's Foil, Team",,,kaggle
+1960-ete-K9892-fencing-men-s-foil-team,"Mohamed Ben Joullon — Fencing Men's Foil, Team (1960)",K9892,1960-ete,fencing,"Fencing Men's Foil, Team",,,kaggle
+1960-ete-K108130-fencing-men-s-sabre-individual,"Abderrahman Sebti — Fencing Men's Sabre, Individual (1960)",K108130,1960-ete,fencing,"Fencing Men's Sabre, Individual",,,kaggle
+1960-ete-K9881-fencing-men-s-sabre-individual,"Jacques Ben Gualid — Fencing Men's Sabre, Individual (1960)",K9881,1960-ete,fencing,"Fencing Men's Sabre, Individual",,,kaggle
+1960-ete-K9892-fencing-men-s-sabre-individual,"Mohamed Ben Joullon — Fencing Men's Sabre, Individual (1960)",K9892,1960-ete,fencing,"Fencing Men's Sabre, Individual",,,kaggle
+1960-ete-K108130-fencing-men-s-sabre-team,"Abderrahman Sebti — Fencing Men's Sabre, Team (1960)",K108130,1960-ete,fencing,"Fencing Men's Sabre, Team",,,kaggle
+1960-ete-K31969-fencing-men-s-sabre-team,"Abderraouf El-Fassy — Fencing Men's Sabre, Team (1960)",K31969,1960-ete,fencing,"Fencing Men's Sabre, Team",,,kaggle
+1960-ete-K9881-fencing-men-s-sabre-team,"Jacques Ben Gualid — Fencing Men's Sabre, Team (1960)",K9881,1960-ete,fencing,"Fencing Men's Sabre, Team",,,kaggle
+1960-ete-K9892-fencing-men-s-sabre-team,"Mohamed Ben Joullon — Fencing Men's Sabre, Team (1960)",K9892,1960-ete,fencing,"Fencing Men's Sabre, Team",,,kaggle
+1960-ete-K45954-fencing-men-s-epee-individual,"Abbes Harchi — Fencing Men's epee, Individual (1960)",K45954,1960-ete,fencing,"Fencing Men's epee, Individual",,,kaggle
+1960-ete-K108130-fencing-men-s-epee-individual,"Abderrahman Sebti — Fencing Men's epee, Individual (1960)",K108130,1960-ete,fencing,"Fencing Men's epee, Individual",,,kaggle
+1960-ete-K31999-fencing-men-s-epee-individual,"Charles El-Gressy — Fencing Men's epee, Individual (1960)",K31999,1960-ete,fencing,"Fencing Men's epee, Individual",,,kaggle
+1960-ete-K45954-fencing-men-s-epee-team,"Abbes Harchi — Fencing Men's epee, Team (1960)",K45954,1960-ete,fencing,"Fencing Men's epee, Team",,,kaggle
+1960-ete-K108130-fencing-men-s-epee-team,"Abderrahman Sebti — Fencing Men's epee, Team (1960)",K108130,1960-ete,fencing,"Fencing Men's epee, Team",,,kaggle
+1960-ete-K31969-fencing-men-s-epee-team,"Abderraouf El-Fassy — Fencing Men's epee, Team (1960)",K31969,1960-ete,fencing,"Fencing Men's epee, Team",,,kaggle
+1960-ete-K10109-fencing-men-s-epee-team,"Charles Bnitah — Fencing Men's epee, Team (1960)",K10109,1960-ete,fencing,"Fencing Men's epee, Team",,,kaggle
+1960-ete-K9892-fencing-men-s-epee-team,"Mohamed Ben Joullon — Fencing Men's epee, Team (1960)",K9892,1960-ete,fencing,"Fencing Men's epee, Team",,,kaggle
+1960-ete-K99601-gymnastics-men-s-floor-exercise,Abdesselem Regragui — Gymnastics Men's Floor Exercise (1960),K99601,1960-ete,gymnastics,Gymnastics Men's Floor Exercise,,,kaggle
+1960-ete-K34572-gymnastics-men-s-floor-exercise,Ahmed Fellat — Gymnastics Men's Floor Exercise (1960),K34572,1960-ete,gymnastics,Gymnastics Men's Floor Exercise,,,kaggle
+1960-ete-K118472-gymnastics-men-s-floor-exercise,Darif Tanjaoui — Gymnastics Men's Floor Exercise (1960),K118472,1960-ete,gymnastics,Gymnastics Men's Floor Exercise,,,kaggle
+1960-ete-K82811-gymnastics-men-s-floor-exercise,Miloud M'Sellek — Gymnastics Men's Floor Exercise (1960),K82811,1960-ete,gymnastics,Gymnastics Men's Floor Exercise,,,kaggle
+1960-ete-K108405-gymnastics-men-s-floor-exercise,Mohamed Sekkat — Gymnastics Men's Floor Exercise (1960),K108405,1960-ete,gymnastics,Gymnastics Men's Floor Exercise,,,kaggle
+1960-ete-K99601-gymnastics-men-s-horizontal-bar,Abdesselem Regragui — Gymnastics Men's Horizontal Bar (1960),K99601,1960-ete,gymnastics,Gymnastics Men's Horizontal Bar,,,kaggle
+1960-ete-K34572-gymnastics-men-s-horizontal-bar,Ahmed Fellat — Gymnastics Men's Horizontal Bar (1960),K34572,1960-ete,gymnastics,Gymnastics Men's Horizontal Bar,,,kaggle
+1960-ete-K118472-gymnastics-men-s-horizontal-bar,Darif Tanjaoui — Gymnastics Men's Horizontal Bar (1960),K118472,1960-ete,gymnastics,Gymnastics Men's Horizontal Bar,,,kaggle
+1960-ete-K61230-gymnastics-men-s-horizontal-bar,Kacem Klifa — Gymnastics Men's Horizontal Bar (1960),K61230,1960-ete,gymnastics,Gymnastics Men's Horizontal Bar,,,kaggle
+1960-ete-K82811-gymnastics-men-s-horizontal-bar,Miloud M'Sellek — Gymnastics Men's Horizontal Bar (1960),K82811,1960-ete,gymnastics,Gymnastics Men's Horizontal Bar,,,kaggle
+1960-ete-K108405-gymnastics-men-s-horizontal-bar,Mohamed Sekkat — Gymnastics Men's Horizontal Bar (1960),K108405,1960-ete,gymnastics,Gymnastics Men's Horizontal Bar,,,kaggle
+1960-ete-K99601-gymnastics-men-s-horse-vault,Abdesselem Regragui — Gymnastics Men's Horse Vault (1960),K99601,1960-ete,gymnastics,Gymnastics Men's Horse Vault,,,kaggle
+1960-ete-K34572-gymnastics-men-s-horse-vault,Ahmed Fellat — Gymnastics Men's Horse Vault (1960),K34572,1960-ete,gymnastics,Gymnastics Men's Horse Vault,,,kaggle
+1960-ete-K118472-gymnastics-men-s-horse-vault,Darif Tanjaoui — Gymnastics Men's Horse Vault (1960),K118472,1960-ete,gymnastics,Gymnastics Men's Horse Vault,,,kaggle
+1960-ete-K82811-gymnastics-men-s-horse-vault,Miloud M'Sellek — Gymnastics Men's Horse Vault (1960),K82811,1960-ete,gymnastics,Gymnastics Men's Horse Vault,,,kaggle
+1960-ete-K108405-gymnastics-men-s-horse-vault,Mohamed Sekkat — Gymnastics Men's Horse Vault (1960),K108405,1960-ete,gymnastics,Gymnastics Men's Horse Vault,,,kaggle
+1960-ete-K99601-gymnastics-men-s-individual-all-around,Abdesselem Regragui — Gymnastics Men's Individual All-Around (1960),K99601,1960-ete,gymnastics,Gymnastics Men's Individual All-Around,,,kaggle
+1960-ete-K34572-gymnastics-men-s-individual-all-around,Ahmed Fellat — Gymnastics Men's Individual All-Around (1960),K34572,1960-ete,gymnastics,Gymnastics Men's Individual All-Around,,,kaggle
+1960-ete-K118472-gymnastics-men-s-individual-all-around,Darif Tanjaoui — Gymnastics Men's Individual All-Around (1960),K118472,1960-ete,gymnastics,Gymnastics Men's Individual All-Around,,,kaggle
+1960-ete-K61230-gymnastics-men-s-individual-all-around,Kacem Klifa — Gymnastics Men's Individual All-Around (1960),K61230,1960-ete,gymnastics,Gymnastics Men's Individual All-Around,,,kaggle
+1960-ete-K82811-gymnastics-men-s-individual-all-around,Miloud M'Sellek — Gymnastics Men's Individual All-Around (1960),K82811,1960-ete,gymnastics,Gymnastics Men's Individual All-Around,,,kaggle
+1960-ete-K108405-gymnastics-men-s-individual-all-around,Mohamed Sekkat — Gymnastics Men's Individual All-Around (1960),K108405,1960-ete,gymnastics,Gymnastics Men's Individual All-Around,,,kaggle
+1960-ete-K99601-gymnastics-men-s-parallel-bars,Abdesselem Regragui — Gymnastics Men's Parallel Bars (1960),K99601,1960-ete,gymnastics,Gymnastics Men's Parallel Bars,,,kaggle
+1960-ete-K34572-gymnastics-men-s-parallel-bars,Ahmed Fellat — Gymnastics Men's Parallel Bars (1960),K34572,1960-ete,gymnastics,Gymnastics Men's Parallel Bars,,,kaggle
+1960-ete-K118472-gymnastics-men-s-parallel-bars,Darif Tanjaoui — Gymnastics Men's Parallel Bars (1960),K118472,1960-ete,gymnastics,Gymnastics Men's Parallel Bars,,,kaggle
+1960-ete-K61230-gymnastics-men-s-parallel-bars,Kacem Klifa — Gymnastics Men's Parallel Bars (1960),K61230,1960-ete,gymnastics,Gymnastics Men's Parallel Bars,,,kaggle
+1960-ete-K82811-gymnastics-men-s-parallel-bars,Miloud M'Sellek — Gymnastics Men's Parallel Bars (1960),K82811,1960-ete,gymnastics,Gymnastics Men's Parallel Bars,,,kaggle
+1960-ete-K108405-gymnastics-men-s-parallel-bars,Mohamed Sekkat — Gymnastics Men's Parallel Bars (1960),K108405,1960-ete,gymnastics,Gymnastics Men's Parallel Bars,,,kaggle
+1960-ete-K99601-gymnastics-men-s-pommelled-horse,Abdesselem Regragui — Gymnastics Men's Pommelled Horse (1960),K99601,1960-ete,gymnastics,Gymnastics Men's Pommelled Horse,,,kaggle
+1960-ete-K34572-gymnastics-men-s-pommelled-horse,Ahmed Fellat — Gymnastics Men's Pommelled Horse (1960),K34572,1960-ete,gymnastics,Gymnastics Men's Pommelled Horse,,,kaggle
+1960-ete-K118472-gymnastics-men-s-pommelled-horse,Darif Tanjaoui — Gymnastics Men's Pommelled Horse (1960),K118472,1960-ete,gymnastics,Gymnastics Men's Pommelled Horse,,,kaggle
+1960-ete-K82811-gymnastics-men-s-pommelled-horse,Miloud M'Sellek — Gymnastics Men's Pommelled Horse (1960),K82811,1960-ete,gymnastics,Gymnastics Men's Pommelled Horse,,,kaggle
+1960-ete-K108405-gymnastics-men-s-pommelled-horse,Mohamed Sekkat — Gymnastics Men's Pommelled Horse (1960),K108405,1960-ete,gymnastics,Gymnastics Men's Pommelled Horse,,,kaggle
+1960-ete-K99601-gymnastics-men-s-rings,Abdesselem Regragui — Gymnastics Men's Rings (1960),K99601,1960-ete,gymnastics,Gymnastics Men's Rings,,,kaggle
+1960-ete-K34572-gymnastics-men-s-rings,Ahmed Fellat — Gymnastics Men's Rings (1960),K34572,1960-ete,gymnastics,Gymnastics Men's Rings,,,kaggle
+1960-ete-K118472-gymnastics-men-s-rings,Darif Tanjaoui — Gymnastics Men's Rings (1960),K118472,1960-ete,gymnastics,Gymnastics Men's Rings,,,kaggle
+1960-ete-K82811-gymnastics-men-s-rings,Miloud M'Sellek — Gymnastics Men's Rings (1960),K82811,1960-ete,gymnastics,Gymnastics Men's Rings,,,kaggle
+1960-ete-K108405-gymnastics-men-s-rings,Mohamed Sekkat — Gymnastics Men's Rings (1960),K108405,1960-ete,gymnastics,Gymnastics Men's Rings,,,kaggle
+1960-ete-K99601-gymnastics-men-s-team-all-around,Abdesselem Regragui — Gymnastics Men's Team All-Around (1960),K99601,1960-ete,gymnastics,Gymnastics Men's Team All-Around,,,kaggle
+1960-ete-K34572-gymnastics-men-s-team-all-around,Ahmed Fellat — Gymnastics Men's Team All-Around (1960),K34572,1960-ete,gymnastics,Gymnastics Men's Team All-Around,,,kaggle
+1960-ete-K118472-gymnastics-men-s-team-all-around,Darif Tanjaoui — Gymnastics Men's Team All-Around (1960),K118472,1960-ete,gymnastics,Gymnastics Men's Team All-Around,,,kaggle
+1960-ete-K61230-gymnastics-men-s-team-all-around,Kacem Klifa — Gymnastics Men's Team All-Around (1960),K61230,1960-ete,gymnastics,Gymnastics Men's Team All-Around,,,kaggle
+1960-ete-K82811-gymnastics-men-s-team-all-around,Miloud M'Sellek — Gymnastics Men's Team All-Around (1960),K82811,1960-ete,gymnastics,Gymnastics Men's Team All-Around,,,kaggle
+1960-ete-K108405-gymnastics-men-s-team-all-around,Mohamed Sekkat — Gymnastics Men's Team All-Around (1960),K108405,1960-ete,gymnastics,Gymnastics Men's Team All-Around,,,kaggle
+1960-ete-K9869-modern-pentathlon-men-s-individual,Mohamed Ben Checkroun — Modern Pentathlon Men's Individual (1960),K9869,1960-ete,modern-pentathlon,Modern Pentathlon Men's Individual,,,kaggle
+1960-ete-K32087-modern-pentathlon-men-s-individual,Naji El-Mekki — Modern Pentathlon Men's Individual (1960),K32087,1960-ete,modern-pentathlon,Modern Pentathlon Men's Individual,,,kaggle
+1960-ete-K44589-sailing-mixed-one-person-dinghy,El-Moustafa Haddad — Sailing Mixed One Person Dinghy (1960),K44589,1960-ete,sailing,Sailing Mixed One Person Dinghy,,,kaggle
+1960-ete-K32087-shooting-men-s-free-pistol-50-metres,"Naji El-Mekki — Shooting Men's Free Pistol, 50 metres (1960)",K32087,1960-ete,shooting,"Shooting Men's Free Pistol, 50 metres",,,kaggle
+1960-ete-K32087-shooting-men-s-rapid-fire-pistol-25-metres,"Naji El-Mekki — Shooting Men's Rapid-Fire Pistol, 25 metres (1960)",K32087,1960-ete,shooting,"Shooting Men's Rapid-Fire Pistol, 25 metres",,,kaggle
+1960-ete-K134379-shooting-men-s-small-bore-rifle-prone-50-metres,"Bouchaib Zeroual — Shooting Men's Small-Bore Rifle, Prone, 50 metres (1960)",K134379,1960-ete,shooting,"Shooting Men's Small-Bore Rifle, Prone, 50 metres",,,kaggle
+1960-ete-K9866-shooting-men-s-small-bore-rifle-prone-50-metres,"Mohamed Ben Boujemaa — Shooting Men's Small-Bore Rifle, Prone, 50 metres (1960)",K9866,1960-ete,shooting,"Shooting Men's Small-Bore Rifle, Prone, 50 metres",,,kaggle
+1960-ete-K65930-shooting-men-s-small-bore-rifle-three-positions-50-metres,"Abdesselem Lahmidi — Shooting Men's Small-Bore Rifle, Three Positions, 50 metres (1960)",K65930,1960-ete,shooting,"Shooting Men's Small-Bore Rifle, Three Positions, 50 metres",,,kaggle
+1960-ete-K134379-shooting-men-s-small-bore-rifle-three-positions-50-metres,"Bouchaib Zeroual — Shooting Men's Small-Bore Rifle, Three Positions, 50 metres (1960)",K134379,1960-ete,shooting,"Shooting Men's Small-Bore Rifle, Three Positions, 50 metres",,,kaggle
+1960-ete-K9894-weightlifting-men-s-light-heavyweight,Abdel Kader Ben Kamel — Weightlifting Men's Light-Heavyweight (1960),K9894,1960-ete,weightlifting,Weightlifting Men's Light-Heavyweight,,,kaggle
+1960-ete-K118960-weightlifting-men-s-lightweight,Abderrahim Tazi — Weightlifting Men's Lightweight (1960),K118960,1960-ete,weightlifting,Weightlifting Men's Lightweight,,,kaggle
+1960-ete-K80034-weightlifting-men-s-middleweight,Mohamed Miloud — Weightlifting Men's Middleweight (1960),K80034,1960-ete,weightlifting,Weightlifting Men's Middleweight,,,kaggle
+1960-ete-K988-weightlifting-men-s-middleweight,Mustapha Adnane — Weightlifting Men's Middleweight (1960),K988,1960-ete,weightlifting,Weightlifting Men's Middleweight,,,kaggle
+1960-ete-K9851-wrestling-men-s-bantamweight-greco-roman,"Michel Ben Akoun — Wrestling Men's Bantamweight, Greco-Roman (1960)",K9851,1960-ete,wrestling,"Wrestling Men's Bantamweight, Greco-Roman",,,kaggle
+1960-ete-K73515-wrestling-men-s-featherweight-greco-roman,"Driss Rahal Mahassine — Wrestling Men's Featherweight, Greco-Roman (1960)",K73515,1960-ete,wrestling,"Wrestling Men's Featherweight, Greco-Roman",,,kaggle
+1960-ete-K9907-wrestling-men-s-lightweight-greco-roman,"Mohamed Moukrim Ben Mansour — Wrestling Men's Lightweight, Greco-Roman (1960)",K9907,1960-ete,wrestling,"Wrestling Men's Lightweight, Greco-Roman",,,kaggle
+1960-ete-K44599-wrestling-men-s-middleweight-greco-roman,"Hammou Haddaoui Khadir — Wrestling Men's Middleweight, Greco-Roman (1960)",K44599,1960-ete,wrestling,"Wrestling Men's Middleweight, Greco-Roman",,,kaggle
+1960-ete-K6347-wrestling-men-s-welterweight-greco-roman,"Sam Azoulay — Wrestling Men's Welterweight, Greco-Roman (1960)",K6347,1960-ete,wrestling,"Wrestling Men's Welterweight, Greco-Roman",,,kaggle
+1964-ete-K32064-athletics-men-s-100-metres,Embark Bouchaib El-Maachi — Athletics Men's 100 metres (1964),K32064,1964-ete,athletics,Athletics Men's 100 metres,,,kaggle
+1964-ete-K32064-athletics-men-s-200-metres,Embark Bouchaib El-Maachi — Athletics Men's 200 metres (1964),K32064,1964-ete,athletics,Athletics Men's 200 metres,,,kaggle
+1964-ete-K31990-athletics-men-s-3-000-metres-steeplechase,"Ben Assou El-Ghazi — Athletics Men's 3,000 metres Steeplechase (1964)",K31990,1964-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+1964-ete-K9849-athletics-men-s-marathon,Bakir Ben Aissa — Athletics Men's Marathon (1964),K9849,1964-ete,athletics,Athletics Men's Marathon,,,kaggle
+1964-ete-K1695-athletics-men-s-shot-put,Lahcen Samsam Akka — Athletics Men's Shot Put (1964),K1695,1964-ete,athletics,Athletics Men's Shot Put,,,kaggle
+1964-ete-K9878-boxing-men-s-light-welterweight,Fatah Ben Farj — Boxing Men's Light-Welterweight (1964),K9878,1964-ete,boxing,Boxing Men's Light-Welterweight,,,kaggle
+1964-ete-K1329-boxing-men-s-middleweight,Lahcen Ahidous — Boxing Men's Middleweight (1964),K1329,1964-ete,boxing,Boxing Men's Middleweight,,,kaggle
+1964-ete-K32075-football-men-s-football,Abdel Ghani El-Mansouri — Football Men's Football (1964),K32075,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K80879-football-men-s-football,Abdel Kader Mohamed — Football Men's Football (1964),K80879,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K81863-football-men-s-football,Abdel Kader Morchid — Football Men's Football (1964),K81863,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K82583-football-men-s-football,Abdel Kader Moukhtatif — Football Men's Football (1964),K82583,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K86173-football-men-s-football,Abderrazak Nijam — Football Men's Football (1964),K86173,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K9875-football-men-s-football,Ali Ben Dayan — Football Men's Football (1964),K9875,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K13893-football-men-s-football,Ali Bouachra — Football Men's Football (1964),K13893,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K9895-football-men-s-football,Allal Ben Kassou — Football Men's Football (1964),K9895,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K9925-football-men-s-football,Amar Ben Siffedine — Football Men's Football (1964),K9925,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K7438-football-men-s-football,Driss Bamoos — Football Men's Football (1964),K7438,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K66117-football-men-s-football,Mohamed Lamari — Football Men's Football (1964),K66117,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K33753-football-men-s-football,Mustapha Fahim — Football Men's Football (1964),K33753,1964-ete,football,Football Men's Football,,,kaggle
+1964-ete-K988-weightlifting-men-s-light-heavyweight,Mustapha Adnane — Weightlifting Men's Light-Heavyweight (1964),K988,1964-ete,weightlifting,Weightlifting Men's Light-Heavyweight,,,kaggle
+1964-ete-K118960-weightlifting-men-s-middleweight,Abderrahim Tazi — Weightlifting Men's Middleweight (1964),K118960,1964-ete,weightlifting,Weightlifting Men's Middleweight,,,kaggle
+1968-ete-K44606-athletics-men-s-1-500-metres,"Jaddor Hamadi Ben Haddou — Athletics Men's 1,500 metres (1968)",K44606,1968-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1968-ete-K32085-athletics-men-s-100-metres,Hassan El-Mech — Athletics Men's 100 metres (1968),K32085,1968-ete,athletics,Athletics Men's 100 metres,,,kaggle
+1968-ete-K90099-athletics-men-s-3-000-metres-steeplechase,"Larbi Oukada — Athletics Men's 3,000 metres Steeplechase (1968)",K90099,1968-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+1968-ete-K40034-athletics-men-s-400-metres,Omar Ghizlat — Athletics Men's 400 metres (1968),K40034,1968-ete,athletics,Athletics Men's 400 metres,,,kaggle
+1968-ete-K9523-basketball-men-s-basketball,Abdel Jabbar Bel Gnaoui — Basketball Men's Basketball (1968),K9523,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K80069-basketball-men-s-basketball,Abdel Wahed Ben Siamar Mimun — Basketball Men's Basketball (1968),K80069,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K108107-basketball-men-s-basketball,Abderrahmane Sebbar — Basketball Men's Basketball (1968),K108107,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K65879-basketball-men-s-basketball,Abderraouf Laghrissi — Basketball Men's Basketball (1968),K65879,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K9521-basketball-men-s-basketball,Allal Bel Caid — Basketball Men's Basketball (1968),K9521,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K28726-basketball-men-s-basketball,Farouk Al-Dioury — Basketball Men's Basketball (1968),K28726,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K13906-basketball-men-s-basketball,Fathallah Bouazzaoui — Basketball Men's Basketball (1968),K13906,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K32194-basketball-men-s-basketball,Khalil El-Yamani — Basketball Men's Basketball (1968),K32194,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K2257-basketball-men-s-basketball,Mohammed Al-Alaoui — Basketball Men's Basketball (1968),K2257,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K106374-basketball-men-s-basketball,Moukhtar Sayed — Basketball Men's Basketball (1968),K106374,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K100368-basketball-men-s-basketball,Moulay Ahmed Riadh — Basketball Men's Basketball (1968),K100368,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K20508-basketball-men-s-basketball,Noureddine Cherradi — Basketball Men's Basketball (1968),K20508,1968-ete,basketball,Basketball Men's Basketball,,,kaggle
+1968-ete-K113457-boxing-men-s-featherweight,Mohamed Sourour — Boxing Men's Featherweight (1968),K113457,1968-ete,boxing,Boxing Men's Featherweight,,,kaggle
+1968-ete-K48639-boxing-men-s-flyweight,Boujemaa Hilmann — Boxing Men's Flyweight (1968),K48639,1968-ete,boxing,Boxing Men's Flyweight,,,kaggle
+1968-ete-K6330-boxing-men-s-light-flyweight,Tahar Aziz — Boxing Men's Light-Flyweight (1968),K6330,1968-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+1968-ete-K1329-boxing-men-s-middleweight,Lahcen Ahidous — Boxing Men's Middleweight (1968),K1329,1968-ete,boxing,Boxing Men's Middleweight,,,kaggle
+1968-ete-K13919-boxing-men-s-welterweight,Mohamed Bouchara — Boxing Men's Welterweight (1968),K13919,1968-ete,boxing,Boxing Men's Welterweight,,,kaggle
+1968-ete-K57689-wrestling-men-s-bantamweight-greco-roman,"Khalifa Karouane — Wrestling Men's Bantamweight, Greco-Roman (1968)",K57689,1968-ete,wrestling,"Wrestling Men's Bantamweight, Greco-Roman",,,kaggle
+1968-ete-K73515-wrestling-men-s-featherweight-greco-roman,"Driss Rahal Mahassine — Wrestling Men's Featherweight, Greco-Roman (1968)",K73515,1968-ete,wrestling,"Wrestling Men's Featherweight, Greco-Roman",,,kaggle
+1968-ete-K57672-wrestling-men-s-flyweight-greco-roman,"Mohamed Karmous — Wrestling Men's Flyweight, Greco-Roman (1968)",K57672,1968-ete,wrestling,"Wrestling Men's Flyweight, Greco-Roman",,,kaggle
+1968-ete-K9907-wrestling-men-s-lightweight-greco-roman,"Mohamed Moukrim Ben Mansour — Wrestling Men's Lightweight, Greco-Roman (1968)",K9907,1968-ete,wrestling,"Wrestling Men's Lightweight, Greco-Roman",,,kaggle
+1968-hiver-K65926-alpine-skiing-men-s-giant-slalom,Hassan Lahmaoui — Alpine Skiing Men's Giant Slalom (1968),K65926,1968-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1968-hiver-K90096-alpine-skiing-men-s-giant-slalom,Mimoun Ouitot — Alpine Skiing Men's Giant Slalom (1968),K90096,1968-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1968-hiver-K4656-alpine-skiing-men-s-giant-slalom,Mohamed Aomar — Alpine Skiing Men's Giant Slalom (1968),K4656,1968-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1968-hiver-K50263-alpine-skiing-men-s-giant-slalom,Said Housni — Alpine Skiing Men's Giant Slalom (1968),K50263,1968-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1968-hiver-K65926-alpine-skiing-men-s-slalom,Hassan Lahmaoui — Alpine Skiing Men's Slalom (1968),K65926,1968-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1968-hiver-K82579-alpine-skiing-men-s-slalom,Mehdi Mouidi — Alpine Skiing Men's Slalom (1968),K82579,1968-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1968-hiver-K4656-alpine-skiing-men-s-slalom,Mohamed Aomar — Alpine Skiing Men's Slalom (1968),K4656,1968-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1968-hiver-K50263-alpine-skiing-men-s-slalom,Said Housni — Alpine Skiing Men's Slalom (1968),K50263,1968-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1972-ete-K73829-athletics-men-s-1-500-metres,"Mohamed Al-Makdouf Layachi — Athletics Men's 1,500 metres (1972)",K73829,1972-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1972-ete-K21103-athletics-men-s-200-metres,Omar Chokhmane — Athletics Men's 200 metres (1972),K21103,1972-ete,athletics,Athletics Men's 200 metres,,,kaggle
+1972-ete-K13913-athletics-men-s-4-x-400-metres-relay,Mohamed Bouboud — Athletics Men's 4 x 400 metres Relay (1972),K13913,1972-ete,athletics,Athletics Men's 4 x 400 metres Relay,,,kaggle
+1972-ete-K21103-athletics-men-s-4-x-400-metres-relay,Omar Chokhmane — Athletics Men's 4 x 400 metres Relay (1972),K21103,1972-ete,athletics,Athletics Men's 4 x 400 metres Relay,,,kaggle
+1972-ete-K40034-athletics-men-s-4-x-400-metres-relay,Omar Ghizlat — Athletics Men's 4 x 400 metres Relay (1972),K40034,1972-ete,athletics,Athletics Men's 4 x 400 metres Relay,,,kaggle
+1972-ete-K35099-athletics-men-s-4-x-400-metres-relay,Salah Fettouh — Athletics Men's 4 x 400 metres Relay (1972),K35099,1972-ete,athletics,Athletics Men's 4 x 400 metres Relay,,,kaggle
+1972-ete-K40034-athletics-men-s-400-metres,Omar Ghizlat — Athletics Men's 400 metres (1972),K40034,1972-ete,athletics,Athletics Men's 400 metres,,,kaggle
+1972-ete-K1695-athletics-men-s-shot-put,Lahcen Samsam Akka — Athletics Men's Shot Put (1972),K1695,1972-ete,athletics,Athletics Men's Shot Put,,,kaggle
+1972-ete-K31965-athletics-women-s-100-metres,Fatima El-Faquir — Athletics Women's 100 metres (1972),K31965,1972-ete,athletics,Athletics Women's 100 metres,,,kaggle
+1972-ete-K31965-athletics-women-s-200-metres,Fatima El-Faquir — Athletics Women's 200 metres (1972),K31965,1972-ete,athletics,Athletics Women's 200 metres,,,kaggle
+1972-ete-K44619-athletics-women-s-800-metres,Malika Hadky — Athletics Women's 800 metres (1972),K44619,1972-ete,athletics,Athletics Women's 800 metres,,,kaggle
+1972-ete-K73408-boxing-men-s-featherweight,Lahcen Maghfour — Boxing Men's Featherweight (1972),K73408,1972-ete,boxing,Boxing Men's Featherweight,,,kaggle
+1972-ete-K90048-boxing-men-s-flyweight,Ali Ouabbou — Boxing Men's Flyweight (1972),K90048,1972-ete,boxing,Boxing Men's Flyweight,,,kaggle
+1972-ete-K113457-boxing-men-s-lightweight,Mohamed Sourour — Boxing Men's Lightweight (1972),K113457,1972-ete,boxing,Boxing Men's Lightweight,,,kaggle
+1972-ete-K133709-football-men-s-football,Abdel Ali Zahraoui — Football Men's Football (1972),K133709,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K53296-football-men-s-football,Abdel Fattah Jafri — Football Men's Football (1972),K53296,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K44625-football-men-s-football,Abdel Majid Hadry — Football Men's Football (1972),K44625,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K66261-football-men-s-football,Abdellah Lamrani — Football Men's Football (1972),K66261,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K118961-football-men-s-football,Abdullah Tazi — Football Men's Football (1972),K118961,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K9530-football-men-s-football,Ahmed Bel Korchi — Football Men's Football (1972),K9530,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K34021-football-men-s-football,Ahmed Faras — Football Men's Football (1972),K34021,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K84242-football-men-s-football,Ahmed Najah — Football Men's Football (1972),K84242,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K9899-football-men-s-football,Boujamaa Ben Khrief — Football Men's Football (1972),K9899,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K82577-football-men-s-football,Ghazouani Mouhoub — Football Men's Football (1972),K82577,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K31935-football-men-s-football,Khalifa El-Bakhti — Football Men's Football (1972),K31935,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K51730-football-men-s-football,Larbi Ihardane — Football Men's Football (1972),K51730,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K135283-football-men-s-football,Mohamed Abdel Rahman Tati Zouita — Football Men's Football (1972),K135283,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K46917-football-men-s-football,Mohamed Al-Hazzaz — Football Men's Football (1972),K46917,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K31970-football-men-s-football,Mohamed El-Filali — Football Men's Football (1972),K31970,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K78995-football-men-s-football,Mohamed Merzaq — Football Men's Football (1972),K78995,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K132153-football-men-s-football,Moustafa Yaghcha — Football Men's Football (1972),K132153,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K32197-football-men-s-football,Mustapha El-Zaghrari — Football Men's Football (1972),K32197,1972-ete,football,Football Men's Football,,,kaggle
+1972-ete-K9896-judo-men-s-heavyweight,Tijini Ben Kassou — Judo Men's Heavyweight (1972),K9896,1972-ete,judo,Judo Men's Heavyweight,,,kaggle
+1972-ete-K9595-judo-men-s-lightweight,Moustafa Belhmira — Judo Men's Lightweight (1972),K9595,1972-ete,judo,Judo Men's Lightweight,,,kaggle
+1972-ete-K111954-judo-men-s-middleweight,Boubker Slimani — Judo Men's Middleweight (1972),K111954,1972-ete,judo,Judo Men's Middleweight,,,kaggle
+1972-ete-K9896-judo-men-s-open-class,Tijini Ben Kassou — Judo Men's Open Class (1972),K9896,1972-ete,judo,Judo Men's Open Class,,,kaggle
+1972-ete-K65728-wrestling-men-s-bantamweight-greco-roman,"Ali Lachkar — Wrestling Men's Bantamweight, Greco-Roman (1972)",K65728,1972-ete,wrestling,"Wrestling Men's Bantamweight, Greco-Roman",,,kaggle
+1972-ete-K57672-wrestling-men-s-flyweight-greco-roman,"Mohamed Karmous — Wrestling Men's Flyweight, Greco-Roman (1972)",K57672,1972-ete,wrestling,"Wrestling Men's Flyweight, Greco-Roman",,,kaggle
+1972-ete-K6814-wrestling-men-s-lightweight-greco-roman,"Mohamed Bahamou — Wrestling Men's Lightweight, Greco-Roman (1972)",K6814,1972-ete,wrestling,"Wrestling Men's Lightweight, Greco-Roman",,,kaggle
+1976-ete-K98429-boxing-men-s-bantamweight,Mohamed Rais — Boxing Men's Bantamweight (1976),K98429,1976-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+1976-ete-K134049-boxing-men-s-flyweight,Mbarek Zarrougui — Boxing Men's Flyweight (1976),K134049,1976-ete,boxing,Boxing Men's Flyweight,,,kaggle
+1976-ete-K84255-boxing-men-s-light-flyweight,Abderrahim Najm — Boxing Men's Light-Flyweight (1976),K84255,1976-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+1976-ete-K34227-boxing-men-s-light-heavyweight,Abdel Latif Fatihi — Boxing Men's Light-Heavyweight (1976),K34227,1976-ete,boxing,Boxing Men's Light-Heavyweight,,,kaggle
+1976-ete-K105682-boxing-men-s-middleweight,Mohamed Saoud — Boxing Men's Middleweight (1976),K105682,1976-ete,boxing,Boxing Men's Middleweight,,,kaggle
+1976-ete-K65728-wrestling-men-s-bantamweight-greco-roman,"Ali Lachkar — Wrestling Men's Bantamweight, Greco-Roman (1976)",K65728,1976-ete,wrestling,"Wrestling Men's Bantamweight, Greco-Roman",,,kaggle
+1976-ete-K57672-wrestling-men-s-flyweight-greco-roman,"Mohamed Karmous — Wrestling Men's Flyweight, Greco-Roman (1976)",K57672,1976-ete,wrestling,"Wrestling Men's Flyweight, Greco-Roman",,,kaggle
+1976-ete-K6814-wrestling-men-s-lightweight-greco-roman,"Mohamed Bahamou — Wrestling Men's Lightweight, Greco-Roman (1976)",K6814,1976-ete,wrestling,"Wrestling Men's Lightweight, Greco-Roman",,,kaggle
+1976-ete-K121452-wrestling-men-s-welterweight-greco-roman,"Brahim Toughza — Wrestling Men's Welterweight, Greco-Roman (1976)",K121452,1976-ete,wrestling,"Wrestling Men's Welterweight, Greco-Roman",,,kaggle
+1984-ete-K65912-athletics-men-s-1-500-metres,"Faouzi Lahbi — Athletics Men's 1,500 metres (1984)",K65912,1984-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1984-ete-K4667-athletics-men-s-5-000-metres,"Sad Aouita — Athletics Men's 5,000 metres (1984)",K4667,1984-ete,athletics,"Athletics Men's 5,000 metres",,gold,kaggle
+1984-ete-K65912-athletics-men-s-800-metres,Faouzi Lahbi — Athletics Men's 800 metres (1984),K65912,1984-ete,athletics,Athletics Men's 800 metres,,,kaggle
+1984-ete-K32098-athletics-women-s-400-metres-hurdles,Nawal El-Moutawakel (-Bennis) — Athletics Women's 400 metres Hurdles (1984),K32098,1984-ete,athletics,Athletics Women's 400 metres Hurdles,,gold,kaggle
+1984-ete-K80659-boxing-men-s-light-flyweight,Al-Mahjoub M'jirih — Boxing Men's Light-Flyweight (1984),K80659,1984-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+1984-ete-K120228-boxing-men-s-light-middleweight,Abdellah Tibazi — Boxing Men's Light-Middleweight (1984),K120228,1984-ete,boxing,Boxing Men's Light-Middleweight,,,kaggle
+1984-ete-K65927-boxing-men-s-light-welterweight,Hassan Lahmar — Boxing Men's Light-Welterweight (1984),K65927,1984-ete,boxing,Boxing Men's Light-Welterweight,,,kaggle
+1984-ete-K33701-boxing-men-s-lightweight,Mustapha Fadli — Boxing Men's Lightweight (1984),K33701,1984-ete,boxing,Boxing Men's Lightweight,,,kaggle
+1984-ete-K100304-cycling-men-s-road-race-individual,"Ahmed Rhail — Cycling Men's Road Race, Individual (1984)",K100304,1984-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+1984-ete-K9865-cycling-men-s-road-race-individual,"Brahim Ben Bouilla — Cycling Men's Road Race, Individual (1984)",K9865,1984-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+1984-ete-K1073-cycling-men-s-road-race-individual,"Mustapha Afandi — Cycling Men's Road Race, Individual (1984)",K1073,1984-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+1984-ete-K84254-cycling-men-s-road-race-individual,"Mustapha Najjari — Cycling Men's Road Race, Individual (1984)",K84254,1984-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+1984-ete-K29203-football-men-s-football,Abdel Majid Al-Dolmy — Football Men's Football (1984),K29203,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K66263-football-men-s-football,Abdel Majid Lamris — Football Men's Football (1984),K66263,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K31994-football-men-s-football,Abdel Salem El-Ghrissi — Football Men's Football (1984),K31994,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K33586-football-men-s-football,Badou Ezaki — Football Men's Football (1984),K33586,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K82682-football-men-s-football,Driss Mouttaqui — Football Men's Football (1984),K82682,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K53678-football-men-s-football,Hamid Janina — Football Men's Football (1984),K53678,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K45585-football-men-s-football,Hassan Hanini — Football Men's Football (1984),K45585,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K31946-football-men-s-football,Khalid El-Bied — Football Men's Football (1984),K31946,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K120416-football-men-s-football,Khalid Mohamed Timoumi — Football Men's Football (1984),K120416,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K90051-football-men-s-football,Lahcen Ouadani — Football Men's Football (1984),K90051,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K31947-football-men-s-football,Moustafa El-Biyaz — Football Men's Football (1984),K31947,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K32003-football-men-s-football,Mustapha El-Hadaoui — Football Men's Football (1984),K32003,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K78967-football-men-s-football,Mustapha Merry — Football Men's Football (1984),K78967,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K14213-football-men-s-football,Noureddine Bouyahiaoui — Football Men's Football (1984),K14213,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K24827-football-men-s-football,Saad Dahan — Football Men's Football (1984),K24827,1984-ete,football,Football Men's Football,,,kaggle
+1984-ete-K111951-judo-men-s-extra-lightweight,Abdel Hamid Slimani — Judo Men's Extra-Lightweight (1984),K111951,1984-ete,judo,Judo Men's Extra-Lightweight,,,kaggle
+1984-ete-K72765-judo-men-s-half-middleweight,Mohamed Maach — Judo Men's Half-Middleweight (1984),K72765,1984-ete,judo,Judo Men's Half-Middleweight,,,kaggle
+1984-ete-K29656-judo-men-s-middleweight,Hamza Doublali — Judo Men's Middleweight (1984),K29656,1984-ete,judo,Judo Men's Middleweight,,,kaggle
+1984-ete-K65728-wrestling-men-s-bantamweight-greco-roman,"Ali Lachkar — Wrestling Men's Bantamweight, Greco-Roman (1984)",K65728,1984-ete,wrestling,"Wrestling Men's Bantamweight, Greco-Roman",,,kaggle
+1984-ete-K71114-wrestling-men-s-featherweight-greco-roman,"Brahim Loksairi — Wrestling Men's Featherweight, Greco-Roman (1984)",K71114,1984-ete,wrestling,"Wrestling Men's Featherweight, Greco-Roman",,,kaggle
+1984-ete-K31916-wrestling-men-s-light-flyweight-greco-roman,"Abdel Malek El-Aouad — Wrestling Men's Light-Flyweight, Greco-Roman (1984)",K31916,1984-ete,wrestling,"Wrestling Men's Light-Flyweight, Greco-Roman",,,kaggle
+1984-ete-K113393-wrestling-men-s-lightweight-greco-roman,"Sad Souaken — Wrestling Men's Lightweight, Greco-Roman (1984)",K113393,1984-ete,wrestling,"Wrestling Men's Lightweight, Greco-Roman",,,kaggle
+1984-ete-K117812-wrestling-men-s-welterweight-greco-roman,"Abdel Aziz Tahir — Wrestling Men's Welterweight, Greco-Roman (1984)",K117812,1984-ete,wrestling,"Wrestling Men's Welterweight, Greco-Roman",,,kaggle
+1984-hiver-K90049-alpine-skiing-men-s-giant-slalom,Ahmad Ouachit — Alpine Skiing Men's Giant Slalom (1984),K90049,1984-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1984-hiver-K1524-alpine-skiing-men-s-giant-slalom,Ahmed Ait Moulay — Alpine Skiing Men's Giant Slalom (1984),K1524,1984-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1984-hiver-K1528-alpine-skiing-men-s-giant-slalom,Brahim Ait Sibrahim — Alpine Skiing Men's Giant Slalom (1984),K1528,1984-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1984-hiver-K90097-alpine-skiing-men-s-giant-slalom,Hamid Oujebbad — Alpine Skiing Men's Giant Slalom (1984),K90097,1984-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1984-hiver-K90049-alpine-skiing-men-s-slalom,Ahmad Ouachit — Alpine Skiing Men's Slalom (1984),K90049,1984-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1984-hiver-K1524-alpine-skiing-men-s-slalom,Ahmed Ait Moulay — Alpine Skiing Men's Slalom (1984),K1524,1984-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1984-hiver-K1528-alpine-skiing-men-s-slalom,Brahim Ait Sibrahim — Alpine Skiing Men's Slalom (1984),K1528,1984-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1988-ete-K81305-athletics-men-s-1-500-metres,"Abdel Majid Moncef — Athletics Men's 1,500 metres (1988)",K81305,1988-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1988-ete-K65717-athletics-men-s-1-500-metres,"Moustafa Lachaal — Athletics Men's 1,500 metres (1988)",K65717,1988-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1988-ete-K4667-athletics-men-s-1-500-metres,"Sad Aouita — Athletics Men's 1,500 metres (1988)",K4667,1988-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1988-ete-K14172-athletics-men-s-10-000-metres,"Moulay Brahim Boutayeb — Athletics Men's 10,000 metres (1988)",K14172,1988-ete,athletics,"Athletics Men's 10,000 metres",,gold,kaggle
+1988-ete-K104304-athletics-men-s-3-000-metres-steeplechase,"Abdel Aziz Sahre — Athletics Men's 3,000 metres Steeplechase (1988)",K104304,1988-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+1988-ete-K65912-athletics-men-s-800-metres,Faouzi Lahbi — Athletics Men's 800 metres (1988),K65912,1988-ete,athletics,Athletics Men's 800 metres,,,kaggle
+1988-ete-K4667-athletics-men-s-800-metres,Sad Aouita — Athletics Men's 800 metres (1988),K4667,1988-ete,athletics,Athletics Men's 800 metres,,bronze,kaggle
+1988-ete-K32111-athletics-men-s-marathon,Moustafa El-Nechchadi — Athletics Men's Marathon (1988),K32111,1988-ete,athletics,Athletics Men's Marathon,,,kaggle
+1988-ete-K112641-athletics-men-s-marathon,Noureddine Sobhi — Athletics Men's Marathon (1988),K112641,1988-ete,athletics,Athletics Men's Marathon,,,kaggle
+1988-ete-K4663-athletics-women-s-1-500-metres,"Fatima Aouam — Athletics Women's 1,500 metres (1988)",K4663,1988-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+1988-ete-K25345-athletics-women-s-10-000-metres,"El-Hassania Darami — Athletics Women's 10,000 metres (1988)",K25345,1988-ete,athletics,"Athletics Women's 10,000 metres",,,kaggle
+1988-ete-K90121-athletics-women-s-100-metres,Mryem Oumezdi — Athletics Women's 100 metres (1988),K90121,1988-ete,athletics,Athletics Women's 100 metres,,,kaggle
+1988-ete-K4663-athletics-women-s-3-000-metres,"Fatima Aouam — Athletics Women's 3,000 metres (1988)",K4663,1988-ete,athletics,"Athletics Women's 3,000 metres",,,kaggle
+1988-ete-K674-boxing-men-s-bantamweight,Mohamed Abdelhak Achik — Boxing Men's Bantamweight (1988),K674,1988-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+1988-ete-K673-boxing-men-s-featherweight,Abdel Hak Achik — Boxing Men's Featherweight (1988),K673,1988-ete,boxing,Boxing Men's Featherweight,,bronze,kaggle
+1988-ete-K82584-boxing-men-s-flyweight,Aissa Moukrim — Boxing Men's Flyweight (1988),K82584,1988-ete,boxing,Boxing Men's Flyweight,,,kaggle
+1988-ete-K80659-boxing-men-s-light-flyweight,Al-Mahjoub M'jirih — Boxing Men's Light-Flyweight (1988),K80659,1988-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+1988-ete-K98339-boxing-men-s-light-welterweight,Khalid Rahilou — Boxing Men's Light-Welterweight (1988),K98339,1988-ete,boxing,Boxing Men's Light-Welterweight,,,kaggle
+1988-ete-K75144-boxing-men-s-lightweight,Kamal Marjouane — Boxing Men's Lightweight (1988),K75144,1988-ete,boxing,Boxing Men's Lightweight,,,kaggle
+1988-ete-K118526-boxing-men-s-welterweight,Abdellah Taouane — Boxing Men's Welterweight (1988),K118526,1988-ete,boxing,Boxing Men's Welterweight,,,kaggle
+1988-ete-K7710-judo-men-s-half-heavyweight,Ahmed Barbach — Judo Men's Half-Heavyweight (1988),K7710,1988-ete,judo,Judo Men's Half-Heavyweight,,,kaggle
+1988-ete-K32073-judo-men-s-half-lightweight,Driss El-Mamoun — Judo Men's Half-Lightweight (1988),K32073,1988-ete,judo,Judo Men's Half-Lightweight,,,kaggle
+1988-ete-K65914-judo-men-s-heavyweight,Abderrahim Lahcinia — Judo Men's Heavyweight (1988),K65914,1988-ete,judo,Judo Men's Heavyweight,,,kaggle
+1988-ete-K72764-judo-men-s-lightweight,Abdelhak Maach — Judo Men's Lightweight (1988),K72764,1988-ete,judo,Judo Men's Lightweight,,,kaggle
+1988-ete-K13898-wrestling-men-s-bantamweight-greco-roman,"Kacem Bouallouche — Wrestling Men's Bantamweight, Greco-Roman (1988)",K13898,1988-ete,wrestling,"Wrestling Men's Bantamweight, Greco-Roman",,,kaggle
+1988-ete-K71114-wrestling-men-s-featherweight-greco-roman,"Brahim Loksairi — Wrestling Men's Featherweight, Greco-Roman (1988)",K71114,1988-ete,wrestling,"Wrestling Men's Featherweight, Greco-Roman",,,kaggle
+1988-ete-K83972-wrestling-men-s-flyweight-greco-roman,"Abderrahman Naanaa — Wrestling Men's Flyweight, Greco-Roman (1988)",K83972,1988-ete,wrestling,"Wrestling Men's Flyweight, Greco-Roman",,,kaggle
+1988-ete-K113393-wrestling-men-s-lightweight-greco-roman,"Sad Souaken — Wrestling Men's Lightweight, Greco-Roman (1988)",K113393,1988-ete,wrestling,"Wrestling Men's Lightweight, Greco-Roman",,,kaggle
+1988-ete-K117812-wrestling-men-s-welterweight-greco-roman,"Abdel Aziz Tahir — Wrestling Men's Welterweight, Greco-Roman (1988)",K117812,1988-ete,wrestling,"Wrestling Men's Welterweight, Greco-Roman",,,kaggle
+1988-hiver-K90049-alpine-skiing-men-s-giant-slalom,Ahmad Ouachit — Alpine Skiing Men's Giant Slalom (1988),K90049,1988-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1988-hiver-K1524-alpine-skiing-men-s-giant-slalom,Ahmed Ait Moulay — Alpine Skiing Men's Giant Slalom (1988),K1524,1988-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1988-hiver-K50264-alpine-skiing-men-s-giant-slalom,Lotfi Housnialaoui — Alpine Skiing Men's Giant Slalom (1988),K50264,1988-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1988-hiver-K90049-alpine-skiing-men-s-slalom,Ahmad Ouachit — Alpine Skiing Men's Slalom (1988),K90049,1988-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1988-hiver-K1524-alpine-skiing-men-s-slalom,Ahmed Ait Moulay — Alpine Skiing Men's Slalom (1988),K1524,1988-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1988-hiver-K50264-alpine-skiing-men-s-slalom,Lotfi Housnialaoui — Alpine Skiing Men's Slalom (1988),K50264,1988-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1992-ete-K31940-athletics-men-s-1-500-metres,"Rachid El-Basir — Athletics Men's 1,500 metres (1992)",K31940,1992-ete,athletics,"Athletics Men's 1,500 metres",,silver,kaggle
+1992-ete-K14173-athletics-men-s-10-000-metres,"Hammou Boutayeb — Athletics Men's 10,000 metres (1992)",K14173,1992-ete,athletics,"Athletics Men's 10,000 metres",,,kaggle
+1992-ete-K111568-athletics-men-s-10-000-metres,"Khalid Skah — Athletics Men's 10,000 metres (1992)",K111568,1992-ete,athletics,"Athletics Men's 10,000 metres",,gold,kaggle
+1992-ete-K59236-athletics-men-s-3-000-metres-steeplechase,"El-Arbi Khattabi — Athletics Men's 3,000 metres Steeplechase (1992)",K59236,1992-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+1992-ete-K57820-athletics-men-s-4-x-400-metres-relay,Abdel Ali Kasbane — Athletics Men's 4 x 400 metres Relay (1992),K57820,1992-ete,athletics,Athletics Men's 4 x 400 metres Relay,,,kaggle
+1992-ete-K43560-athletics-men-s-4-x-400-metres-relay,Abdel Ghani Guriguer — Athletics Men's 4 x 400 metres Relay (1992),K43560,1992-ete,athletics,Athletics Men's 4 x 400 metres Relay,,,kaggle
+1992-ete-K9527-athletics-men-s-4-x-400-metres-relay,Bouchaib Bel Kad — Athletics Men's 4 x 400 metres Relay (1992),K9527,1992-ete,athletics,Athletics Men's 4 x 400 metres Relay,,,kaggle
+1992-ete-K9935-athletics-men-s-4-x-400-metres-relay,Lahlou Ben Youns — Athletics Men's 4 x 400 metres Relay (1992),K9935,1992-ete,athletics,Athletics Men's 4 x 400 metres Relay,,,kaggle
+1992-ete-K9935-athletics-men-s-400-metres,Lahlou Ben Youns — Athletics Men's 400 metres (1992),K9935,1992-ete,athletics,Athletics Men's 400 metres,,,kaggle
+1992-ete-K52636-athletics-men-s-5-000-metres,"Mohamed Issangar — Athletics Men's 5,000 metres (1992)",K52636,1992-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+1992-ete-K14172-athletics-men-s-5-000-metres,"Moulay Brahim Boutayeb — Athletics Men's 5,000 metres (1992)",K14172,1992-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+1992-ete-K44799-athletics-men-s-800-metres,El-Mahjoub Hada — Athletics Men's 800 metres (1992),K44799,1992-ete,athletics,Athletics Men's 800 metres,,,kaggle
+1992-ete-K97788-athletics-men-s-marathon,Salah Qoqache — Athletics Men's Marathon (1992),K97788,1992-ete,athletics,Athletics Men's Marathon,,,kaggle
+1992-ete-K11335-athletics-women-s-400-metres-hurdles,Nezha Bidouane — Athletics Women's 400 metres Hurdles (1992),K11335,1992-ete,athletics,Athletics Women's 400 metres Hurdles,,,kaggle
+1992-ete-K674-boxing-men-s-bantamweight,Mohamed Abdelhak Achik — Boxing Men's Bantamweight (1992),K674,1992-ete,boxing,Boxing Men's Bantamweight,,bronze,kaggle
+1992-ete-K10583-boxing-men-s-flyweight,Hamid Berhili — Boxing Men's Flyweight (1992),K10583,1992-ete,boxing,Boxing Men's Flyweight,,,kaggle
+1992-ete-K134167-boxing-men-s-light-flyweight,Mohamed Zbir — Boxing Men's Light-Flyweight (1992),K134167,1992-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+1992-ete-K79011-boxing-men-s-light-middleweight,Mohamed Mesbahi — Boxing Men's Light-Middleweight (1992),K79011,1992-ete,boxing,Boxing Men's Light-Middleweight,,,kaggle
+1992-ete-K75144-boxing-men-s-lightweight,Kamal Marjouane — Boxing Men's Lightweight (1992),K75144,1992-ete,boxing,Boxing Men's Lightweight,,,kaggle
+1992-ete-K105800-boxing-men-s-super-heavyweight,Ahmed Sarir — Boxing Men's Super-Heavyweight (1992),K105800,1992-ete,boxing,Boxing Men's Super-Heavyweight,,,kaggle
+1992-ete-K118526-boxing-men-s-welterweight,Abdellah Taouane — Boxing Men's Welterweight (1992),K118526,1992-ete,boxing,Boxing Men's Welterweight,,,kaggle
+1992-ete-K32009-football-men-s-football,Abdel Krim El-Hadrioui — Football Men's Football (1992),K32009,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K6823-football-men-s-football,Ahmed Bahja — Football Men's Football (1992),K6823,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K6320-football-men-s-football,Aziz Azim — Football Men's Football (1992),K6320,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K28898-football-men-s-football,Hicham Dmiai — Football Men's Football (1992),K28898,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K3480-football-men-s-football,Hussain Ammouta — Football Men's Football (1992),K3480,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K98308-football-men-s-football,Khalid Raghib — Football Men's Football (1992),K98308,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K536-football-men-s-football,Lahcen Abrami — Football Men's Football (1992),K536,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K104931-football-men-s-football,Mohamed Aziz Samadi — Football Men's Football (1992),K104931,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K31933-football-men-s-football,Mohamed El-Badrioui — Football Men's Football (1992),K31933,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K6374-football-men-s-football,Mohamed Rashid Azzouzi — Football Men's Football (1992),K6374,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K14006-football-men-s-football,Mouhcine Bouhlal — Football Men's Football (1992),K14006,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K82563-football-men-s-football,Mouloud Moudakkar — Football Men's Football (1992),K82563,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K659-football-men-s-football,Mustapha Achab — Football Men's Football (1992),K659,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K84817-football-men-s-football,Noureddine Al-Naybet — Football Men's Football (1992),K84817,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K102102-football-men-s-football,Sad Rokbi — Football Men's Football (1992),K102102,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K20818-football-men-s-football,Youssef Chippo — Football Men's Football (1992),K20818,1992-ete,football,Football Men's Football,,,kaggle
+1992-ete-K68305-table-tennis-men-s-singles,Abdelhadi Legdali — Table Tennis Men's Singles (1992),K68305,1992-ete,table-tennis,Table Tennis Men's Singles,,,kaggle
+1992-ete-K2235-tennis-men-s-singles,Karim Alami — Tennis Men's Singles (1992),K2235,1992-ete,tennis,Tennis Men's Singles,,,kaggle
+1992-ete-K31927-tennis-men-s-singles,Youns El-Aynaoui — Tennis Men's Singles (1992),K31927,1992-ete,tennis,Tennis Men's Singles,,,kaggle
+1992-ete-K79274-weightlifting-men-s-lightweight,Mohamed Meziane — Weightlifting Men's Lightweight (1992),K79274,1992-ete,weightlifting,Weightlifting Men's Lightweight,,,kaggle
+1992-ete-K83972-wrestling-men-s-bantamweight-greco-roman,"Abderrahman Naanaa — Wrestling Men's Bantamweight, Greco-Roman (1992)",K83972,1992-ete,wrestling,"Wrestling Men's Bantamweight, Greco-Roman",,,kaggle
+1992-ete-K59269-wrestling-men-s-featherweight-greco-roman,"Rachid Khdar — Wrestling Men's Featherweight, Greco-Roman (1992)",K59269,1992-ete,wrestling,"Wrestling Men's Featherweight, Greco-Roman",,,kaggle
+1992-ete-K118448-wrestling-men-s-flyweight-greco-roman,"Sad Tango — Wrestling Men's Flyweight, Greco-Roman (1992)",K118448,1992-ete,wrestling,"Wrestling Men's Flyweight, Greco-Roman",,,kaggle
+1992-ete-K31916-wrestling-men-s-light-flyweight-greco-roman,"Abdel Malek El-Aouad — Wrestling Men's Light-Flyweight, Greco-Roman (1992)",K31916,1992-ete,wrestling,"Wrestling Men's Light-Flyweight, Greco-Roman",,,kaggle
+1992-hiver-K1528-alpine-skiing-men-s-giant-slalom,Brahim Ait Sibrahim — Alpine Skiing Men's Giant Slalom (1992),K1528,1992-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1992-hiver-K73614-alpine-skiing-men-s-giant-slalom,El-Hassan Mahta — Alpine Skiing Men's Giant Slalom (1992),K73614,1992-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1992-hiver-K84232-alpine-skiing-men-s-giant-slalom,Mustapha Jaafar Naitlhou — Alpine Skiing Men's Giant Slalom (1992),K84232,1992-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1992-hiver-K13917-alpine-skiing-men-s-giant-slalom,Noureddine Bouchaal — Alpine Skiing Men's Giant Slalom (1992),K13917,1992-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+1992-hiver-K1528-alpine-skiing-men-s-slalom,Brahim Ait Sibrahim — Alpine Skiing Men's Slalom (1992),K1528,1992-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1992-hiver-K52996-alpine-skiing-men-s-slalom,Brahim Izdag — Alpine Skiing Men's Slalom (1992),K52996,1992-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1992-hiver-K73614-alpine-skiing-men-s-slalom,El-Hassan Mahta — Alpine Skiing Men's Slalom (1992),K73614,1992-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1992-hiver-K28382-alpine-skiing-men-s-slalom,Hicham Diddou — Alpine Skiing Men's Slalom (1992),K28382,1992-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+1992-hiver-K1528-alpine-skiing-men-s-super-g,Brahim Ait Sibrahim — Alpine Skiing Men's Super G (1992),K1528,1992-hiver,alpine-skiing,Alpine Skiing Men's Super G,,,kaggle
+1992-hiver-K51606-alpine-skiing-men-s-super-g,Brahim Id Abdellah — Alpine Skiing Men's Super G (1992),K51606,1992-hiver,alpine-skiing,Alpine Skiing Men's Super G,,,kaggle
+1992-hiver-K52996-alpine-skiing-men-s-super-g,Brahim Izdag — Alpine Skiing Men's Super G (1992),K52996,1992-hiver,alpine-skiing,Alpine Skiing Men's Super G,,,kaggle
+1992-hiver-K73614-alpine-skiing-men-s-super-g,El-Hassan Mahta — Alpine Skiing Men's Super G (1992),K73614,1992-hiver,alpine-skiing,Alpine Skiing Men's Super G,,,kaggle
+1992-hiver-K108131-alpine-skiing-women-s-giant-slalom,Ghalia Sebti — Alpine Skiing Women's Giant Slalom (1992),K108131,1992-hiver,alpine-skiing,Alpine Skiing Women's Giant Slalom,,,kaggle
+1992-hiver-K111887-alpine-skiing-women-s-giant-slalom,Nawal Slaoui — Alpine Skiing Women's Giant Slalom (1992),K111887,1992-hiver,alpine-skiing,Alpine Skiing Women's Giant Slalom,,,kaggle
+1992-hiver-K108131-alpine-skiing-women-s-slalom,Ghalia Sebti — Alpine Skiing Women's Slalom (1992),K108131,1992-hiver,alpine-skiing,Alpine Skiing Women's Slalom,,,kaggle
+1992-hiver-K111887-alpine-skiing-women-s-slalom,Nawal Slaoui — Alpine Skiing Women's Slalom (1992),K111887,1992-hiver,alpine-skiing,Alpine Skiing Women's Slalom,,,kaggle
+1992-hiver-K111887-alpine-skiing-women-s-super-g,Nawal Slaoui — Alpine Skiing Women's Super G (1992),K111887,1992-hiver,alpine-skiing,Alpine Skiing Women's Super G,,,kaggle
+1992-hiver-K20507-cross-country-skiing-men-s-10-kilometres,Faissal Cherradi — Cross Country Skiing Men's 10 kilometres (1992),K20507,1992-hiver,cross-country-skiing,Cross Country Skiing Men's 10 kilometres,,,kaggle
+1992-hiver-K90064-cross-country-skiing-men-s-10-kilometres,Mohamed Oubahim — Cross Country Skiing Men's 10 kilometres (1992),K90064,1992-hiver,cross-country-skiing,Cross Country Skiing Men's 10 kilometres,,,kaggle
+1992-hiver-K121486-cross-country-skiing-men-s-10-kilometres,Mustapha Tourki — Cross Country Skiing Men's 10 kilometres (1992),K121486,1992-hiver,cross-country-skiing,Cross Country Skiing Men's 10 kilometres,,,kaggle
+1992-hiver-K20507-cross-country-skiing-men-s-10-15-kilometres-pursuit,Faissal Cherradi — Cross Country Skiing Men's 10/15 kilometres Pursuit (1992),K20507,1992-hiver,cross-country-skiing,Cross Country Skiing Men's 10/15 kilometres Pursuit,,,kaggle
+1992-hiver-K90064-cross-country-skiing-men-s-10-15-kilometres-pursuit,Mohamed Oubahim — Cross Country Skiing Men's 10/15 kilometres Pursuit (1992),K90064,1992-hiver,cross-country-skiing,Cross Country Skiing Men's 10/15 kilometres Pursuit,,,kaggle
+1992-hiver-K121486-cross-country-skiing-men-s-10-15-kilometres-pursuit,Mustapha Tourki — Cross Country Skiing Men's 10/15 kilometres Pursuit (1992),K121486,1992-hiver,cross-country-skiing,Cross Country Skiing Men's 10/15 kilometres Pursuit,,,kaggle
+1996-ete-K72802-athletics-men-s-1-500-metres,"Driss Maazouzi — Athletics Men's 1,500 metres (1996)",K72802,1996-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1996-ete-K31890-athletics-men-s-1-500-metres,"Hicham El Guerrouj — Athletics Men's 1,500 metres (1996)",K31890,1996-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1996-ete-K31940-athletics-men-s-1-500-metres,"Rachid El-Basir — Athletics Men's 1,500 metres (1996)",K31940,1996-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+1996-ete-K111568-athletics-men-s-10-000-metres,"Khalid Skah — Athletics Men's 10,000 metres (1996)",K111568,1996-ete,athletics,"Athletics Men's 10,000 metres",,,kaggle
+1996-ete-K134380-athletics-men-s-10-000-metres,"Larbi Zroual — Athletics Men's 10,000 metres (1996)",K134380,1996-ete,athletics,"Athletics Men's 10,000 metres",,,kaggle
+1996-ete-K48851-athletics-men-s-10-000-metres,"Salah Hissou — Athletics Men's 10,000 metres (1996)",K48851,1996-ete,athletics,"Athletics Men's 10,000 metres",,bronze,kaggle
+1996-ete-K104304-athletics-men-s-3-000-metres-steeplechase,"Abdel Aziz Sahre — Athletics Men's 3,000 metres Steeplechase (1996)",K104304,1996-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+1996-ete-K14024-athletics-men-s-3-000-metres-steeplechase,"Brahim Boulami — Athletics Men's 3,000 metres Steeplechase (1996)",K14024,1996-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+1996-ete-K13902-athletics-men-s-3-000-metres-steeplechase,"Hicham Bouaouiche — Athletics Men's 3,000 metres Steeplechase (1996)",K13902,1996-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+1996-ete-K65925-athletics-men-s-5-000-metres,"Brahim Lahlafi — Athletics Men's 5,000 metres (1996)",K65925,1996-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+1996-ete-K109056-athletics-men-s-5-000-metres,"Ismal ""Smail"" Sghyr — Athletics Men's 5,000 metres (1996)",K109056,1996-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+1996-ete-K14025-athletics-men-s-5-000-metres,"Khalid Boulami — Athletics Men's 5,000 metres (1996)",K14025,1996-ete,athletics,"Athletics Men's 5,000 metres",,bronze,kaggle
+1996-ete-K9935-athletics-men-s-800-metres,Lahlou Ben Youns — Athletics Men's 800 metres (1996),K9935,1996-ete,athletics,Athletics Men's 800 metres,,,kaggle
+1996-ete-K32094-athletics-men-s-marathon,Abdel Kader El-Mouaziz — Athletics Men's Marathon (1996),K32094,1996-ete,athletics,Athletics Men's Marathon,,,kaggle
+1996-ete-K9917-athletics-men-s-marathon,Abderrahim Ben Redouane — Athletics Men's Marathon (1996),K9917,1996-ete,athletics,Athletics Men's Marathon,,,kaggle
+1996-ete-K33391-athletics-men-s-marathon,Ali Ettounsi — Athletics Men's Marathon (1996),K33391,1996-ete,athletics,Athletics Men's Marathon,,,kaggle
+1996-ete-K90062-athletics-women-s-5-000-metres,"Zohra Ouaziz (-Colombello) — Athletics Women's 5,000 metres (1996)",K90062,1996-ete,athletics,"Athletics Women's 5,000 metres",,,kaggle
+1996-ete-K84051-boxing-men-s-bantamweight,Hicham Nafil — Boxing Men's Bantamweight (1996),K84051,1996-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+1996-ete-K674-boxing-men-s-featherweight,Mohamed Abdelhak Achik — Boxing Men's Featherweight (1996),K674,1996-ete,boxing,Boxing Men's Featherweight,,,kaggle
+1996-ete-K134167-boxing-men-s-flyweight,Mohamed Zbir — Boxing Men's Flyweight (1996),K134167,1996-ete,boxing,Boxing Men's Flyweight,,,kaggle
+1996-ete-K10583-boxing-men-s-light-flyweight,Hamid Berhili — Boxing Men's Light-Flyweight (1996),K10583,1996-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+1996-ete-K79011-boxing-men-s-middleweight,Mohamed Mesbahi — Boxing Men's Middleweight (1996),K79011,1996-ete,boxing,Boxing Men's Middleweight,,,kaggle
+1996-ete-K65944-boxing-men-s-welterweight,Kabil Lahsen — Boxing Men's Welterweight (1996),K65944,1996-ete,boxing,Boxing Men's Welterweight,,,kaggle
+1996-ete-K32123-gymnastics-women-s-balance-beam,Naima El-Rhouati — Gymnastics Women's Balance Beam (1996),K32123,1996-ete,gymnastics,Gymnastics Women's Balance Beam,,,kaggle
+1996-ete-K32123-gymnastics-women-s-floor-exercise,Naima El-Rhouati — Gymnastics Women's Floor Exercise (1996),K32123,1996-ete,gymnastics,Gymnastics Women's Floor Exercise,,,kaggle
+1996-ete-K32123-gymnastics-women-s-horse-vault,Naima El-Rhouati — Gymnastics Women's Horse Vault (1996),K32123,1996-ete,gymnastics,Gymnastics Women's Horse Vault,,,kaggle
+1996-ete-K32123-gymnastics-women-s-individual-all-around,Naima El-Rhouati — Gymnastics Women's Individual All-Around (1996),K32123,1996-ete,gymnastics,Gymnastics Women's Individual All-Around,,,kaggle
+1996-ete-K32123-gymnastics-women-s-uneven-bars,Naima El-Rhouati — Gymnastics Women's Uneven Bars (1996),K32123,1996-ete,gymnastics,Gymnastics Women's Uneven Bars,,,kaggle
+1996-ete-K21146-judo-men-s-extra-lightweight,Abdel Ouahed Idrissi Chorfi — Judo Men's Extra-Lightweight (1996),K21146,1996-ete,judo,Judo Men's Extra-Lightweight,,,kaggle
+1996-ete-K9522-judo-men-s-half-middleweight,Adil Bel Gaid — Judo Men's Half-Middleweight (1996),K9522,1996-ete,judo,Judo Men's Half-Middleweight,,,kaggle
+1996-ete-K56471-judo-men-s-middleweight,Adil Kaaba — Judo Men's Middleweight (1996),K56471,1996-ete,judo,Judo Men's Middleweight,,,kaggle
+1996-ete-K4875-tennis-men-s-singles,Hicham Arazi — Tennis Men's Singles (1996),K4875,1996-ete,tennis,Tennis Men's Singles,,,kaggle
+1996-ete-K16254-weightlifting-men-s-bantamweight,Moustafa Buihamghet — Weightlifting Men's Bantamweight (1996),K16254,1996-ete,weightlifting,Weightlifting Men's Bantamweight,,,kaggle
+1996-ete-K8473-wrestling-men-s-heavyweight-greco-roman,"Mohamed Basri — Wrestling Men's Heavyweight, Greco-Roman (1996)",K8473,1996-ete,wrestling,"Wrestling Men's Heavyweight, Greco-Roman",,,kaggle
+1996-ete-K33254-wrestling-men-s-light-heavyweight-greco-roman,"Abdel Aziz Essafoui — Wrestling Men's Light-Heavyweight, Greco-Roman (1996)",K33254,1996-ete,wrestling,"Wrestling Men's Light-Heavyweight, Greco-Roman",,,kaggle
+1996-ete-K57168-wrestling-men-s-lightweight-greco-roman,"Anwar Kandafil — Wrestling Men's Lightweight, Greco-Roman (1996)",K57168,1996-ete,wrestling,"Wrestling Men's Lightweight, Greco-Roman",,,kaggle
+1996-ete-K9520-wrestling-men-s-super-heavyweight-greco-roman,"Rashid Bel Aziz — Wrestling Men's Super-Heavyweight, Greco-Roman (1996)",K9520,1996-ete,wrestling,"Wrestling Men's Super-Heavyweight, Greco-Roman",,,kaggle
+1996-ete-K59059-wrestling-men-s-welterweight-greco-roman,"Aziz Khalfi — Wrestling Men's Welterweight, Greco-Roman (1996)",K59059,1996-ete,wrestling,"Wrestling Men's Welterweight, Greco-Roman",,,kaggle
+2000-ete-K57308-athletics-men-s-1-500-metres,"Adil El-Kaouch — Athletics Men's 1,500 metres (2000)",K57308,2000-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2000-ete-K31890-athletics-men-s-1-500-metres,"Hicham El Guerrouj — Athletics Men's 1,500 metres (2000)",K31890,2000-ete,athletics,"Athletics Men's 1,500 metres",,silver,kaggle
+2000-ete-K6408-athletics-men-s-1-500-metres,"Youssef Baba — Athletics Men's 1,500 metres (2000)",K6408,2000-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2000-ete-K10594-athletics-men-s-10-000-metres,"Sad Brioui — Athletics Men's 10,000 metres (2000)",K10594,2000-ete,athletics,"Athletics Men's 10,000 metres",,,kaggle
+2000-ete-K33606-athletics-men-s-3-000-metres-steeplechase,"Ali Ezzine — Athletics Men's 3,000 metres Steeplechase (2000)",K33606,2000-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,bronze,kaggle
+2000-ete-K14024-athletics-men-s-3-000-metres-steeplechase,"Brahim Boulami — Athletics Men's 3,000 metres Steeplechase (2000)",K14024,2000-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2000-ete-K59236-athletics-men-s-3-000-metres-steeplechase,"El-Arbi Khattabi — Athletics Men's 3,000 metres Steeplechase (2000)",K59236,2000-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2000-ete-K108065-athletics-men-s-400-metres-hurdles,Mustapha Sdad — Athletics Men's 400 metres Hurdles (2000),K108065,2000-ete,athletics,Athletics Men's 400 metres Hurdles,,,kaggle
+2000-ete-K65925-athletics-men-s-5-000-metres,"Brahim Lahlafi — Athletics Men's 5,000 metres (2000)",K65925,2000-ete,athletics,"Athletics Men's 5,000 metres",,bronze,kaggle
+2000-ete-K32191-athletics-men-s-5-000-metres,"Mohamed Sad El-Wardi — Athletics Men's 5,000 metres (2000)",K32191,2000-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2000-ete-K44799-athletics-men-s-800-metres,El-Mahjoub Hada — Athletics Men's 800 metres (2000),K44799,2000-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2000-ete-K120286-athletics-men-s-800-metres,Khalid Tighazouine — Athletics Men's 800 metres (2000),K120286,2000-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2000-ete-K20119-athletics-men-s-800-metres,Mouhssin Al-Chehibi — Athletics Men's 800 metres (2000),K20119,2000-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2000-ete-K31991-athletics-men-s-long-jump,El-Mehdi El-Ghazouani — Athletics Men's Long Jump (2000),K31991,2000-ete,athletics,Athletics Men's Long Jump,,,kaggle
+2000-ete-K82566-athletics-men-s-long-jump,Youns Moudrik — Athletics Men's Long Jump (2000),K82566,2000-ete,athletics,Athletics Men's Long Jump,,,kaggle
+2000-ete-K32094-athletics-men-s-marathon,Abdel Kader El-Mouaziz — Athletics Men's Marathon (2000),K32094,2000-ete,athletics,Athletics Men's Marathon,,,kaggle
+2000-ete-K31907-athletics-men-s-marathon,Boubker El-Afoui — Athletics Men's Marathon (2000),K31907,2000-ete,athletics,Athletics Men's Marathon,,,kaggle
+2000-ete-K90061-athletics-women-s-1-500-metres,"Seloua Ouaziz — Athletics Women's 1,500 metres (2000)",K90061,2000-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2000-ete-K68320-athletics-women-s-10-000-metres,"Asmae Leghzaoui — Athletics Women's 10,000 metres (2000)",K68320,2000-ete,athletics,"Athletics Women's 10,000 metres",,,kaggle
+2000-ete-K19506-athletics-women-s-10-000-metres,"Bouchra Chaabi — Athletics Women's 10,000 metres (2000)",K19506,2000-ete,athletics,"Athletics Women's 10,000 metres",,,kaggle
+2000-ete-K11335-athletics-women-s-400-metres-hurdles,Nezha Bidouane — Athletics Women's 400 metres Hurdles (2000),K11335,2000-ete,athletics,Athletics Women's 400 metres Hurdles,,bronze,kaggle
+2000-ete-K32040-athletics-women-s-5-000-metres,"Zhor El-Kamch — Athletics Women's 5,000 metres (2000)",K32040,2000-ete,athletics,"Athletics Women's 5,000 metres",,,kaggle
+2000-ete-K1521-athletics-women-s-800-metres,"Amina ""Mina"" At Hammou — Athletics Women's 800 metres (2000)",K1521,2000-ete,athletics,Athletics Women's 800 metres,,,kaggle
+2000-ete-K10098-athletics-women-s-800-metres,Hasna Benhassi — Athletics Women's 800 metres (2000),K10098,2000-ete,athletics,Athletics Women's 800 metres,,,kaggle
+2000-ete-K90066-boxing-men-s-bantamweight,Hassan Oucheikh — Boxing Men's Bantamweight (2000),K90066,2000-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+2000-ete-K118239-boxing-men-s-featherweight,Al-Tahar Al-Tamsamani — Boxing Men's Featherweight (2000),K118239,2000-ete,boxing,Boxing Men's Featherweight,,bronze,kaggle
+2000-ete-K79010-boxing-men-s-flyweight,Hicham Mesbahi — Boxing Men's Flyweight (2000),K79010,2000-ete,boxing,Boxing Men's Flyweight,,,kaggle
+2000-ete-K98323-boxing-men-s-light-heavyweight,Azize Al-Raguig — Boxing Men's Light-Heavyweight (2000),K98323,2000-ete,boxing,Boxing Men's Light-Heavyweight,,,kaggle
+2000-ete-K79011-boxing-men-s-middleweight,Mohamed Mesbahi — Boxing Men's Middleweight (2000),K79011,2000-ete,boxing,Boxing Men's Middleweight,,,kaggle
+2000-ete-K104996-canoeing-men-s-kayak-singles-slalom,"Nizar Samlal — Canoeing Men's Kayak Singles, Slalom (2000)",K104996,2000-ete,canoeing,"Canoeing Men's Kayak Singles, Slalom",,,kaggle
+2000-ete-K32052-football-men-s-football,Abdel Fattah El-Khattari — Football Men's Football (2000),K32052,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K90116-football-men-s-football,Abdelmajid Oulmers — Football Men's Football (2000),K90116,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K20069-football-men-s-football,Adel Al-Chbouki — Football Men's Football (2000),K20069,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K8166-football-men-s-football,Aissam Al-Barroudi — Football Men's Football (2000),K8166,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K102949-football-men-s-football,Akram Al-Roumani — Football Men's Football (2000),K102949,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K32095-football-men-s-football,Bouchaib El-Moubarki — Football Men's Football (2000),K32095,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K90069-football-men-s-football,El-Hussain Ouchla — Football Men's Football (2000),K90069,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K31949-football-men-s-football,Fouzi El-Brazi — Football Men's Football (2000),K31949,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K84682-football-men-s-football,Hamid Nater — Football Men's Football (2000),K84682,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K133725-football-men-s-football,Jawad Al-Zairi — Football Men's Football (2000),K133725,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K9900-football-men-s-football,Kareem Ben Kouar — Football Men's Football (2000),K9900,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K59192-football-men-s-football,Mohamed Kharbouch — Football Men's Football (2000),K59192,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K56525-football-men-s-football,Noureddine Kacemi — Football Men's Football (2000),K56525,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K31921-football-men-s-football,Otmane El-Assas — Football Men's Football (2000),K31921,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K32031-football-men-s-football,Tarik El-Jarmouni — Football Men's Football (2000),K32031,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K104241-football-men-s-football,Youssef Al-Safri — Football Men's Football (2000),K104241,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K486-football-men-s-football,Zakaria Aboub — Football Men's Football (2000),K486,2000-ete,football,Football Men's Football,,,kaggle
+2000-ete-K21146-judo-men-s-extra-lightweight,Abdel Ouahed Idrissi Chorfi — Judo Men's Extra-Lightweight (2000),K21146,2000-ete,judo,Judo Men's Extra-Lightweight,,,kaggle
+2000-ete-K9522-judo-men-s-half-middleweight,Adil Bel Gaid — Judo Men's Half-Middleweight (2000),K9522,2000-ete,judo,Judo Men's Half-Middleweight,,,kaggle
+2000-ete-K102967-sailing-men-s-windsurfer,Rachid Roussafi — Sailing Men's Windsurfer (2000),K102967,2000-ete,sailing,Sailing Men's Windsurfer,,,kaggle
+2000-ete-K59094-swimming-men-s-200-metres-individual-medley,Saad Khalloqi — Swimming Men's 200 metres Individual Medley (2000),K59094,2000-ete,swimming,Swimming Men's 200 metres Individual Medley,,,kaggle
+2000-ete-K108406-taekwondo-men-s-flyweight,Youns Sekkat — Taekwondo Men's Flyweight (2000),K108406,2000-ete,taekwondo,Taekwondo Men's Flyweight,,,kaggle
+2000-ete-K14121-taekwondo-women-s-heavyweight,Mounia Bourguigue — Taekwondo Women's Heavyweight (2000),K14121,2000-ete,taekwondo,Taekwondo Women's Heavyweight,,,kaggle
+2000-ete-K11320-taekwondo-women-s-welterweight,Meriem Bidani — Taekwondo Women's Welterweight (2000),K11320,2000-ete,taekwondo,Taekwondo Women's Welterweight,,,kaggle
+2000-ete-K2235-tennis-men-s-singles,Karim Alami — Tennis Men's Singles (2000),K2235,2000-ete,tennis,Tennis Men's Singles,,,kaggle
+2004-ete-K57308-athletics-men-s-1-500-metres,"Adil El-Kaouch — Athletics Men's 1,500 metres (2004)",K57308,2004-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2004-ete-K31890-athletics-men-s-1-500-metres,"Hicham El Guerrouj — Athletics Men's 1,500 metres (2004)",K31890,2004-ete,athletics,"Athletics Men's 1,500 metres",,gold,kaggle
+2004-ete-K6408-athletics-men-s-1-500-metres,"Youssef Baba — Athletics Men's 1,500 metres (2004)",K6408,2004-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2004-ete-K3562-athletics-men-s-10-000-metres,"Mohamed Amyn — Athletics Men's 10,000 metres (2004)",K3562,2004-ete,athletics,"Athletics Men's 10,000 metres",,,kaggle
+2004-ete-K20146-athletics-men-s-3-000-metres-steeplechase,"Abdelatif Chemlal — Athletics Men's 3,000 metres Steeplechase (2004)",K20146,2004-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2004-ete-K33606-athletics-men-s-3-000-metres-steeplechase,"Ali Ezzine — Athletics Men's 3,000 metres Steeplechase (2004)",K33606,2004-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2004-ete-K32117-athletics-men-s-3-000-metres-steeplechase,"Zouhair El-Ouardi — Athletics Men's 3,000 metres Steeplechase (2004)",K32117,2004-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2004-ete-K42078-athletics-men-s-5-000-metres,"Abderrahim Al-Goumri — Athletics Men's 5,000 metres (2004)",K42078,2004-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2004-ete-K9671-athletics-men-s-5-000-metres,"Hicham Bellani — Athletics Men's 5,000 metres (2004)",K9671,2004-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2004-ete-K31890-athletics-men-s-5-000-metres,"Hicham El Guerrouj — Athletics Men's 5,000 metres (2004)",K31890,2004-ete,athletics,"Athletics Men's 5,000 metres",,gold,kaggle
+2004-ete-K65617-athletics-men-s-800-metres,Amine Lalou — Athletics Men's 800 metres (2004),K65617,2004-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2004-ete-K20119-athletics-men-s-800-metres,Mouhssin Al-Chehibi — Athletics Men's 800 metres (2004),K20119,2004-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2004-ete-K13999-athletics-men-s-long-jump,Tarik Bouguetab — Athletics Men's Long Jump (2004),K13999,2004-ete,athletics,Athletics Men's Long Jump,,,kaggle
+2004-ete-K10781-athletics-men-s-long-jump,Yahya Berrabah — Athletics Men's Long Jump (2004),K10781,2004-ete,athletics,Athletics Men's Long Jump,,,kaggle
+2004-ete-K39944-athletics-men-s-marathon,Jaouad Gharib — Athletics Men's Marathon (2004),K39944,2004-ete,athletics,Athletics Men's Marathon,,,kaggle
+2004-ete-K31948-athletics-men-s-marathon,Khalid El-Boumlili — Athletics Men's Marathon (2004),K31948,2004-ete,athletics,Athletics Men's Marathon,,,kaggle
+2004-ete-K31986-athletics-men-s-marathon,Rachid El-Ghanmouni — Athletics Men's Marathon (2004),K31986,2004-ete,athletics,Athletics Men's Marathon,,,kaggle
+2004-ete-K10098-athletics-women-s-1-500-metres,"Hasna Benhassi — Athletics Women's 1,500 metres (2004)",K10098,2004-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2004-ete-K11335-athletics-women-s-400-metres-hurdles,Nezha Bidouane — Athletics Women's 400 metres Hurdles (2004),K11335,2004-ete,athletics,Athletics Women's 400 metres Hurdles,,,kaggle
+2004-ete-K1521-athletics-women-s-800-metres,"Amina ""Mina"" At Hammou — Athletics Women's 800 metres (2004)",K1521,2004-ete,athletics,Athletics Women's 800 metres,,,kaggle
+2004-ete-K10098-athletics-women-s-800-metres,Hasna Benhassi — Athletics Women's 800 metres (2004),K10098,2004-ete,athletics,Athletics Women's 800 metres,,silver,kaggle
+2004-ete-K1522-athletics-women-s-800-metres,Seltana At Hammou — Athletics Women's 800 metres (2004),K1522,2004-ete,athletics,Athletics Women's 800 metres,,,kaggle
+2004-ete-K52999-athletics-women-s-marathon,Hafida Izem — Athletics Women's Marathon (2004),K52999,2004-ete,athletics,Athletics Women's Marathon,,,kaggle
+2004-ete-K127932-athletics-women-s-marathon,Kenza Wahbi — Athletics Women's Marathon (2004),K127932,2004-ete,athletics,Athletics Women's Marathon,,,kaggle
+2004-ete-K1517-boxing-men-s-bantamweight,Hamid Ait Bighrade — Boxing Men's Bantamweight (2004),K1517,2004-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+2004-ete-K79010-boxing-men-s-flyweight,Hicham Mesbahi — Boxing Men's Flyweight (2004),K79010,2004-ete,boxing,Boxing Men's Flyweight,,,kaggle
+2004-ete-K32007-boxing-men-s-heavyweight,Rachid El-Haddak — Boxing Men's Heavyweight (2004),K32007,2004-ete,boxing,Boxing Men's Heavyweight,,,kaggle
+2004-ete-K13953-boxing-men-s-light-flyweight,Redouane Bouchtouk — Boxing Men's Light-Flyweight (2004),K13953,2004-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+2004-ete-K84051-boxing-men-s-light-welterweight,Hicham Nafil — Boxing Men's Light-Welterweight (2004),K84051,2004-ete,boxing,Boxing Men's Light-Welterweight,,,kaggle
+2004-ete-K118239-boxing-men-s-lightweight,Al-Tahar Al-Tamsamani — Boxing Men's Lightweight (2004),K118239,2004-ete,boxing,Boxing Men's Lightweight,,,kaggle
+2004-ete-K1520-boxing-men-s-welterweight,Miloud Ait Hammi — Boxing Men's Welterweight (2004),K1520,2004-ete,boxing,Boxing Men's Welterweight,,,kaggle
+2004-ete-K98621-fencing-men-s-epee-individual,"Aissam Rami — Fencing Men's epee, Individual (2004)",K98621,2004-ete,fencing,"Fencing Men's epee, Individual",,,kaggle
+2004-ete-K32804-football-men-s-football,Amine Erbati — Football Men's Football (2004),K32804,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K90134-football-men-s-football,Azzeddine Ourahou — Football Men's Football (2004),K90134,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K32034-football-men-s-football,Badr El-Kaddouri — Football Men's Football (2004),K32034,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K13962-football-men-s-football,Bouabid Bouden — Football Men's Football (2004),K13962,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K32095-football-men-s-football,Bouchaib El-Moubarki — Football Men's Football (2004),K32095,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K118111-football-men-s-football,Farid Al-Talhaoui — Football Men's Football (2004),K118111,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K2752-football-men-s-football,Jamal Al-Alioui — Football Men's Football (2004),K2752,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K118528-football-men-s-football,Mehdi Al-Taouil — Football Men's Football (2004),K118528,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K134328-football-men-s-football,Merouane Rajamakki Zemmama — Football Men's Football (2004),K134328,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K134374-football-men-s-football,Moncef Zerka — Football Men's Football (2004),K134374,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K66270-football-men-s-football,Nadir Lamyaghri — Football Men's Football (2004),K66270,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K31921-football-men-s-football,Otmane El-Assas — Football Men's Football (2004),K31921,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K113392-football-men-s-football,Oussama Al-Souaidy — Football Men's Football (2004),K113392,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K4751-football-men-s-football,Salaheddine Aqqal — Football Men's Football (2004),K4751,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K104979-football-men-s-football,Tajeddine Sami — Football Men's Football (2004),K104979,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K56722-football-men-s-football,Yazid Kaissi — Football Men's Football (2004),K56722,2004-ete,football,Football Men's Football,,,kaggle
+2004-ete-K1317-judo-men-s-extra-lightweight,Younes Al-Ahamdi — Judo Men's Extra-Lightweight (2004),K1317,2004-ete,judo,Judo Men's Extra-Lightweight,,,kaggle
+2004-ete-K9522-judo-men-s-half-middleweight,Adil Bel Gaid — Judo Men's Half-Middleweight (2004),K9522,2004-ete,judo,Judo Men's Half-Middleweight,,,kaggle
+2004-ete-K9674-swimming-men-s-200-metres-freestyle,Adil Bellaz — Swimming Men's 200 metres Freestyle (2004),K9674,2004-ete,swimming,Swimming Men's 200 metres Freestyle,,,kaggle
+2004-ete-K135297-taekwondo-men-s-heavyweight,Abdelkader Al-Zrouri — Taekwondo Men's Heavyweight (2004),K135297,2004-ete,taekwondo,Taekwondo Men's Heavyweight,,,kaggle
+2004-ete-K14121-taekwondo-women-s-heavyweight,Mounia Bourguigue — Taekwondo Women's Heavyweight (2004),K14121,2004-ete,taekwondo,Taekwondo Women's Heavyweight,,,kaggle
+2004-ete-K9847-taekwondo-women-s-welterweight,Mouna Ben Abderassoul — Taekwondo Women's Welterweight (2004),K9847,2004-ete,taekwondo,Taekwondo Women's Welterweight,,,kaggle
+2004-ete-K4875-tennis-men-s-singles,Hicham Arazi — Tennis Men's Singles (2004),K4875,2004-ete,tennis,Tennis Men's Singles,,,kaggle
+2004-ete-K31927-tennis-men-s-singles,Youns El-Aynaoui — Tennis Men's Singles (2004),K31927,2004-ete,tennis,Tennis Men's Singles,,,kaggle
+2004-ete-K135277-weightlifting-men-s-featherweight,Yacine Al-Zouaki — Weightlifting Men's Featherweight (2004),K135277,2004-ete,weightlifting,Weightlifting Men's Featherweight,,,kaggle
+2008-ete-K154-archery-women-s-individual,Khadija Abbouda — Archery Women's Individual (2008),K154,2008-ete,archery,Archery Women's Individual,,,kaggle
+2008-ete-K82671-athletics-men-s-1-500-metres,"Mohamed Moustaoui — Athletics Men's 1,500 metres (2008)",K82671,2008-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2008-ete-K51721-athletics-men-s-1-500-metres,"Reda Abdalaati Iguider — Athletics Men's 1,500 metres (2008)",K51721,2008-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2008-ete-K6408-athletics-men-s-1-500-metres,"Youssef Baba — Athletics Men's 1,500 metres (2008)",K6408,2008-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2008-ete-K33877-athletics-men-s-10-000-metres,"Abdellah Falil — Athletics Men's 10,000 metres (2008)",K33877,2008-ete,athletics,"Athletics Men's 10,000 metres",,,kaggle
+2008-ete-K32002-athletics-men-s-10-000-metres,"Mohamed El-Hachimi — Athletics Men's 10,000 metres (2008)",K32002,2008-ete,athletics,"Athletics Men's 10,000 metres",,,kaggle
+2008-ete-K44552-athletics-men-s-3-000-metres-steeplechase,"Abdelkader Hachlaf — Athletics Men's 3,000 metres Steeplechase (2008)",K44552,2008-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2008-ete-K118104-athletics-men-s-3-000-metres-steeplechase,"Brahim Taleb — Athletics Men's 3,000 metres Steeplechase (2008)",K118104,2008-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2008-ete-K33607-athletics-men-s-3-000-metres-steeplechase,"Hamid Ezzine — Athletics Men's 3,000 metres Steeplechase (2008)",K33607,2008-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2008-ete-K32706-athletics-men-s-5-000-metres,"Abdelaziz Ennaji El-Idrissi — Athletics Men's 5,000 metres (2008)",K32706,2008-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2008-ete-K108490-athletics-men-s-5-000-metres,"Anis Selmouni — Athletics Men's 5,000 metres (2008)",K108490,2008-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2008-ete-K75255-athletics-men-s-5-000-metres,"Mourad Marofit — Athletics Men's 5,000 metres (2008)",K75255,2008-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2008-ete-K65617-athletics-men-s-800-metres,Amine Lalou — Athletics Men's 800 metres (2008),K65617,2008-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2008-ete-K20119-athletics-men-s-800-metres,Mouhssin Al-Chehibi — Athletics Men's 800 metres (2008),K20119,2008-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2008-ete-K10211-athletics-men-s-800-metres,Yassine Bensghir — Athletics Men's 800 metres (2008),K10211,2008-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2008-ete-K13999-athletics-men-s-long-jump,Tarik Bouguetab — Athletics Men's Long Jump (2008),K13999,2008-ete,athletics,Athletics Men's Long Jump,,,kaggle
+2008-ete-K10781-athletics-men-s-long-jump,Yahya Berrabah — Athletics Men's Long Jump (2008),K10781,2008-ete,athletics,Athletics Men's Long Jump,,,kaggle
+2008-ete-K14084-athletics-men-s-marathon,Abderrahhime Bouramdane — Athletics Men's Marathon (2008),K14084,2008-ete,athletics,Athletics Men's Marathon,,,kaggle
+2008-ete-K42078-athletics-men-s-marathon,Abderrahim Al-Goumri — Athletics Men's Marathon (2008),K42078,2008-ete,athletics,Athletics Men's Marathon,,,kaggle
+2008-ete-K39944-athletics-men-s-marathon,Jaouad Gharib — Athletics Men's Marathon (2008),K39944,2008-ete,athletics,Athletics Men's Marathon,,silver,kaggle
+2008-ete-K13999-athletics-men-s-triple-jump,Tarik Bouguetab — Athletics Men's Triple Jump (2008),K13999,2008-ete,athletics,Athletics Men's Triple Jump,,,kaggle
+2008-ete-K19506-athletics-women-s-1-500-metres,"Bouchra Chaabi — Athletics Women's 1,500 metres (2008)",K19506,2008-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2008-ete-K66044-athletics-women-s-1-500-metres,"Btissam Boucif Lakhouad — Athletics Women's 1,500 metres (2008)",K66044,2008-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2008-ete-K48520-athletics-women-s-1-500-metres,"Siham Al-Hilali — Athletics Women's 1,500 metres (2008)",K48520,2008-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2008-ete-K68320-athletics-women-s-10-000-metres,"Asmae Leghzaoui — Athletics Women's 10,000 metres (2008)",K68320,2008-ete,athletics,"Athletics Women's 10,000 metres",,,kaggle
+2008-ete-K90090-athletics-women-s-3-000-metres-steeplechase,"Hanane Ouhaddou — Athletics Women's 3,000 metres Steeplechase (2008)",K90090,2008-ete,athletics,"Athletics Women's 3,000 metres Steeplechase",,,kaggle
+2008-ete-K2258-athletics-women-s-5-000-metres,"Mariem Alaoui Selsouli — Athletics Women's 5,000 metres (2008)",K2258,2008-ete,athletics,"Athletics Women's 5,000 metres",,,kaggle
+2008-ete-K10098-athletics-women-s-800-metres,Hasna Benhassi — Athletics Women's 800 metres (2008),K10098,2008-ete,athletics,Athletics Women's 800 metres,,bronze,kaggle
+2008-ete-K79010-boxing-men-s-bantamweight,Hicham Mesbahi — Boxing Men's Bantamweight (2008),K79010,2008-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+2008-ete-K90060-boxing-men-s-featherweight,Mahdi Ouatine — Boxing Men's Featherweight (2008),K90060,2008-ete,boxing,Boxing Men's Featherweight,,,kaggle
+2008-ete-K85761-boxing-men-s-flyweight,Abdelillah Nhaila — Boxing Men's Flyweight (2008),K85761,2008-ete,boxing,Boxing Men's Flyweight,,,kaggle
+2008-ete-K5092-boxing-men-s-heavyweight,Mohamed Al-Arjaoui — Boxing Men's Heavyweight (2008),K5092,2008-ete,boxing,Boxing Men's Heavyweight,,,kaggle
+2008-ete-K13953-boxing-men-s-light-flyweight,Redouane Bouchtouk — Boxing Men's Light-Flyweight (2008),K13953,2008-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+2008-ete-K82649-boxing-men-s-light-welterweight,Driss Moussaid — Boxing Men's Light-Welterweight (2008),K82649,2008-ete,boxing,Boxing Men's Light-Welterweight,,,kaggle
+2008-ete-K118239-boxing-men-s-lightweight,Al-Tahar Al-Tamsamani — Boxing Men's Lightweight (2008),K118239,2008-ete,boxing,Boxing Men's Lightweight,,,kaggle
+2008-ete-K98076-boxing-men-s-middleweight,Said Rachidi — Boxing Men's Middleweight (2008),K98076,2008-ete,boxing,Boxing Men's Middleweight,,,kaggle
+2008-ete-K3283-boxing-men-s-super-heavyweight,Mohamed Amanissi — Boxing Men's Super-Heavyweight (2008),K3283,2008-ete,boxing,Boxing Men's Super-Heavyweight,,,kaggle
+2008-ete-K59099-boxing-men-s-welterweight,Al-Mehdi Al-Khalsi — Boxing Men's Welterweight (2008),K59099,2008-ete,boxing,Boxing Men's Welterweight,,,kaggle
+2008-ete-K2684-fencing-men-s-foil-individual,"Lahoussine Xavier Ali — Fencing Men's Foil, Individual (2008)",K2684,2008-ete,fencing,"Fencing Men's Foil, Individual",,,kaggle
+2008-ete-K98621-fencing-men-s-epee-individual,"Aissam Rami — Fencing Men's epee, Individual (2008)",K98621,2008-ete,fencing,"Fencing Men's epee, Individual",,,kaggle
+2008-ete-K1317-judo-men-s-extra-lightweight,Younes Al-Ahamdi — Judo Men's Extra-Lightweight (2008),K1317,2008-ete,judo,Judo Men's Extra-Lightweight,,,kaggle
+2008-ete-K100303-judo-men-s-half-lightweight,Rachid Rguig — Judo Men's Half-Lightweight (2008),K100303,2008-ete,judo,Judo Men's Half-Lightweight,,,kaggle
+2008-ete-K5842-judo-men-s-half-middleweight,Safouane Attaf — Judo Men's Half-Middleweight (2008),K5842,2008-ete,judo,Judo Men's Half-Middleweight,,,kaggle
+2008-ete-K31922-judo-men-s-middleweight,Mohamed El-Assri — Judo Men's Middleweight (2008),K31922,2008-ete,judo,Judo Men's Middleweight,,,kaggle
+2008-ete-K31945-swimming-women-s-100-metres-breaststroke,Sara El-Bekri — Swimming Women's 100 metres Breaststroke (2008),K31945,2008-ete,swimming,Swimming Women's 100 metres Breaststroke,,,kaggle
+2008-ete-K31945-swimming-women-s-200-metres-breaststroke,Sara El-Bekri — Swimming Women's 200 metres Breaststroke (2008),K31945,2008-ete,swimming,Swimming Women's 200 metres Breaststroke,,,kaggle
+2008-ete-K135297-taekwondo-men-s-heavyweight,Abdelkader Al-Zrouri — Taekwondo Men's Heavyweight (2008),K135297,2008-ete,taekwondo,Taekwondo Men's Heavyweight,,,kaggle
+2008-ete-K120114-taekwondo-women-s-flyweight,Ghizlane Thoudali — Taekwondo Women's Flyweight (2008),K120114,2008-ete,taekwondo,Taekwondo Women's Flyweight,,,kaggle
+2008-ete-K9847-taekwondo-women-s-welterweight,Mouna Ben Abderassoul — Taekwondo Women's Welterweight (2008),K9847,2008-ete,taekwondo,Taekwondo Women's Welterweight,,,kaggle
+2010-hiver-K6367-alpine-skiing-men-s-giant-slalom,Samir Azzimani — Alpine Skiing Men's Giant Slalom (2010),K6367,2010-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+2010-hiver-K6367-alpine-skiing-men-s-slalom,Samir Azzimani — Alpine Skiing Men's Slalom (2010),K6367,2010-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+2012-ete-K82671-athletics-men-s-1-500-metres,"Mohamed Moustaoui — Athletics Men's 1,500 metres (2012)",K82671,2012-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2012-ete-K51721-athletics-men-s-1-500-metres,"Reda Abdalaati Iguider — Athletics Men's 1,500 metres (2012)",K51721,2012-ete,athletics,"Athletics Men's 1,500 metres",,bronze,kaggle
+2012-ete-K90091-athletics-men-s-200-metres,Aziz Ouhadi — Athletics Men's 200 metres (2012),K90091,2012-ete,athletics,Athletics Men's 200 metres,,,kaggle
+2012-ete-K118104-athletics-men-s-3-000-metres-steeplechase,"Brahim Taleb — Athletics Men's 3,000 metres Steeplechase (2012)",K118104,2012-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2012-ete-K33607-athletics-men-s-3-000-metres-steeplechase,"Hamid Ezzine — Athletics Men's 3,000 metres Steeplechase (2012)",K33607,2012-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2012-ete-K2169-athletics-men-s-3-000-metres-steeplechase,"Hicham Al-Siguni — Athletics Men's 3,000 metres Steeplechase (2012)",K2169,2012-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2012-ete-K65911-athletics-men-s-5-000-metres,"Aziz Lahbabi — Athletics Men's 5,000 metres (2012)",K65911,2012-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2012-ete-K51721-athletics-men-s-5-000-metres,"Reda Abdalaati Iguider — Athletics Men's 5,000 metres (2012)",K51721,2012-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2012-ete-K14077-athletics-men-s-5-000-metres,"Soufiyan Bouqantar — Athletics Men's 5,000 metres (2012)",K14077,2012-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2012-ete-K31899-athletics-men-s-800-metres,Amine El Manaoui — Athletics Men's 800 metres (2012),K31899,2012-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2012-ete-K14084-athletics-men-s-marathon,Abderrahhime Bouramdane — Athletics Men's Marathon (2012),K14084,2012-ete,athletics,Athletics Men's Marathon,,,kaggle
+2012-ete-K60831-athletics-men-s-marathon,Rachid Kisri — Athletics Men's Marathon (2012),K60831,2012-ete,athletics,Athletics Men's Marathon,,,kaggle
+2012-ete-K66044-athletics-women-s-1-500-metres,"Btissam Boucif Lakhouad — Athletics Women's 1,500 metres (2012)",K66044,2012-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2012-ete-K48520-athletics-women-s-1-500-metres,"Siham Al-Hilali — Athletics Women's 1,500 metres (2012)",K48520,2012-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2012-ete-K13891-athletics-women-s-3-000-metres-steeplechase,"Kaltoum Bouaasayriya — Athletics Women's 3,000 metres Steeplechase (2012)",K13891,2012-ete,athletics,"Athletics Women's 3,000 metres Steeplechase",,,kaggle
+2012-ete-K2236-athletics-women-s-3-000-metres-steeplechase,"Salima El Ouali Al-Alami — Athletics Women's 3,000 metres Steeplechase (2012)",K2236,2012-ete,athletics,"Athletics Women's 3,000 metres Steeplechase",,,kaggle
+2012-ete-K66130-athletics-women-s-400-metres-hurdles,Hayat Lambarki — Athletics Women's 400 metres Hurdles (2012),K66130,2012-ete,athletics,Athletics Women's 400 metres Hurdles,,,kaggle
+2012-ete-K87083-athletics-women-s-5-000-metres,"Nadia Noujani — Athletics Women's 5,000 metres (2012)",K87083,2012-ete,athletics,"Athletics Women's 5,000 metres",,,kaggle
+2012-ete-K44553-athletics-women-s-800-metres,Halima Hachlaf — Athletics Women's 800 metres (2012),K44553,2012-ete,athletics,Athletics Women's 800 metres,,,kaggle
+2012-ete-K1696-athletics-women-s-800-metres,Malika Al-Akkaoui — Athletics Women's 800 metres (2012),K1696,2012-ete,athletics,Athletics Women's 800 metres,,,kaggle
+2012-ete-K2106-athletics-women-s-marathon,Samira Al-Raf — Athletics Women's Marathon (2012),K2106,2012-ete,athletics,Athletics Women's Marathon,,,kaggle
+2012-ete-K65638-athletics-women-s-marathon,Soumiya Labani — Athletics Women's Marathon (2012),K65638,2012-ete,athletics,Athletics Women's Marathon,,,kaggle
+2012-ete-K67467-boxing-men-s-bantamweight,Aboubakr Al-Seddik Al-Lbida — Boxing Men's Bantamweight (2012),K67467,2012-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+2012-ete-K25396-boxing-men-s-light-flyweight,Abdelali Darra — Boxing Men's Light-Flyweight (2012),K25396,2012-ete,boxing,Boxing Men's Light-Flyweight,,,kaggle
+2012-ete-K7900-boxing-men-s-light-heavyweight,Ahmed Al-Barki — Boxing Men's Light-Heavyweight (2012),K7900,2012-ete,boxing,Boxing Men's Light-Heavyweight,,,kaggle
+2012-ete-K48-boxing-men-s-light-welterweight,Abdelhak Aatakni — Boxing Men's Light-Welterweight (2012),K48,2012-ete,boxing,Boxing Men's Light-Welterweight,,,kaggle
+2012-ete-K44603-boxing-men-s-middleweight,Badr-Eddine Haddioui — Boxing Men's Middleweight (2012),K44603,2012-ete,boxing,Boxing Men's Middleweight,,,kaggle
+2012-ete-K5092-boxing-men-s-super-heavyweight,Mohamed Al-Arjaoui — Boxing Men's Super-Heavyweight (2012),K5092,2012-ete,boxing,Boxing Men's Super-Heavyweight,,,kaggle
+2012-ete-K59099-boxing-men-s-welterweight,Al-Mehdi Al-Khalsi — Boxing Men's Welterweight (2012),K59099,2012-ete,boxing,Boxing Men's Welterweight,,,kaggle
+2012-ete-K90065-boxing-women-s-lightweight,Mahjouba Oubtil — Boxing Women's Lightweight (2012),K90065,2012-ete,boxing,Boxing Women's Lightweight,,,kaggle
+2012-ete-K104995-canoeing-women-s-kayak-singles-slalom,"Jihane Samlal — Canoeing Women's Kayak Singles, Slalom (2012)",K104995,2012-ete,canoeing,"Canoeing Women's Kayak Singles, Slalom",,,kaggle
+2012-ete-K65943-cycling-men-s-individual-time-trial,Mouhcine Lahsaini — Cycling Men's Individual Time Trial (2012),K65943,2012-ete,cycling,Cycling Men's Individual Time Trial,,,kaggle
+2012-ete-K54243-cycling-men-s-road-race-individual,"Adil Jelloul — Cycling Men's Road Race, Individual (2012)",K54243,2012-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+2012-ete-K65943-cycling-men-s-road-race-individual,"Mouhcine Lahsaini — Cycling Men's Road Race, Individual (2012)",K65943,2012-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+2012-ete-K44601-cycling-men-s-road-race-individual,"Soufiane Haddi — Cycling Men's Road Race, Individual (2012)",K44601,2012-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+2012-ete-K98377-equestrianism-mixed-dressage-individual,"Yassine Al-Rahmouni — Equestrianism Mixed Dressage, Individual (2012)",K98377,2012-ete,equestrianism,"Equestrianism Mixed Dressage, Individual",,,kaggle
+2012-ete-K2684-fencing-men-s-foil-individual,"Lahoussine Xavier Ali — Fencing Men's Foil, Individual (2012)",K2684,2012-ete,fencing,"Fencing Men's Foil, Individual",,,kaggle
+2012-ete-K31891-fencing-men-s-epee-individual,"Abdel-Karim El Haouari — Fencing Men's epee, Individual (2012)",K31891,2012-ete,fencing,"Fencing Men's epee, Individual",,,kaggle
+2012-ete-K87092-football-men-s-football,Abdelatif Noussir — Football Men's Football (2012),K87092,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K8040-football-men-s-football,Abdelaziz Barrada — Football Men's Football (2012),K8040,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K31896-football-men-s-football,Abdelhamid El Kaoutari — Football Men's Football (2012),K31896,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K35100-football-men-s-football,Driss Fettouhi — Football Men's Football (2012),K35100,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K59202-football-men-s-football,Houssine Kharja — Football Men's Football (2012),K59202,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K84243-football-men-s-football,Imad Najah — Football Men's Football (2012),K84243,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K421-football-men-s-football,Mohamed Aberhoune — Football Men's Football (2012),K421,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K3542-football-men-s-football,Mohamed Amsif — Football Men's Football (2012),K3542,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K3533-football-men-s-football,Noureddine Amrabat — Football Men's Football (2012),K3533,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K31895-football-men-s-football,Omar El Kaddouri — Football Men's Football (2012),K31895,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K31893-football-men-s-football,Soufian El Hassnaoui — Football Men's Football (2012),K31893,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K11322-football-men-s-football,Soufiane Bidaoui — Football Men's Football (2012),K11322,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K54132-football-men-s-football,Yassine Jebbour — Football Men's Football (2012),K54132,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K65695-football-men-s-football,Zakaria Labyad — Football Men's Football (2012),K65695,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K10420-football-men-s-football,Zakarya Bergdich — Football Men's Football (2012),K10420,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K34391-football-men-s-football,Zouhair Feddal — Football Men's Football (2012),K34391,2012-ete,football,Football Men's Football,,,kaggle
+2012-ete-K82564-judo-men-s-extra-lightweight,Yassine Moudatir — Judo Men's Extra-Lightweight (2012),K82564,2012-ete,judo,Judo Men's Extra-Lightweight,,,kaggle
+2012-ete-K5842-judo-men-s-half-middleweight,Safouane Attaf — Judo Men's Half-Middleweight (2012),K5842,2012-ete,judo,Judo Men's Half-Middleweight,,,kaggle
+2012-ete-K74103-judo-men-s-heavyweight,El Mehdi Al-Malki — Judo Men's Heavyweight (2012),K74103,2012-ete,judo,Judo Men's Heavyweight,,,kaggle
+2012-ete-K135275-judo-women-s-half-middleweight,Rizlen Al-Zouak — Judo Women's Half-Middleweight (2012),K135275,2012-ete,judo,Judo Women's Half-Middleweight,,,kaggle
+2012-ete-K79018-shooting-women-s-trap,Yasmina Al-Mesfioui — Shooting Women's Trap (2012),K79018,2012-ete,shooting,Shooting Women's Trap,,,kaggle
+2012-ete-K31945-swimming-women-s-100-metres-breaststroke,Sara El-Bekri — Swimming Women's 100 metres Breaststroke (2012),K31945,2012-ete,swimming,Swimming Women's 100 metres Breaststroke,,,kaggle
+2012-ete-K31945-swimming-women-s-200-metres-breaststroke,Sara El-Bekri — Swimming Women's 200 metres Breaststroke (2012),K31945,2012-ete,swimming,Swimming Women's 200 metres Breaststroke,,,kaggle
+2012-ete-K31945-swimming-women-s-400-metres-individual-medley,Sara El-Bekri — Swimming Women's 400 metres Individual Medley (2012),K31945,2012-ete,swimming,Swimming Women's 400 metres Individual Medley,,,kaggle
+2012-ete-K20477-taekwondo-men-s-welterweight,Issam Al-Chernoubi — Taekwondo Men's Welterweight (2012),K20477,2012-ete,taekwondo,Taekwondo Men's Welterweight,,,kaggle
+2012-ete-K5734-taekwondo-women-s-flyweight,Sanaa Atabrour — Taekwondo Women's Flyweight (2012),K5734,2012-ete,taekwondo,Taekwondo Women's Flyweight,,,kaggle
+2012-ete-K28752-taekwondo-women-s-heavyweight,Wiam Dislam — Taekwondo Women's Heavyweight (2012),K28752,2012-ete,taekwondo,Taekwondo Women's Heavyweight,,,kaggle
+2012-ete-K33826-wrestling-men-s-featherweight-greco-roman,"Fouad Fajari — Wrestling Men's Featherweight, Greco-Roman (2012)",K33826,2012-ete,wrestling,"Wrestling Men's Featherweight, Greco-Roman",,,kaggle
+2012-ete-K5735-wrestling-men-s-heavyweight-greco-roman,"Choucri Atafi — Wrestling Men's Heavyweight, Greco-Roman (2012)",K5735,2012-ete,wrestling,"Wrestling Men's Heavyweight, Greco-Roman",,,kaggle
+2014-hiver-K66206-alpine-skiing-men-s-giant-slalom,Adam Lamhamedi — Alpine Skiing Men's Giant Slalom (2014),K66206,2014-hiver,alpine-skiing,Alpine Skiing Men's Giant Slalom,,,kaggle
+2014-hiver-K66206-alpine-skiing-men-s-slalom,Adam Lamhamedi — Alpine Skiing Men's Slalom (2014),K66206,2014-hiver,alpine-skiing,Alpine Skiing Men's Slalom,,,kaggle
+2014-hiver-K118962-alpine-skiing-women-s-giant-slalom,Kenza Tazi — Alpine Skiing Women's Giant Slalom (2014),K118962,2014-hiver,alpine-skiing,Alpine Skiing Women's Giant Slalom,,,kaggle
+2014-hiver-K118962-alpine-skiing-women-s-slalom,Kenza Tazi — Alpine Skiing Women's Slalom (2014),K118962,2014-hiver,alpine-skiing,Alpine Skiing Women's Slalom,,,kaggle
+2016-ete-K56487-athletics-men-s-1-500-metres,"Brahim Al-Kaazouzi — Athletics Men's 1,500 metres (2016)",K56487,2016-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2016-ete-K32033-athletics-men-s-1-500-metres,"Fouad El-Kaam — Athletics Men's 1,500 metres (2016)",K32033,2016-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2016-ete-K51721-athletics-men-s-1-500-metres,"Reda Abdalaati Iguider — Athletics Men's 1,500 metres (2016)",K51721,2016-ete,athletics,"Athletics Men's 1,500 metres",,,kaggle
+2016-ete-K90091-athletics-men-s-100-metres,Aziz Ouhadi — Athletics Men's 100 metres (2016),K90091,2016-ete,athletics,Athletics Men's 100 metres,,,kaggle
+2016-ete-K33607-athletics-men-s-3-000-metres-steeplechase,"Hamid Ezzine — Athletics Men's 3,000 metres Steeplechase (2016)",K33607,2016-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2016-ete-K2169-athletics-men-s-3-000-metres-steeplechase,"Hicham Al-Siguni — Athletics Men's 3,000 metres Steeplechase (2016)",K2169,2016-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2016-ete-K31936-athletics-men-s-3-000-metres-steeplechase,"Soufiane El-Bakkali — Athletics Men's 3,000 metres Steeplechase (2016)",K31936,2016-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,kaggle
+2016-ete-K14077-athletics-men-s-5-000-metres,"Soufiyan Bouqantar — Athletics Men's 5,000 metres (2016)",K14077,2016-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2016-ete-K33089-athletics-men-s-5-000-metres,"Youns Es-Salhi — Athletics Men's 5,000 metres (2016)",K33089,2016-ete,athletics,"Athletics Men's 5,000 metres",,,kaggle
+2016-ete-K32000-athletics-men-s-800-metres,Abdelati El-Guesse — Athletics Men's 800 metres (2016),K32000,2016-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2016-ete-K112038-athletics-men-s-800-metres,"Mostafa Al-Ismaili ""Smaili"" — Athletics Men's 800 metres (2016)",K112038,2016-ete,athletics,Athletics Men's 800 metres,,,kaggle
+2016-ete-K32020-athletics-men-s-marathon,Abdelmajid El-Hissouf — Athletics Men's Marathon (2016),K32020,2016-ete,athletics,Athletics Men's Marathon,,,kaggle
+2016-ete-K60831-athletics-men-s-marathon,Rachid Kisri — Athletics Men's Marathon (2016),K60831,2016-ete,athletics,Athletics Men's Marathon,,,kaggle
+2016-ete-K1696-athletics-women-s-1-500-metres,"Malika Al-Akkaoui — Athletics Women's 1,500 metres (2016)",K1696,2016-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2016-ete-K4776-athletics-women-s-1-500-metres,"Rababe Arafi — Athletics Women's 1,500 metres (2016)",K4776,2016-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2016-ete-K48520-athletics-women-s-1-500-metres,"Siham Al-Hilali — Athletics Women's 1,500 metres (2016)",K48520,2016-ete,athletics,"Athletics Women's 1,500 metres",,,kaggle
+2016-ete-K110193-athletics-women-s-3-000-metres-steeplechase,"Fadwa Sidi Madane — Athletics Women's 3,000 metres Steeplechase (2016)",K110193,2016-ete,athletics,"Athletics Women's 3,000 metres Steeplechase",,,kaggle
+2016-ete-K2236-athletics-women-s-3-000-metres-steeplechase,"Salima El Ouali Al-Alami — Athletics Women's 3,000 metres Steeplechase (2016)",K2236,2016-ete,athletics,"Athletics Women's 3,000 metres Steeplechase",,,kaggle
+2016-ete-K66130-athletics-women-s-400-metres-hurdles,Hayat Lambarki — Athletics Women's 400 metres Hurdles (2016),K66130,2016-ete,athletics,Athletics Women's 400 metres Hurdles,,,kaggle
+2016-ete-K1696-athletics-women-s-800-metres,Malika Al-Akkaoui — Athletics Women's 800 metres (2016),K1696,2016-ete,athletics,Athletics Women's 800 metres,,,kaggle
+2016-ete-K4776-athletics-women-s-800-metres,Rababe Arafi — Athletics Women's 800 metres (2016),K4776,2016-ete,athletics,Athletics Women's 800 metres,,,kaggle
+2016-ete-K14022-athletics-women-s-marathon,Kawtar Boulaid — Athletics Women's Marathon (2016),K14022,2016-ete,athletics,Athletics Women's Marathon,,,kaggle
+2016-ete-K45385-boxing-men-s-bantamweight,Mohamed Hamout — Boxing Men's Bantamweight (2016),K45385,2016-ete,boxing,Boxing Men's Bantamweight,,,kaggle
+2016-ete-K59213-boxing-men-s-flyweight,Achraf Kharroubi — Boxing Men's Flyweight (2016),K59213,2016-ete,boxing,Boxing Men's Flyweight,,,kaggle
+2016-ete-K5092-boxing-men-s-super-heavyweight,Mohamed Al-Arjaoui — Boxing Men's Super-Heavyweight (2016),K5092,2016-ete,boxing,Boxing Men's Super-Heavyweight,,,kaggle
+2016-ete-K98057-boxing-men-s-welterweight,Mohammed Rabii — Boxing Men's Welterweight (2016),K98057,2016-ete,boxing,Boxing Men's Welterweight,,bronze,kaggle
+2016-ete-K33584-boxing-women-s-flyweight,Zohra Ez Zahraoui — Boxing Women's Flyweight (2016),K33584,2016-ete,boxing,Boxing Women's Flyweight,,,kaggle
+2016-ete-K65726-boxing-women-s-lightweight,Hasnaa Lachgar — Boxing Women's Lightweight (2016),K65726,2016-ete,boxing,Boxing Women's Lightweight,,,kaggle
+2016-ete-K74900-boxing-women-s-middleweight,Khadija Al-Mardi — Boxing Women's Middleweight (2016),K74900,2016-ete,boxing,Boxing Women's Middleweight,,,kaggle
+2016-ete-K53537-canoeing-women-s-kayak-singles-slalom,"Hind Jamili — Canoeing Women's Kayak Singles, Slalom (2016)",K53537,2016-ete,canoeing,"Canoeing Women's Kayak Singles, Slalom",,,kaggle
+2016-ete-K65943-cycling-men-s-individual-time-trial,Mouhcine Lahsaini — Cycling Men's Individual Time Trial (2016),K65943,2016-ete,cycling,Cycling Men's Individual Time Trial,,,kaggle
+2016-ete-K1519-cycling-men-s-road-race-individual,"Anasse At El Abdia — Cycling Men's Road Race, Individual (2016)",K1519,2016-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+2016-ete-K65943-cycling-men-s-road-race-individual,"Mouhcine Lahsaini — Cycling Men's Road Race, Individual (2016)",K65943,2016-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+2016-ete-K44601-cycling-men-s-road-race-individual,"Soufiane Haddi — Cycling Men's Road Race, Individual (2016)",K44601,2016-ete,cycling,"Cycling Men's Road Race, Individual",,,kaggle
+2016-ete-K90052-equestrianism-mixed-jumping-individual,"Abdelkebir Ouaddar — Equestrianism Mixed Jumping, Individual (2016)",K90052,2016-ete,equestrianism,"Equestrianism Mixed Jumping, Individual",,,kaggle
+2016-ete-K133752-fencing-women-s-foil-individual,"Youssra Zakarani — Fencing Women's Foil, Individual (2016)",K133752,2016-ete,fencing,"Fencing Women's Foil, Individual",,,kaggle
+2016-ete-K44604-golf-women-s-individual,Maha Haddioui — Golf Women's Individual (2016),K44604,2016-ete,golf,Golf Women's Individual,,,kaggle
+2016-ete-K8499-judo-men-s-half-lightweight,Imad Bassou — Judo Men's Half-Lightweight (2016),K8499,2016-ete,judo,Judo Men's Half-Lightweight,,,kaggle
+2016-ete-K135275-judo-women-s-half-middleweight,Rizlen Al-Zouak — Judo Women's Half-Middleweight (2016),K135275,2016-ete,judo,Judo Women's Half-Middleweight,,,kaggle
+2016-ete-K85773-judo-women-s-middleweight,Assmaa Niang — Judo Women's Middleweight (2016),K85773,2016-ete,judo,Judo Women's Middleweight,,,kaggle
+2016-ete-K98578-shooting-men-s-double-trap,Mohamed Ramah — Shooting Men's Double Trap (2016),K98578,2016-ete,shooting,Shooting Men's Double Trap,,,kaggle
+2016-ete-K98578-shooting-men-s-trap,Mohamed Ramah — Shooting Men's Trap (2016),K98578,2016-ete,shooting,Shooting Men's Trap,,,kaggle
+2016-ete-K65942-swimming-men-s-100-metres-backstroke,Driss Lahrichi — Swimming Men's 100 metres Backstroke (2016),K65942,2016-ete,swimming,Swimming Men's 100 metres Backstroke,,,kaggle
+2016-ete-K74276-swimming-women-s-50-metres-freestyle,Noura Mana — Swimming Women's 50 metres Freestyle (2016),K74276,2016-ete,swimming,Swimming Women's 50 metres Freestyle,,,kaggle
+2016-ete-K44866-taekwondo-men-s-flyweight,Omar Hajjami — Taekwondo Men's Flyweight (2016),K44866,2016-ete,taekwondo,Taekwondo Men's Flyweight,,,kaggle
+2016-ete-K7061-taekwondo-women-s-featherweight,Naima Bakkal — Taekwondo Women's Featherweight (2016),K7061,2016-ete,taekwondo,Taekwondo Women's Featherweight,,,kaggle
+2016-ete-K28752-taekwondo-women-s-heavyweight,Wiam Dislam — Taekwondo Women's Heavyweight (2016),K28752,2016-ete,taekwondo,Taekwondo Women's Heavyweight,,,kaggle
+2016-ete-K31901-weightlifting-men-s-light-heavyweight,Khalid El-Aabidi — Weightlifting Men's Light-Heavyweight (2016),K31901,2016-ete,weightlifting,Weightlifting Men's Light-Heavyweight,,,kaggle
+2016-ete-K90058-weightlifting-women-s-heavyweight,Samira Ouass — Weightlifting Women's Heavyweight (2016),K90058,2016-ete,weightlifting,Weightlifting Women's Heavyweight,,,kaggle
+2016-ete-K4454-wrestling-men-s-featherweight-freestyle,"Chakir Ansari — Wrestling Men's Featherweight, Freestyle (2016)",K4454,2016-ete,wrestling,"Wrestling Men's Featherweight, Freestyle",,,kaggle
+2016-ete-K32068-wrestling-men-s-featherweight-greco-roman,"Messaoud El-Mahadi — Wrestling Men's Featherweight, Greco-Roman (2016)",K32068,2016-ete,wrestling,"Wrestling Men's Featherweight, Greco-Roman",,,kaggle
+2016-ete-K1525-wrestling-men-s-middleweight-greco-roman,"Zied Ait Ouagram — Wrestling Men's Middleweight, Greco-Roman (2016)",K1525,2016-ete,wrestling,"Wrestling Men's Middleweight, Greco-Roman",,,kaggle
+2020-ete-W0004-athletics-men-s-1-500-metres,"Abdelatif Sadiki — Athletics Men's 1,500 metres (2020)",W0004,2020-ete,athletics,"Athletics Men's 1,500 metres",,,wikipedia
+2020-ete-W0003-athletics-men-s-1-500-metres,"Anass Essayi — Athletics Men's 1,500 metres (2020)",W0003,2020-ete,athletics,"Athletics Men's 1,500 metres",,,wikipedia
+2020-ete-K31936-athletics-men-s-1-500-metres,"Soufiane El Bakkali — Athletics Men's 1,500 metres (2020)",K31936,2020-ete,athletics,"Athletics Men's 1,500 metres",,,wikipedia
+2020-ete-W0005-athletics-men-s-3-000-metres-steeplechase,"Abdelkarim Ben Zahra — Athletics Men's 3,000 metres Steeplechase (2020)",W0005,2020-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,wikipedia
+2020-ete-W0006-athletics-men-s-3-000-metres-steeplechase,"Mohamed Tindouft — Athletics Men's 3,000 metres Steeplechase (2020)",W0006,2020-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",13,,wikipedia
+2020-ete-K31936-athletics-men-s-3-000-metres-steeplechase,"Soufiane El Bakkali — Athletics Men's 3,000 metres Steeplechase (2020)",K31936,2020-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",1,gold,wikipedia
+2020-ete-K14077-athletics-men-s-5-000-metres,"Soufiyan Bouqantar — Athletics Men's 5,000 metres (2020)",K14077,2020-ete,athletics,"Athletics Men's 5,000 metres",,,wikipedia
+2020-ete-K32000-athletics-men-s-800-metres,Abdelati El Guesse — Athletics Men's 800 metres (2020),K32000,2020-ete,athletics,Athletics Men's 800 metres,,,wikipedia
+2020-ete-W0002-athletics-men-s-800-metres,Mostafa Smaili — Athletics Men's 800 metres (2020),W0002,2020-ete,athletics,Athletics Men's 800 metres,,,wikipedia
+2020-ete-W0001-athletics-men-s-800-metres,Oussama Nabil — Athletics Men's 800 metres (2020),W0001,2020-ete,athletics,Athletics Men's 800 metres,,,wikipedia
+2020-ete-W0009-athletics-men-s-marathon,Hamza Sahli — Athletics Men's Marathon (2020),W0009,2020-ete,athletics,Athletics Men's Marathon,18,,wikipedia
+2020-ete-W0007-athletics-men-s-marathon,Mohamed Reda El Aaraby — Athletics Men's Marathon (2020),W0007,2020-ete,athletics,Athletics Men's Marathon,11,,wikipedia
+2020-ete-W0008-athletics-men-s-marathon,Othmane El Goumri — Athletics Men's Marathon (2020),W0008,2020-ete,athletics,Athletics Men's Marathon,9,,wikipedia
+2020-ete-K4776-athletics-women-s-1-500-metres,"Rababe Arafi — Athletics Women's 1,500 metres (2020)",K4776,2020-ete,athletics,"Athletics Women's 1,500 metres",,,wikipedia
+2020-ete-K4776-athletics-women-s-800-metres,Rababe Arafi — Athletics Women's 800 metres (2020),K4776,2020-ete,athletics,Athletics Women's 800 metres,,,wikipedia
+2020-ete-W0010-athletics-women-s-marathon,Rkia El Moukim — Athletics Women's Marathon (2020),W0010,2020-ete,athletics,Athletics Women's Marathon,56,,wikipedia
+2020-ete-W0035-beach-volleyball-men-s-beach-volleyball,Mohamed Abicha — Beach Volleyball Men's Beach Volleyball (2020),W0035,2020-ete,beach-volleyball,Beach Volleyball Men's Beach Volleyball,,,wikipedia
+2020-ete-W0036-beach-volleyball-men-s-beach-volleyball,Zouheir El Graoui — Beach Volleyball Men's Beach Volleyball (2020),W0036,2020-ete,beach-volleyball,Beach Volleyball Men's Beach Volleyball,,,wikipedia
+2020-ete-K45385-boxing-men-s-featherweight,Mohamed Hamout — Boxing Men's Featherweight (2020),K45385,2020-ete,boxing,Boxing Men's Featherweight,,,wikipedia
+2020-ete-W0013-boxing-men-s-heavyweight,Youness Baala — Boxing Men's Heavyweight (2020),W0013,2020-ete,boxing,Boxing Men's Heavyweight,,,wikipedia
+2020-ete-W0012-boxing-men-s-light-heavyweight,Mohamed Assaghir — Boxing Men's Light-Heavyweight (2020),W0012,2020-ete,boxing,Boxing Men's Light-Heavyweight,,,wikipedia
+2020-ete-W0011-boxing-men-s-lightweight,Abdelhaq Nadir — Boxing Men's Lightweight (2020),W0011,2020-ete,boxing,Boxing Men's Lightweight,,,wikipedia
+2020-ete-W0014-boxing-women-s-flyweight,Rabab Cheddar — Boxing Women's Flyweight (2020),W0014,2020-ete,boxing,Boxing Women's Flyweight,,,wikipedia
+2020-ete-W0016-boxing-women-s-middleweight,Khadija El-Mardi — Boxing Women's Middleweight (2020),W0016,2020-ete,boxing,Boxing Women's Middleweight,,,wikipedia
+2020-ete-W0015-boxing-women-s-welterweight,Oumayma Bel Ahbib — Boxing Women's Welterweight (2020),W0015,2020-ete,boxing,Boxing Women's Welterweight,,,wikipedia
+2020-ete-W0017-canoeing-men-s-kayak-singles-slalom,"Mathis Soudi — Canoeing Men's Kayak Singles, Slalom (2020)",W0017,2020-ete,canoeing,"Canoeing Men's Kayak Singles, Slalom",18,,wikipedia
+2020-ete-W0018-canoeing-women-s-kayak-singles-slalom,"Célia Jodar — Canoeing Women's Kayak Singles, Slalom (2020)",W0018,2020-ete,canoeing,"Canoeing Women's Kayak Singles, Slalom",27,,wikipedia
+2020-ete-W0019-cycling-men-s-road-race-individual,"Mohcine El Kouraji — Cycling Men's Road Race, Individual (2020)",W0019,2020-ete,cycling,"Cycling Men's Road Race, Individual",,,wikipedia
+2020-ete-W0020-equestrianism-mixed-dressage-individual,"Yessin Rahmouni — Equestrianism Mixed Dressage, Individual (2020)",W0020,2020-ete,equestrianism,"Equestrianism Mixed Dressage, Individual",44,,wikipedia
+2020-ete-K90052-equestrianism-mixed-jumping-individual,"Abdelkebir Ouaddar — Equestrianism Mixed Jumping, Individual (2020)",K90052,2020-ete,equestrianism,"Equestrianism Mixed Jumping, Individual",63,,wikipedia
+2020-ete-W0021-equestrianism-mixed-jumping-individual,"Ali Al-Ahrach — Equestrianism Mixed Jumping, Individual (2020)",W0021,2020-ete,equestrianism,"Equestrianism Mixed Jumping, Individual",,,wikipedia
+2020-ete-W0022-equestrianism-mixed-jumping-individual,"El Ghali Boukaa — Equestrianism Mixed Jumping, Individual (2020)",W0022,2020-ete,equestrianism,"Equestrianism Mixed Jumping, Individual",60,,wikipedia
+2020-ete-K90052-equestrianism-mixed-jumping-team,"Abdelkebir Ouaddar — Equestrianism Mixed Jumping, Team (2020)",K90052,2020-ete,equestrianism,"Equestrianism Mixed Jumping, Team",13,,wikipedia
+2020-ete-W0021-equestrianism-mixed-jumping-team,"Ali Al-Ahrach — Equestrianism Mixed Jumping, Team (2020)",W0021,2020-ete,equestrianism,"Equestrianism Mixed Jumping, Team",13,,wikipedia
+2020-ete-W0022-equestrianism-mixed-jumping-team,"El Ghali Boukaa — Equestrianism Mixed Jumping, Team (2020)",W0022,2020-ete,equestrianism,"Equestrianism Mixed Jumping, Team",13,,wikipedia
+2020-ete-W0023-fencing-men-s-epee-individual,"Houssam El-Kord — Fencing Men's epee, Individual (2020)",W0023,2020-ete,fencing,"Fencing Men's epee, Individual",,,wikipedia
+2020-ete-K44604-golf-women-s-individual,Maha Haddioui — Golf Women's Individual (2020),K44604,2020-ete,golf,Golf Women's Individual,43,,wikipedia
+2020-ete-W0024-judo-women-s-half-lightweight,Soumiya Iraoui — Judo Women's Half-Lightweight (2020),W0024,2020-ete,judo,Judo Women's Half-Lightweight,,,wikipedia
+2020-ete-K85773-judo-women-s-middleweight,Assmaa Niang — Judo Women's Middleweight (2020),K85773,2020-ete,judo,Judo Women's Middleweight,,,wikipedia
+2020-ete-W0025-karate-women-s-kumite-61-kg,Btissam Sadini — Karate Women's Kumite -61 kg (2020),W0025,2020-ete,karate,Karate Women's Kumite -61 kg,,,wikipedia
+2020-ete-W0026-rowing-women-s-single-sculls,Sarah Fraincart — Rowing Women's Single Sculls (2020),W0026,2020-ete,rowing,Rowing Women's Single Sculls,29,,wikipedia
+2020-ete-W0027-shooting-women-s-skeet,Ibtissam Marirhi — Shooting Women's Skeet (2020),W0027,2020-ete,shooting,Shooting Women's Skeet,16,,wikipedia
+2020-ete-W0028-surfing-men-s-shortboard,Ramzi Boukhiam — Surfing Men's Shortboard (2020),W0028,2020-ete,surfing,Surfing Men's Shortboard,,,wikipedia
+2020-ete-W0029-swimming-men-s-100-metres-freestyle,Samy Boutouil — Swimming Men's 100 metres Freestyle (2020),W0029,2020-ete,swimming,Swimming Men's 100 metres Freestyle,43,,wikipedia
+2020-ete-W0030-swimming-women-s-200-metres-freestyle,Lina Khiyara — Swimming Women's 200 metres Freestyle (2020),W0030,2020-ete,swimming,Swimming Women's 200 metres Freestyle,28,,wikipedia
+2020-ete-W0031-taekwondo-men-s-welterweight,Achraf Mahboubi — Taekwondo Men's Welterweight (2020),W0031,2020-ete,taekwondo,Taekwondo Men's Welterweight,7,,wikipedia
+2020-ete-W0033-taekwondo-women-s-featherweight,Nada Laaraj — Taekwondo Women's Featherweight (2020),W0033,2020-ete,taekwondo,Taekwondo Women's Featherweight,7,,wikipedia
+2020-ete-W0032-taekwondo-women-s-flyweight,Oumaima El-Bouchti — Taekwondo Women's Flyweight (2020),W0032,2020-ete,taekwondo,Taekwondo Women's Flyweight,,,wikipedia
+2020-ete-W0034-triathlon-men-s-olympic-distance,Mehdi Essadiq — Triathlon Men's Olympic Distance (2020),W0034,2020-ete,triathlon,Triathlon Men's Olympic Distance,45,,wikipedia
+2020-ete-W0037-weightlifting-men-s-lightweight,Abderrahim Moum — Weightlifting Men's Lightweight (2020),W0037,2020-ete,weightlifting,Weightlifting Men's Lightweight,14,,wikipedia
+2020-ete-W0038-wrestling-men-s-welterweight-greco-roman,"Zied Ayet Ikram — Wrestling Men's Welterweight, Greco-Roman (2020)",W0038,2020-ete,wrestling,"Wrestling Men's Welterweight, Greco-Roman",16,,wikipedia
+2024-ete-W0003-athletics-men-s-1-500-metres,"Anass Essayi — Athletics Men's 1,500 metres (2024)",W0003,2024-ete,athletics,"Athletics Men's 1,500 metres",,,wikipedia
+2024-ete-W0039-athletics-men-s-3-000-metres-steeplechase,"Faid El Mostafa — Athletics Men's 3,000 metres Steeplechase (2024)",W0039,2024-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",,,wikipedia
+2024-ete-W0006-athletics-men-s-3-000-metres-steeplechase,"Mohamed Tindouft — Athletics Men's 3,000 metres Steeplechase (2024)",W0006,2024-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",12,,wikipedia
+2024-ete-K31936-athletics-men-s-3-000-metres-steeplechase,"Soufiane El Bakkali — Athletics Men's 3,000 metres Steeplechase (2024)",K31936,2024-ete,athletics,"Athletics Men's 3,000 metres Steeplechase",1,gold,wikipedia
+2024-ete-K32000-athletics-men-s-800-metres,Abdelati El Guesse — Athletics Men's 800 metres (2024),K32000,2024-ete,athletics,Athletics Men's 800 metres,,,wikipedia
+2024-ete-W0041-athletics-men-s-marathon,Mouhcine Outalha — Athletics Men's Marathon (2024),W0041,2024-ete,athletics,Athletics Men's Marathon,,,wikipedia
+2024-ete-W0008-athletics-men-s-marathon,Othmane El Goumri — Athletics Men's Marathon (2024),W0008,2024-ete,athletics,Athletics Men's Marathon,18,,wikipedia
+2024-ete-W0040-athletics-men-s-marathon,Zouhair Talbi — Athletics Men's Marathon (2024),W0040,2024-ete,athletics,Athletics Men's Marathon,35,,wikipedia
+2024-ete-W0042-athletics-women-s-400-metres-hurdles,Noura Ennadi — Athletics Women's 400 metres Hurdles (2024),W0042,2024-ete,athletics,Athletics Women's 400 metres Hurdles,,,wikipedia
+2024-ete-W0043-athletics-women-s-800-metres,Assia Raziki — Athletics Women's 800 metres (2024),W0043,2024-ete,athletics,Athletics Women's 800 metres,,,wikipedia
+2024-ete-W0045-athletics-women-s-marathon,Fatima Ezzahra Gardadi — Athletics Women's Marathon (2024),W0045,2024-ete,athletics,Athletics Women's Marathon,11,,wikipedia
+2024-ete-W0044-athletics-women-s-marathon,Kaoutar Farkoussi — Athletics Women's Marathon (2024),W0044,2024-ete,athletics,Athletics Women's Marathon,39,,wikipedia
+2024-ete-W0046-athletics-women-s-marathon,Rahma Tahiri — Athletics Women's Marathon (2024),W0046,2024-ete,athletics,Athletics Women's Marathon,,,wikipedia
+2024-ete-W0035-beach-volleyball-men-s-beach-volleyball,Mohamed Abicha — Beach Volleyball Men's Beach Volleyball (2024),W0035,2024-ete,beach-volleyball,Beach Volleyball Men's Beach Volleyball,19,,wikipedia
+2024-ete-W0036-beach-volleyball-men-s-beach-volleyball,Zouheir El Graoui — Beach Volleyball Men's Beach Volleyball (2024),W0036,2024-ete,beach-volleyball,Beach Volleyball Men's Beach Volleyball,19,,wikipedia
+2024-ete-W0047-boxing-women-s-50-kg,Yasmine Moutaqui — Boxing Women's 50 kg (2024),W0047,2024-ete,boxing,Boxing Women's 50 kg,,,wikipedia
+2024-ete-W0048-boxing-women-s-54-kg,Widad Bertal — Boxing Women's 54 kg (2024),W0048,2024-ete,boxing,Boxing Women's 54 kg,,,wikipedia
+2024-ete-W0016-boxing-women-s-75-kg,Khadija El-Mardi — Boxing Women's 75 kg (2024),W0016,2024-ete,boxing,Boxing Women's 75 kg,,,wikipedia
+2024-ete-W0049-breaking-b-boys,Bilal Mallakh — Breaking B-Boys (2024),W0049,2024-ete,breaking,Breaking B-Boys,15,,wikipedia
+2024-ete-W0050-breaking-b-girls,Fatima El-Mamouny — Breaking B-Girls (2024),W0050,2024-ete,breaking,Breaking B-Girls,15,,wikipedia
+2024-ete-W0017-canoeing-men-s-kayak-cross,Mathis Soudi — Canoeing Men's Kayak Cross (2024),W0017,2024-ete,canoeing,Canoeing Men's Kayak Cross,33,,wikipedia
+2024-ete-W0051-canoeing-men-s-kayak-singles-1-000-metres,"Achraf El Aydi — Canoeing Men's Kayak Singles, 1,000 metres (2024)",W0051,2024-ete,canoeing,"Canoeing Men's Kayak Singles, 1,000 metres",,,wikipedia
+2024-ete-W0017-canoeing-men-s-kayak-singles-slalom,"Mathis Soudi — Canoeing Men's Kayak Singles, Slalom (2024)",W0017,2024-ete,canoeing,"Canoeing Men's Kayak Singles, Slalom",,,wikipedia
+2024-ete-W0053-cycling-men-s-bmx-racing,Dean Reeves — Cycling Men's BMX Racing (2024),W0053,2024-ete,cycling,Cycling Men's BMX Racing,,,wikipedia
+2024-ete-W0052-cycling-men-s-road-race-individual,"Achraf Ed Doghmy — Cycling Men's Road Race, Individual (2024)",W0052,2024-ete,cycling,"Cycling Men's Road Race, Individual",,,wikipedia
+2024-ete-W0020-equestrianism-mixed-dressage-individual,"Yessin Rahmouni — Equestrianism Mixed Dressage, Individual (2024)",W0020,2024-ete,equestrianism,"Equestrianism Mixed Dressage, Individual",42,,wikipedia
+2024-ete-W0054-equestrianism-mixed-three-day-event-individual,"Noor Slaoui — Equestrianism Mixed Three-Day Event, Individual (2024)",W0054,2024-ete,equestrianism,"Equestrianism Mixed Three-Day Event, Individual",45,,wikipedia
+2024-ete-W0023-fencing-men-s-epee-individual,"Houssam El Kord — Fencing Men's epee, Individual (2024)",W0023,2024-ete,fencing,"Fencing Men's epee, Individual",,,wikipedia
+2024-ete-W0055-fencing-women-s-foil-individual,"Youssra Zekrani — Fencing Women's Foil, Individual (2024)",W0055,2024-ete,fencing,"Fencing Women's Foil, Individual",,,wikipedia
+2024-ete-W0071-football-men-s-football,Abde Ezzalzouli — Football Men's Football (2024),W0071,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0057-football-men-s-football,Achraf Hakimi — Football Men's Football (2024),W0057,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0060-football-men-s-football,Adil Tahif — Football Men's Football (2024),W0060,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0058-football-men-s-football,Akram Nakach — Football Men's Football (2024),W0058,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0073-football-men-s-football,Amir Richardson — Football Men's Football (2024),W0073,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0061-football-men-s-football,Benjamin Bouchouari — Football Men's Football (2024),W0061,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0063-football-men-s-football,Bilal El Khannous — Football Men's Football (2024),W0063,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0070-football-men-s-football,El Mehdi Maouhoub — Football Men's Football (2024),W0070,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0062-football-men-s-football,Eliesse Ben Seghir — Football Men's Football (2024),W0062,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0074-football-men-s-football,Haytam Manaout — Football Men's Football (2024),W0074,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0065-football-men-s-football,Ilias Akhomach — Football Men's Football (2024),W0065,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0059-football-men-s-football,Mehdi Boukamir — Football Men's Football (2024),W0059,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0056-football-men-s-football,Munir El Kajoui — Football Men's Football (2024),W0056,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0072-football-men-s-football,Oussama El Azzouzi — Football Men's Football (2024),W0072,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0069-football-men-s-football,Oussama Targhalline — Football Men's Football (2024),W0069,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0067-football-men-s-football,Rachid Ghanimi — Football Men's Football (2024),W0067,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0064-football-men-s-football,Soufiane Rahimi — Football Men's Football (2024),W0064,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0068-football-men-s-football,Yassine Kechta — Football Men's Football (2024),W0068,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0066-football-men-s-football,Zakaria El Ouahdi — Football Men's Football (2024),W0066,2024-ete,football,Football Men's Football,3,bronze,wikipedia
+2024-ete-W0075-golf-women-s-individual,Ines Laklalech — Golf Women's Individual (2024),W0075,2024-ete,golf,Golf Women's Individual,52,,wikipedia
+2024-ete-W0076-judo-men-s-half-lightweight,Abderrahmane Boushita — Judo Men's Half-Lightweight (2024),W0076,2024-ete,judo,Judo Men's Half-Lightweight,,,wikipedia
+2024-ete-W0077-judo-men-s-half-middleweight,Achraf Moutii — Judo Men's Half-Middleweight (2024),W0077,2024-ete,judo,Judo Men's Half-Middleweight,,,wikipedia
+2024-ete-W0024-judo-women-s-half-lightweight,Soumiya Iraoui — Judo Women's Half-Lightweight (2024),W0024,2024-ete,judo,Judo Women's Half-Lightweight,,,wikipedia
+2024-ete-W0078-rowing-women-s-single-sculls,Majdouline El Allaoui — Rowing Women's Single Sculls (2024),W0078,2024-ete,rowing,Rowing Women's Single Sculls,31,,wikipedia
+2024-ete-W0079-shooting-men-s-trap,Driss Haffari — Shooting Men's Trap (2024),W0079,2024-ete,shooting,Shooting Men's Trap,10,,wikipedia
+2024-ete-W0080-skateboarding-women-s-park,Aya Asaqas — Skateboarding Women's Park (2024),W0080,2024-ete,skateboarding,Skateboarding Women's Park,22,,wikipedia
+2024-ete-W0028-surfing-men-s-shortboard,Ramzi Boukhiam — Surfing Men's Shortboard (2024),W0028,2024-ete,surfing,Surfing Men's Shortboard,,,wikipedia
+2024-ete-W0081-swimming-men-s-400-metres-freestyle,Ilias El Fallaki — Swimming Men's 400 metres Freestyle (2024),W0081,2024-ete,swimming,Swimming Men's 400 metres Freestyle,33,,wikipedia
+2024-ete-W0082-swimming-women-s-100-metres-breaststroke,Imane El Barodi — Swimming Women's 100 metres Breaststroke (2024),W0082,2024-ete,swimming,Swimming Women's 100 metres Breaststroke,34,,wikipedia
+2024-ete-W0032-taekwondo-women-s-flyweight,Oumaima El-Bouchti — Taekwondo Women's Flyweight (2024),W0032,2024-ete,taekwondo,Taekwondo Women's Flyweight,,,wikipedia
+2024-ete-W0083-taekwondo-women-s-heavyweight,Fatima-Ezzahra Aboufaras — Taekwondo Women's Heavyweight (2024),W0083,2024-ete,taekwondo,Taekwondo Women's Heavyweight,,,wikipedia
+2024-ete-W0084-triathlon-men-s-olympic-distance,Jawad Abdelmoula — Triathlon Men's Olympic Distance (2024),W0084,2024-ete,triathlon,Triathlon Men's Olympic Distance,,,wikipedia
+2024-ete-W0085-wrestling-men-s-super-heavyweight-greco-roman,"Oussama Assad — Wrestling Men's Super-Heavyweight, Greco-Roman (2024)",W0085,2024-ete,wrestling,"Wrestling Men's Super-Heavyweight, Greco-Roman",,,wikipedia

@@ -1,0 +1,22 @@
+uuid: 9cf55305-c259-4d33-86ed-13ade5821f4d
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - maroc_olympique_theme
+_core:
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: maroc_olympique_theme_help
+theme: maroc_olympique_theme
+region: content_above
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

@@ -1,0 +1,33 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.field.node.sport.field_description
+  - field.field.node.sport.field_name_en
+  - node.type.sport
+  module:
+  - text
+  - user
+id: node.sport.default
+targetEntityType: node
+bundle: sport
+mode: default
+content:
+  field_name_en:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {}
+    weight: 1
+    region: content
+  field_description:
+    type: text_default
+    label: hidden
+    settings: {}
+    third_party_settings: {}
+    weight: 2
+    region: content
+hidden:
+  langcode: true
+  links: true

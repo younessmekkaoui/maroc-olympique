@@ -1,0 +1,587 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.storage.node.field_athlete
+  - field.storage.node.field_edition
+  - field.storage.node.field_event
+  - field.storage.node.field_medal
+  - field.storage.node.field_sport
+  - field.storage.node.field_year
+  - node.type.athlete
+  - node.type.edition
+  - node.type.result
+  - node.type.sport
+  module:
+  - node
+  - options
+  - user
+id: mo_medals
+label: Tableau des médailles
+module: views
+description: Toutes les médailles marocaines (une ligne par médaillé).
+tag: maroc_olympique
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Tableau des médailles
+      fields:
+        field_year:
+          id: field_year
+          table: node__field_year
+          field: field_year
+          relationship: field_edition
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: Année
+          exclude: false
+          alter:
+            alter_text: false
+          element_label_colon: false
+          click_sort_column: value
+          type: number_integer
+          settings:
+            thousand_separator: ''
+            prefix_suffix: false
+          group_column: value
+          group_columns: []
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          relationship: field_edition
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: Jeux
+          exclude: false
+          alter:
+            alter_text: false
+          element_label_colon: false
+          click_sort_column: value
+          type: string
+          settings:
+            link_to_entity: true
+          group_column: value
+          group_columns: []
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+          entity_type: node
+          entity_field: title
+        title_1:
+          id: title_1
+          table: node_field_data
+          field: title
+          relationship: field_athlete
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: Athlète
+          exclude: false
+          alter:
+            alter_text: false
+          element_label_colon: false
+          click_sort_column: value
+          type: string
+          settings:
+            link_to_entity: true
+          group_column: value
+          group_columns: []
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+          entity_type: node
+          entity_field: title
+        field_sport:
+          id: field_sport
+          table: node__field_sport
+          field: field_sport
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: Sport
+          exclude: false
+          alter:
+            alter_text: false
+          element_label_colon: false
+          click_sort_column: target_id
+          type: entity_reference_label
+          settings:
+            link: true
+          group_column: value
+          group_columns: []
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        field_event:
+          id: field_event
+          table: node__field_event
+          field: field_event
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: Épreuve
+          exclude: false
+          alter:
+            alter_text: false
+          element_label_colon: false
+          click_sort_column: value
+          type: string
+          settings:
+            link_to_entity: false
+          group_column: value
+          group_columns: []
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        field_medal:
+          id: field_medal
+          table: node__field_medal
+          field: field_medal
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: Médaille
+          exclude: false
+          alter:
+            alter_text: false
+          element_label_colon: false
+          click_sort_column: value
+          type: list_default
+          settings: {}
+          group_column: value
+          group_columns: []
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+      pager:
+        type: full
+        options:
+          offset: 0
+          items_per_page: 50
+          total_pages: null
+          id: 0
+          tags:
+            next: ›
+            previous: ‹
+            first: «
+            last: »
+          expose:
+            items_per_page: false
+            items_per_page_label: Éléments par page
+            items_per_page_options: 25, 50, 100
+            items_per_page_options_all: false
+            items_per_page_options_all_label: '- Tous -'
+            offset: false
+            offset_label: Décalage
+          quantity: 9
+      exposed_form:
+        type: basic
+        options:
+          submit_button: Filtrer
+          reset_button: true
+          reset_button_label: Réinitialiser
+          exposed_sorts_label: Trier par
+          expose_sort_order: true
+          sort_asc_label: Croissant
+          sort_desc_label: Décroissant
+      access:
+        type: perm
+        options:
+          perm: access content
+      cache:
+        type: tag
+        options: {}
+      empty:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text_custom
+          empty: true
+          content: Aucune médaille ne correspond à ces filtres.
+          tokenize: false
+      sorts:
+        field_year_value:
+          id: field_year_value
+          table: node__field_year
+          field: field_year_value
+          relationship: field_edition
+          group_type: group
+          admin_label: ''
+          plugin_id: standard
+          order: DESC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      arguments: {}
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: boolean
+          operator: '='
+          value: '1'
+          group: 1
+          exposed: false
+          expose: &id001
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {}
+          is_grouped: false
+          entity_type: node
+          entity_field: status
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: bundle
+          operator: in
+          value:
+            result: result
+          group: 1
+          exposed: false
+          expose: *id001
+          is_grouped: false
+          entity_type: node
+          entity_field: type
+        default_langcode:
+          id: default_langcode
+          table: node_field_data
+          field: default_langcode
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: boolean
+          operator: '='
+          value: '1'
+          group: 1
+          exposed: false
+          expose: *id001
+          is_grouped: false
+          entity_type: node
+          entity_field: default_langcode
+        default_langcode_field_edition:
+          id: default_langcode_field_edition
+          table: node_field_data
+          field: default_langcode
+          relationship: field_edition
+          group_type: group
+          admin_label: ''
+          plugin_id: boolean
+          operator: '='
+          value: '1'
+          group: 1
+          exposed: false
+          expose: *id001
+          is_grouped: false
+          entity_type: node
+          entity_field: default_langcode
+        default_langcode_field_athlete:
+          id: default_langcode_field_athlete
+          table: node_field_data
+          field: default_langcode
+          relationship: field_athlete
+          group_type: group
+          admin_label: ''
+          plugin_id: boolean
+          operator: '='
+          value: '1'
+          group: 1
+          exposed: false
+          expose: *id001
+          is_grouped: false
+          entity_type: node
+          entity_field: default_langcode
+        field_medal_value:
+          id: field_medal_value
+          table: node__field_medal
+          field: field_medal_value
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: list_field
+          operator: not empty
+          value: {}
+          group: 1
+          exposed: false
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {}
+          is_grouped: false
+          reduce_duplicates: false
+        field_edition_target_id:
+          id: field_edition_target_id
+          table: node__field_edition
+          field: field_edition_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: entity_reference
+          operator: or
+          value: {}
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_edition_target_id_op
+            label: Édition
+            description: ''
+            use_operator: false
+            operator: field_edition_target_id_op
+            operator_limit_selection: false
+            operator_list: {}
+            identifier: edition
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          reduce_duplicates: false
+          sub_handler: default:node
+          widget: select
+          sub_handler_settings:
+            target_bundles:
+              edition: edition
+            sort:
+              field: field_year
+              direction: DESC
+            auto_create: false
+        field_sport_target_id:
+          id: field_sport_target_id
+          table: node__field_sport
+          field: field_sport_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: entity_reference
+          operator: or
+          value: {}
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_sport_target_id_op
+            label: Sport
+            description: ''
+            use_operator: false
+            operator: field_sport_target_id_op
+            operator_limit_selection: false
+            operator_list: {}
+            identifier: sport
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          reduce_duplicates: false
+          sub_handler: default:node
+          widget: select
+          sub_handler_settings:
+            target_bundles:
+              sport: sport
+            sort:
+              field: title
+              direction: ASC
+            auto_create: false
+        field_medal_value_1:
+          id: field_medal_value_1
+          table: node__field_medal
+          field: field_medal_value
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: list_field
+          operator: or
+          value: {}
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_medal_value_1_op
+            label: Médaille
+            description: ''
+            use_operator: false
+            operator: field_medal_value_1_op
+            operator_limit_selection: false
+            operator_list: {}
+            identifier: medaille
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          reduce_duplicates: false
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: table
+        options:
+          grouping: []
+          row_class: ''
+          default_row_class: true
+          columns:
+            field_year: field_year
+            title: title
+            title_1: title_1
+            field_sport: field_sport
+            field_event: field_event
+            field_medal: field_medal
+          default: field_year
+          info:
+            field_year:
+              sortable: true
+              default_sort_order: desc
+              align: ''
+              separator: ''
+              empty_column: false
+              responsive: ''
+            title:
+              sortable: true
+              default_sort_order: asc
+              align: ''
+              separator: ''
+              empty_column: false
+              responsive: ''
+            title_1:
+              sortable: true
+              default_sort_order: asc
+              align: ''
+              separator: ''
+              empty_column: false
+              responsive: ''
+            field_sport:
+              sortable: false
+              default_sort_order: asc
+              align: ''
+              separator: ''
+              empty_column: false
+              responsive: ''
+            field_event:
+              sortable: true
+              default_sort_order: asc
+              align: ''
+              separator: ''
+              empty_column: false
+              responsive: ''
+            field_medal:
+              sortable: true
+              default_sort_order: asc
+              align: ''
+              separator: ''
+              empty_column: false
+              responsive: ''
+          override: true
+          sticky: false
+          summary: ''
+          empty_table: false
+          caption: ''
+          description: ''
+          class: mo-table
+      row:
+        type: fields
+        options: {}
+      query:
+        type: views_query
+        options:
+          query_comment: ''
+          disable_sql_rewrite: false
+          distinct: true
+          replica: false
+          query_tags: []
+      relationships:
+        field_edition:
+          id: field_edition
+          table: node__field_edition
+          field: field_edition
+          relationship: none
+          group_type: group
+          admin_label: Édition
+          plugin_id: standard
+          required: true
+        field_athlete:
+          id: field_athlete
+          table: node__field_athlete
+          field: field_athlete
+          relationship: none
+          group_type: group
+          admin_label: Athlète
+          plugin_id: standard
+          required: true
+      use_ajax: false
+      header: {}
+      footer: {}
+      display_extenders: {}
+      rendering_language: '***LANGUAGE_language_content***'
+  page_1:
+    id: page_1
+    display_title: Page
+    display_plugin: page
+    position: 1
+    display_options:
+      path: tableau-des-medailles
+      menu:
+        type: none
+      display_extenders: {}
+      rendering_language: '***LANGUAGE_language_content***'

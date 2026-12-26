@@ -1,0 +1,28 @@
+name: 'Maroc Olympique'
+type: module
+description: "Morocco's Olympic history: content model, CSV migrations, statistics, blocks, Drush command and read-only JSON:API."
+package: 'Maroc Olympique'
+core_version_requirement: ^11.2
+configure: maroc_olympique.settings
+dependencies:
+  - drupal:block
+  - drupal:content_translation
+  - drupal:field
+  - drupal:jsonapi
+  - drupal:language
+  - drupal:locale
+  - drupal:migrate
+  - drupal:node
+  - drupal:options
+  - drupal:path
+  - drupal:text
+  - drupal:views
+  - migrate_plus:migrate_plus
+  - migrate_source_csv:migrate_source_csv
+  - migrate_tools:migrate_tools
+  - pathauto:pathauto
+  - token:token
+# Interface translations (fr, ar) ship with the module: Drupal's locale
+# module imports them with `drush locale:check && drush locale:update`.
+'interface translation project': maroc_olympique
+'interface translation server pattern': modules/custom/maroc_olympique/translations/%language.po

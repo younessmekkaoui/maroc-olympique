@@ -1,0 +1,21 @@
+uuid: 8c3a7d3e-5c87-4a97-b9e5-9cfe9bafb15a
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: HclJNEVtZRXMuiWiB9j1TDUXySsFMo7ci3ppJ2TCysU
+id: node.field_editions
+field_name: field_editions
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

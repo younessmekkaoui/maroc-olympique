@@ -1,0 +1,25 @@
+uuid: 4b7a31a8-42b8-4b2a-b457-1890302504b0
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_birth_year
+    - node.type.athlete
+_core:
+  default_config_hash: '-5r7rtVAiYn95dghWCtY9l67ttFY1As6ZGMz6WAuDd0'
+id: node.athlete.field_birth_year
+field_name: field_birth_year
+entity_type: node
+bundle: athlete
+label: 'Année de naissance (approx.)'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 1850
+  max: 2100
+  prefix: ''
+  suffix: ''
+field_type: integer

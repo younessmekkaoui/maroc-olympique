@@ -1,0 +1,23 @@
+uuid: 8d49af05-cc14-403f-88b1-dfa6ae4ba8b3
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_season
+    - node.type.edition
+  module:
+    - options
+_core:
+  default_config_hash: 5Ou7qGC60S-UypyI4gr6lr9I6ytKf772f3l-nnJScok
+id: node.edition.field_season
+field_name: field_season
+entity_type: node
+bundle: edition
+label: Saison
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

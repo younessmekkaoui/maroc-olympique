@@ -1,0 +1,20 @@
+{#
+/**
+ * @file
+ * "Key figures" block.
+ *
+ * Available variables:
+ * - items: list of figures, each with value, label and detail.
+ */
+#}
+<ul class="mo-key-stats">
+  {% for item in items %}
+    <li class="mo-key-stats__item">
+      <span class="mo-key-stats__value">{{ item.value }}</span>
+      <span class="mo-key-stats__label">{{ item.label }}</span>
+      {% if item.detail %}
+        <span class="mo-key-stats__detail">{{ item.detail }}</span>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

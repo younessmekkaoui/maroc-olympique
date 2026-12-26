@@ -1,0 +1,22 @@
+uuid: 088ad858-1d74-43f0-bcb0-71c2e0f41b7a
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: yB2f9Qeyzlv4KX2aa5DG_ywCzlzeR4gWbg7KCIultyA
+id: node.field_year
+field_name: field_year
+entity_type: node
+type: integer
+settings:
+  unsigned: true
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,103 @@
+uuid: 020c1f45-a2c6-490a-8236-4ecd9e0118fc
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.athlete.field_bio
+    - field.field.node.athlete.field_birth_year
+    - field.field.node.athlete.field_editions
+    - field.field.node.athlete.field_medalist
+    - field.field.node.athlete.field_sex
+    - field.field.node.athlete.field_sports
+    - node.type.athlete
+  module:
+    - path
+    - text
+_core:
+  default_config_hash: NzfYK375deA052W4BIZ5uCqfe8bbomE0FZNicA_KVk8
+id: node.athlete.default
+targetEntityType: node
+bundle: athlete
+mode: default
+content:
+  field_bio:
+    type: text_textarea
+    weight: 6
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_birth_year:
+    type: number
+    weight: 2
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_editions:
+    type: entity_reference_autocomplete
+    weight: 4
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_medalist:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_sex:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_sports:
+    type: entity_reference_autocomplete
+    weight: 3
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 20
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 40
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  promote: true
+  sticky: true
+  uid: true

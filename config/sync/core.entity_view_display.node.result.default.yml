@@ -1,0 +1,73 @@
+uuid: 726799c8-c8bc-4aa6-8862-77e26eeb7318
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.result.field_athlete
+    - field.field.node.result.field_edition
+    - field.field.node.result.field_event
+    - field.field.node.result.field_medal
+    - field.field.node.result.field_rank
+    - field.field.node.result.field_sport
+    - node.type.result
+  module:
+    - options
+    - user
+_core:
+  default_config_hash: VftPY2HRQ93_tpSXeyrA11c4z4SRoKQtxph8SGSfl8E
+id: node.result.default
+targetEntityType: node
+bundle: result
+mode: default
+content:
+  field_athlete:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_edition:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_event:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_medal:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_rank:
+    type: number_integer
+    label: inline
+    settings:
+      thousand_separator: ''
+      prefix_suffix: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_sport:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  langcode: true
+  links: true

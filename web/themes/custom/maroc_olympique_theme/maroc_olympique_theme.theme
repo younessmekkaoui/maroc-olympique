@@ -1,0 +1,23 @@
+<?php
+
+/**
+ * @file
+ * Theme functions for Maroc Olympique.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_preprocess_HOOK() for page templates.
+ *
+ * Adds the non-affiliation notice at the bottom of every page.
+ */
+function maroc_olympique_theme_preprocess_page(array &$variables): void {
+  $variables['page']['footer_bottom']['mo_disclaimer'] = [
+    '#type' => 'html_tag',
+    '#tag' => 'p',
+    '#attributes' => ['class' => ['mo-disclaimer']],
+    '#value' => t('Personal project — not affiliated with the Comité National Olympique Marocain.'),
+    '#weight' => 100,
+  ];
+}

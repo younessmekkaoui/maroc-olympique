@@ -1,0 +1,23 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - node.type.edition
+  module:
+  - node
+id: edition
+label: Édition
+type: canonical_entities:node
+pattern: jeux/[node:field_year]-[node:field_season:value]
+selection_criteria:
+  a2b02107-e073-59cb-a677-8fdf9ca6a736:
+    id: entity_bundle:node
+    negate: false
+    uuid: a2b02107-e073-59cb-a677-8fdf9ca6a736
+    context_mapping:
+      node: node
+    bundles:
+      edition: edition
+selection_logic: and
+weight: -10
+relationships: {}

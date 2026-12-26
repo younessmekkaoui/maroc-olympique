@@ -1,0 +1,25 @@
+label: النتائج
+display:
+  default:
+    display_options:
+      title: النتائج
+      fields:
+        field_athlete:
+          label: الرياضي
+        field_edition:
+          label: الألعاب
+        field_sport:
+          label: الرياضة
+        field_event:
+          label: المسابقة
+        field_rank:
+          label: الترتيب
+        field_medal:
+          label: الميدالية
+      exposed_form:
+        options:
+          submit_button: تصفية
+          reset_button_label: 'إعادة تعيين'
+      empty:
+        area_text_custom:
+          content: 'لا توجد نتائج مسجلة.'

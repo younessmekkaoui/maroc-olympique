@@ -1,0 +1,27 @@
+<?php
+
+/**
+ * @file
+ * Install hooks for the Maroc Olympique module.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_install().
+ *
+ * Runs after the module's configuration (content types, fields, views,
+ * Pathauto patterns) has been installed.
+ */
+function maroc_olympique_install(bool $is_syncing): void {
+  // During a config import (drush cim) the site settings below come from
+  // config/sync: do not overwrite them.
+  if ($is_syncing) {
+    return;
+  }
+  /** @var \Drupal\maroc_olympique\SiteSetup $setup */
+  $setup = \Drupal::service('maroc_olympique.site_setup');
+  $setup->ensureArabic();
+  $setup->configureSite();
+  $setup->placeLanguageSwitcher();
+}

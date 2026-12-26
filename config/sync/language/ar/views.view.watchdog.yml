@@ -1,0 +1,22 @@
+display:
+  default:
+    display_title: الافتراضي
+    display_options:
+      fields:
+        type:
+          label: النوع
+        timestamp:
+          label: التاريخ
+        message:
+          label: الرسالة
+        name:
+          label: مستخدم
+        link:
+          label: العمليات
+      exposed_form:
+        options:
+          reset_button_label: 'إعادة تعيين'
+      filters:
+        type:
+          expose:
+            label: النوع

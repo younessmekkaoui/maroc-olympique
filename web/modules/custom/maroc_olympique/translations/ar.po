@@ -1,0 +1,172 @@
+# Arabic translation of Maroc Olympique.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: maroc_olympique\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=((n==0)?0:((n==1)?1:((n==2)?2:((((n%100)>=3)&&((n%100)<=10))?3:((((n%100)>=11)&&((n%100)<=99))?4:5)))));\n"
+
+msgid "From the silver medal of Rhadi Ben Abdesselam in Rome in 1960 to the gold medals of Soufiane El Bakkali, this site presents every Olympic Games Morocco took part in: its athletes, sports, events, results and medals, built from public data."
+msgstr "من الميدالية الفضية لعبد السلام الراضي في روما سنة 1960 إلى الميداليات الذهبية لسفيان البقالي، يعرض هذا الموقع كل دورات الألعاب الأولمبية التي شارك فيها المغرب: رياضيوه ورياضاته ومسابقاته ونتائجه وميدالياته، اعتمادًا على بيانات عمومية."
+
+msgid "Latest Games"
+msgstr "آخر الألعاب"
+
+msgid "All the Games"
+msgstr "كل الدورات"
+
+msgid "Data sources"
+msgstr "مصادر البيانات"
+
+msgid "Results from 1896 to 2016: Kaggle dataset <a href=\":url\">\"120 years of Olympic history: athletes and results\"</a> by Randi H. Griffin, file athlete_events.csv, compiled from Sports Reference. Only the rows of Morocco (NOC code MAR) are used."
+msgstr "النتائج من 1896 إلى 2016: مجموعة بيانات Kaggle <a href=\":url\">«120 years of Olympic history: athletes and results»</a> من إعداد Randi H. Griffin، الملف athlete_events.csv، المجمّع من Sports Reference. لا تُستعمل إلا سطور المغرب (الرمز MAR)."
+
+msgid "Tokyo 2020 and Paris 2024: entered by hand from the Wikipedia articles <a href=\":tokyo\">Morocco at the 2020 Summer Olympics</a> and <a href=\":paris\">Morocco at the 2024 Summer Olympics</a>. Entries that still need checking are flagged in the data file."
+msgstr "طوكيو 2020 وباريس 2024: أُدخلت يدويًا انطلاقًا من مقالَي ويكيبيديا <a href=\":tokyo\">Morocco at the 2020 Summer Olympics</a> و<a href=\":paris\">Morocco at the 2024 Summer Olympics</a>. المعطيات التي ما تزال بحاجة إلى تحقق مُعلَّمة في ملف البيانات."
+
+msgid "Medal totals are checked against the Wikipedia article <a href=\":url\">Morocco at the Olympics</a>."
+msgstr "يُتحقق من مجموع الميداليات بالمقارنة مع مقال ويكيبيديا <a href=\":url\">Morocco at the Olympics</a>."
+
+msgid "Licences"
+msgstr "التراخيص"
+
+msgid "The Kaggle dataset is published under the CC0 1.0 licence (public domain dedication)."
+msgstr "مجموعة بيانات Kaggle منشورة بترخيص CC0 1.0 (إهداء إلى الملك العام)."
+
+msgid "Information taken from Wikipedia is available under the Creative Commons Attribution-ShareAlike licence (<a href=\":url\">CC BY-SA 4.0</a>). Credit: Wikipedia contributors."
+msgstr "المعلومات المأخوذة من ويكيبيديا متاحة بترخيص المشاع الإبداعي نسب المصنف - الترخيص بالمثل (<a href=\":url\">CC BY-SA 4.0</a>). الفضل لمساهمي ويكيبيديا."
+
+msgid "No photographs from news sites, federations or the National Olympic Committee are used on this site."
+msgstr "لا يستعمل هذا الموقع أي صورة مأخوذة من مواقع إخبارية أو جامعات رياضية أو من اللجنة الوطنية الأولمبية."
+
+msgid "Limits of the data"
+msgstr "حدود البيانات"
+
+msgid "The Kaggle dataset gives no rank to athletes who did not win a medal: their rank is left empty rather than guessed."
+msgstr "لا تعطي مجموعة بيانات Kaggle أي ترتيب للرياضيين غير الحائزين على ميداليات: يُترك ترتيبهم فارغًا بدل تخمينه."
+
+msgid "Birth years are approximate (year of the Games minus the age given by the source)."
+msgstr "سنوات الميلاد تقريبية (سنة الدورة ناقص العمر الوارد في المصدر)."
+
+msgid "In team events, each player is listed, but the team counts as a single medal in all the statistics."
+msgstr "في المسابقات الجماعية يُذكر كل لاعب، لكن الفريق يُحتسب ميدالية واحدة في كل الإحصائيات."
+
+msgid "Disclaimer"
+msgstr "تنبيه"
+
+msgid "Personal project — not affiliated with the Comité National Olympique Marocain."
+msgstr "مشروع شخصي — غير تابع للجنة الوطنية الأولمبية المغربية."
+
+msgid "This site is a portfolio project built by Youness Mekkaoui. It is not an official website and does not speak for any Olympic organisation."
+msgstr "هذا الموقع مشروع ضمن ملف أعمال يونس المكاوي. ليس موقعًا رسميًا ولا يتحدث باسم أي هيئة أولمبية."
+
+msgid "Sport: number of athletes"
+msgstr "الرياضة: عدد الرياضيين"
+
+msgid "Computed by the maroc_olympique.stats service."
+msgstr "محسوب بواسطة الخدمة maroc_olympique.stats."
+
+msgid "Sport: number of medals"
+msgstr "الرياضة: عدد الميداليات"
+
+msgid "Computed by the maroc_olympique.stats service (a team medal counts once)."
+msgstr "محسوب بواسطة الخدمة maroc_olympique.stats (ميدالية الفريق تُحتسب مرة واحدة)."
+
+msgid "Medals: @total (gold: @gold, silver: @silver, bronze: @bronze)"
+msgstr "الميداليات: @total (ذهبية: @gold، فضية: @silver، برونزية: @bronze)"
+
+msgid "Moroccan athletes and results"
+msgstr "الرياضيون المغاربة والنتائج"
+
+msgid "Olympic results"
+msgstr "النتائج الأولمبية"
+
+msgid "Moroccan athletes in this sport"
+msgstr "الرياضيون المغاربة في هذه الرياضة"
+
+msgid "Key figures"
+msgstr "أرقام رئيسية"
+
+msgid "Maroc Olympique"
+msgstr "المغرب الأولمبي"
+
+msgid "Olympic medals"
+msgstr "ميداليات أولمبية"
+
+msgid "@gold gold, @silver silver, @bronze bronze"
+msgstr "ذهبية: @gold، فضية: @silver، برونزية: @bronze"
+
+msgid "Games"
+msgstr "دورات"
+
+msgid "Summer and Winter"
+msgstr "صيفية وشتوية"
+
+msgid "Athletes"
+msgstr "الرياضيون"
+
+msgid "in the database"
+msgstr "في قاعدة البيانات"
+
+msgid "Best Games"
+msgstr "أفضل دورة"
+
+msgid "Athletes and medals per Games"
+msgstr "الرياضيون والميداليات حسب الدورة"
+
+msgid "Number of Moroccan athletes and medals at each Games"
+msgstr "عدد الرياضيين المغاربة والميداليات في كل دورة"
+
+msgid "Medals"
+msgstr "الميداليات"
+
+msgid "Countdown to Los Angeles 2028"
+msgstr "العد التنازلي: لوس أنجلوس 2028"
+
+msgid "Opening date"
+msgstr "تاريخ الافتتاح"
+
+msgid "ISO 8601 date with time zone, for example 2028-07-14T00:00:00-07:00."
+msgstr "تاريخ بصيغة ISO 8601 مع المنطقة الزمنية، مثلًا 2028-07-14T00:00:00-07:00."
+
+msgid "The date is not valid."
+msgstr "التاريخ غير صالح."
+
+msgid "Show the data as a table"
+msgstr "عرض البيانات في جدول"
+
+msgid "The @games Games have started!"
+msgstr "انطلقت ألعاب @games!"
+
+msgid "days"
+msgstr "يوم"
+
+msgid "until the opening of the @games Olympic Games, on @date."
+msgstr "على افتتاح الألعاب الأولمبية @games، يوم @date."
+
+msgid "The Games"
+msgstr "الألعاب"
+
+msgid "Medal table"
+msgstr "جدول الميداليات"
+
+msgid "Sports"
+msgstr "الرياضات"
+
+msgid "Sources"
+msgstr "المصادر"
+
+msgid "Countdown date and target Games."
+msgstr "تاريخ العد التنازلي والدورة المستهدفة."
+
+msgid "Morocco at the Olympic Games"
+msgstr "المغرب في الألعاب الأولمبية"
+
+msgid "Sources and legal notice"
+msgstr "المصادر والإشعارات"
+
+msgid "Maroc Olympique settings"
+msgstr "إعدادات المغرب الأولمبي"

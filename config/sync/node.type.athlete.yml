@@ -1,0 +1,13 @@
+uuid: c143f1b1-175b-4304-bbd6-13d10107ac83
+langcode: fr
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: X0Sps0noDNPa16ek3S9qYOXYx_UW9I9PPXx4A37RTxs
+name: Athlète
+type: athlete
+description: 'Un athlète marocain ayant participé aux Jeux.'
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: false

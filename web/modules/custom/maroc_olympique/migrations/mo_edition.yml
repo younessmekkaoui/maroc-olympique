@@ -1,0 +1,34 @@
+# Editions of the Games (one node per Games Morocco took part in).
+id: mo_edition
+label: 'Maroc Olympique : éditions'
+migration_tags:
+  - maroc_olympique
+source:
+  plugin: csv
+  path: 'mo-data://clean/editions.csv'
+  ids: [edition_id]
+process:
+  type:
+    plugin: default_value
+    default_value: edition
+  langcode:
+    plugin: default_value
+    default_value: fr
+  title: title_fr
+  field_year: year
+  field_season: season
+  field_host_city: city_fr
+  field_country: country_fr
+  field_athletes_count: athletes_count
+  field_summary/value: summary_fr
+  field_summary/format:
+    plugin: default_value
+    default_value: basic_html
+  status:
+    plugin: default_value
+    default_value: 1
+  uid:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: 'entity:node'

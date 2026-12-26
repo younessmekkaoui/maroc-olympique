@@ -1,0 +1,31 @@
+uuid: e253518c-65ae-4ec2-ba37-5827846c4962
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_athlete
+    - node.type.athlete
+    - node.type.result
+_core:
+  default_config_hash: gysxTCMjV9nrJqwNhaZmbaJM6Bt_NUk5Tg8HkL-kc6A
+id: node.result.field_athlete
+field_name: field_athlete
+entity_type: node
+bundle: result
+label: Athlète
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      athlete: athlete
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

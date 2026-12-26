@@ -1,0 +1,8 @@
+label: 'مصطلح تصنيف'
+display:
+  default:
+    display_title: الافتراضي
+    display_options:
+      exposed_form:
+        options:
+          reset_button_label: 'إعادة تعيين'

@@ -1,0 +1,26 @@
+uuid: 1230d7f0-5c66-4782-b17e-c6f930b0770a
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.athlete
+  module:
+    - node
+_core:
+  default_config_hash: 8D1bAoAswINeEhK-EwtUG4JKVMZKnLu2uw_0z2Y0oVk
+id: athlete
+label: Athlète
+type: 'canonical_entities:node'
+pattern: '/athletes/[node:title]'
+selection_criteria:
+  6fb4c350-1af6-5215-82b1-4a9a5875eff4:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      athlete: athlete
+    uuid: 6fb4c350-1af6-5215-82b1-4a9a5875eff4
+selection_logic: and
+weight: -9
+relationships: {  }

@@ -1,0 +1,22 @@
+uuid: 7ef9ba60-9def-4a3e-8e3e-ba0d652ba4b5
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - maroc_olympique_theme
+_core:
+  default_config_hash: eYL19CLDyinGTWYQfBD1DswWzglEotE_kHnHx3AxTXM
+id: maroc_olympique_theme_powered
+theme: maroc_olympique_theme
+region: footer_bottom
+weight: 0
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }

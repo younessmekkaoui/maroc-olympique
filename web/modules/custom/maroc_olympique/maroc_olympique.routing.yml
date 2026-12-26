@@ -1,0 +1,23 @@
+maroc_olympique.home:
+  path: '/accueil'
+  defaults:
+    _controller: '\Drupal\maroc_olympique\Controller\PageController::home'
+    _title: "Morocco at the Olympic Games"
+  requirements:
+    _permission: 'access content'
+
+maroc_olympique.sources:
+  path: '/sources'
+  defaults:
+    _controller: '\Drupal\maroc_olympique\Controller\PageController::sources'
+    _title: 'Sources and legal notice'
+  requirements:
+    _permission: 'access content'
+
+maroc_olympique.settings:
+  path: '/admin/config/system/maroc-olympique'
+  defaults:
+    _form: '\Drupal\maroc_olympique\Form\SettingsForm'
+    _title: 'Maroc Olympique settings'
+  requirements:
+    _permission: 'administer site configuration'

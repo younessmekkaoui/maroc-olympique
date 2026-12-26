@@ -1,0 +1,20 @@
+uuid: d16ec90e-bbd1-4e2b-8173-5015a67724b4
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.edition
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: 3K3m6jycqZvIwMBdpT0IFpRt3XZ_bujD2GyQRmqUcbI
+id: node.edition
+target_entity_type_id: node
+target_bundle: edition
+default_langcode: site_default
+language_alterable: false

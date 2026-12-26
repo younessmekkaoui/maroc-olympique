@@ -1,0 +1,20 @@
+uuid: d0001b17-7bef-4116-adc3-18d054c9b858
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.sport
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: mkHvpBTmz5UaT__z1OoEB4s3M230O25N4T7jsbrlDXg
+id: node.sport
+target_entity_type_id: node
+target_bundle: sport
+default_langcode: site_default
+language_alterable: false

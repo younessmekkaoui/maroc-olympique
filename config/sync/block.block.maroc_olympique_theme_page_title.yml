@@ -1,0 +1,20 @@
+uuid: 60f41663-c54d-482b-8543-5efa4b379587
+langcode: en
+status: true
+dependencies:
+  theme:
+    - maroc_olympique_theme
+_core:
+  default_config_hash: 6aOgWsNTXjqrDm98TXSAjP6qd2nCijD1xw45MrnbK-Y
+id: maroc_olympique_theme_page_title
+theme: maroc_olympique_theme
+region: content_above
+weight: -5
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

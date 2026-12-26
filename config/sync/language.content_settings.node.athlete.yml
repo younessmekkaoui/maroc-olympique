@@ -1,0 +1,20 @@
+uuid: c2f66738-804e-465c-b1a8-ecefb098c104
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.athlete
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: T-C_oOHyK4FSCyHEQtubcikastxXhfOCdRlTD32ZSm4
+id: node.athlete
+target_entity_type_id: node
+target_bundle: athlete
+default_langcode: site_default
+language_alterable: false

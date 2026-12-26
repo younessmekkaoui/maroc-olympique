@@ -1,0 +1,24 @@
+uuid: 15f3b29f-c7d5-47d9-9b3b-30cb620b79e0
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.edition
+  module:
+    - text
+_core:
+  default_config_hash: 9L6uSHd49IVv2Gw8SCamWJZpNgaZ2lzIEkjBDB3rc3k
+id: node.edition.field_summary
+field_name: field_summary
+entity_type: node
+bundle: edition
+label: Résumé
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

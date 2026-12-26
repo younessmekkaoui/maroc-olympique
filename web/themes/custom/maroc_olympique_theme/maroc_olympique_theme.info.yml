@@ -1,0 +1,23 @@
+name: 'Maroc Olympique'
+type: theme
+description: 'Olivero sub-theme for Maroc Olympique: Moroccan red and green accents, RTL support for Arabic.'
+package: 'Maroc Olympique'
+core_version_requirement: ^11.2
+base theme: olivero
+libraries:
+  - maroc_olympique_theme/global
+# A sub-theme must declare its regions again (same list as Olivero).
+regions:
+  header: Header
+  primary_menu: 'Primary menu'
+  secondary_menu: 'Secondary menu'
+  hero: 'Hero (full width)'
+  highlighted: Highlighted
+  breadcrumb: Breadcrumb
+  social: 'Social Bar'
+  content_above: 'Content Above'
+  content: Content
+  sidebar: Sidebar
+  content_below: 'Content Below'
+  footer_top: 'Footer Top'
+  footer_bottom: 'Footer Bottom'

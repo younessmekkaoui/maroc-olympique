@@ -1,0 +1,32 @@
+uuid: 44f13b69-c83e-4fe0-ab66-4c3b39cfa24c
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: Cbi830Geo-3khsMtu74Mw92To_ZN5qFRoj-h9_dx1BY
+id: node.field_medal
+field_name: field_medal
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: gold
+      label: Or
+    -
+      value: silver
+      label: Argent
+    -
+      value: bronze
+      label: Bronze
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

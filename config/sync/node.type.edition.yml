@@ -1,0 +1,13 @@
+uuid: 05a25ec9-070b-4acf-a997-30a0715b9669
+langcode: fr
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: W7yaVAqfbS9Nf1M6etr_ciuDjs_HcxoRB-5m9Fz4pIQ
+name: Édition
+type: edition
+description: 'Une participation du Maroc à une édition des Jeux olympiques.'
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: false

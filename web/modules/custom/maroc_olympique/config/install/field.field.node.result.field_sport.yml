@@ -1,0 +1,28 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.storage.node.field_sport
+  - node.type.result
+  - node.type.sport
+id: node.result.field_sport
+field_name: field_sport
+entity_type: node
+bundle: result
+label: Sport
+description: ''
+required: true
+translatable: false
+default_value: []
+default_value_callback: ''
+settings:
+  handler: default:node
+  handler_settings:
+    target_bundles:
+      sport: sport
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

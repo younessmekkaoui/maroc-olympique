@@ -1,0 +1,67 @@
+uuid: 2282fcfa-320d-4a59-a11e-374c7e936ba5
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.sport.field_description
+    - field.field.node.sport.field_name_en
+    - node.type.sport
+  module:
+    - path
+    - text
+_core:
+  default_config_hash: BFMTs7RLvugCMujr3N-zOoZkSqENTKwe9rCx8zquEIo
+id: node.sport.default
+targetEntityType: node
+bundle: sport
+mode: default
+content:
+  field_description:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_name_en:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 20
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 40
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  promote: true
+  sticky: true
+  uid: true

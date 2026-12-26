@@ -1,0 +1,21 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.storage.node.field_bio
+  - node.type.athlete
+  module:
+  - text
+id: node.athlete.field_bio
+field_name: field_bio
+entity_type: node
+bundle: athlete
+label: Biographie
+description: ''
+required: false
+translatable: true
+default_value: []
+default_value_callback: ''
+settings:
+  allowed_formats: []
+field_type: text_long

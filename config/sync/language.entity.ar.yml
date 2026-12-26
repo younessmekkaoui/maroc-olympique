@@ -1,0 +1,9 @@
+uuid: d5aaf241-7388-407e-b5ea-27562a9c2ffa
+langcode: fr
+status: true
+dependencies: {  }
+id: ar
+label: العربية
+direction: rtl
+weight: 0
+locked: false

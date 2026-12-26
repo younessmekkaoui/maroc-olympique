@@ -1,0 +1,21 @@
+uuid: c92cf9b0-35be-4f16-a8dc-737f21f32af2
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - text
+_core:
+  default_config_hash: kP4f8VyQ5_xfBeYmvdXvfucjOsgt3ayGVfBiB_5QzOw
+id: node.field_summary
+field_name: field_summary
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

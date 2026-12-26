@@ -1,0 +1,71 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.field.node.athlete.field_bio
+  - field.field.node.athlete.field_birth_year
+  - field.field.node.athlete.field_editions
+  - field.field.node.athlete.field_medalist
+  - field.field.node.athlete.field_sex
+  - field.field.node.athlete.field_sports
+  - node.type.athlete
+  module:
+  - options
+  - text
+  - user
+id: node.athlete.default
+targetEntityType: node
+bundle: athlete
+mode: default
+content:
+  field_sex:
+    type: list_default
+    label: inline
+    settings: {}
+    third_party_settings: {}
+    weight: 1
+    region: content
+  field_birth_year:
+    type: number_integer
+    label: inline
+    settings:
+      thousand_separator: ''
+      prefix_suffix: false
+    third_party_settings: {}
+    weight: 2
+    region: content
+  field_sports:
+    type: entity_reference_label
+    label: inline
+    settings: &id001
+      link: true
+    third_party_settings: {}
+    weight: 3
+    region: content
+  field_editions:
+    type: entity_reference_label
+    label: inline
+    settings: *id001
+    third_party_settings: {}
+    weight: 4
+    region: content
+  field_medalist:
+    type: boolean
+    label: inline
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {}
+    weight: 5
+    region: content
+  field_bio:
+    type: text_default
+    label: hidden
+    settings: {}
+    third_party_settings: {}
+    weight: 6
+    region: content
+hidden:
+  langcode: true
+  links: true

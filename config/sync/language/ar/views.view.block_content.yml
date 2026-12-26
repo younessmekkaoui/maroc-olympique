@@ -1,0 +1,10 @@
+display:
+  default:
+    display_title: الافتراضي
+    display_options:
+      fields:
+        operations:
+          label: العمليات
+      exposed_form:
+        options:
+          reset_button_label: 'إعادة تعيين'

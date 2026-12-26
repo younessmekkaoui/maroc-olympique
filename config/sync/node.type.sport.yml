@@ -1,0 +1,13 @@
+uuid: 39ff7bfc-7dce-4b56-bada-a8a63406e721
+langcode: fr
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: N419CKwwgB3zA47uOFfOe46PkQ3sgenETVOi5YXaiJU
+name: Sport
+type: sport
+description: 'Un sport olympique pratiqué par des athlètes marocains.'
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,31 @@
+uuid: 903bddf2-7d87-4882-a66b-47b045839344
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sports
+    - node.type.athlete
+    - node.type.sport
+_core:
+  default_config_hash: xJHjPFbMYzS5sk4QNExikBaolnefkFvA0D7Av0Ns8K0
+id: node.athlete.field_sports
+field_name: field_sports
+entity_type: node
+bundle: athlete
+label: Sports
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      sport: sport
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

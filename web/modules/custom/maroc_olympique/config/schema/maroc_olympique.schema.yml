@@ -1,0 +1,14 @@
+maroc_olympique.settings:
+  type: config_object
+  label: 'Maroc Olympique settings'
+  mapping:
+    countdown:
+      type: mapping
+      label: 'Countdown'
+      mapping:
+        games:
+          type: label
+          label: 'Games name'
+        date:
+          type: string
+          label: 'Opening date (ISO 8601, with time zone)'

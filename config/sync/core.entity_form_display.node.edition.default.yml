@@ -1,0 +1,99 @@
+uuid: 845ecde5-5618-41cc-8b81-1c475c480a6f
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.edition.field_athletes_count
+    - field.field.node.edition.field_country
+    - field.field.node.edition.field_host_city
+    - field.field.node.edition.field_season
+    - field.field.node.edition.field_summary
+    - field.field.node.edition.field_year
+    - node.type.edition
+  module:
+    - path
+    - text
+_core:
+  default_config_hash: KHMePL-33CBdaNnq0qcWQxe_z69dVSo477MnLQdHRsw
+id: node.edition.default
+targetEntityType: node
+bundle: edition
+mode: default
+content:
+  field_athletes_count:
+    type: number
+    weight: 5
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_country:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_host_city:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_season:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_summary:
+    type: text_textarea
+    weight: 6
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_year:
+    type: number
+    weight: 1
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 20
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 40
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  promote: true
+  sticky: true
+  uid: true

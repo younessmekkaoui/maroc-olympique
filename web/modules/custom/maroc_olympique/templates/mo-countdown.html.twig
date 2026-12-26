@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * Countdown to the next Games.
+ *
+ * Available variables:
+ * - games: name of the Games, for example "Los Angeles 2028".
+ * - target: opening date in ISO 8601 (read by js/countdown.js).
+ * - date_label: opening date, formatted for humans.
+ * - days: days left, computed by PHP.
+ * - is_over: TRUE once the Games have started.
+ */
+#}
+<div class="mo-countdown" data-mo-countdown="{{ target }}">
+  {% if is_over %}
+    <p class="mo-countdown__over">{{ 'The @games Games have started!'|t({'@games': games}) }}</p>
+  {% else %}
+    <p class="mo-countdown__value">
+      <span class="mo-countdown__days" data-mo-countdown-days>{{ days }}</span>
+      <span class="mo-countdown__unit">{{ 'days'|t }}</span>
+    </p>
+    <p class="mo-countdown__text">
+      {{ 'until the opening of the @games Olympic Games, on @date.'|t({'@games': games, '@date': date_label}) }}
+    </p>
+  {% endif %}
+</div>

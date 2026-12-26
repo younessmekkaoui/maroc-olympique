@@ -1,0 +1,10 @@
+# DDEV configuration for local development.
+# Start with: ddev start
+name: maroc-olympique
+type: drupal11
+docroot: web
+php_version: "8.3"
+webserver_type: nginx-fpm
+database:
+  type: mariadb
+  version: "10.11"

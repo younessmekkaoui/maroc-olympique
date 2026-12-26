@@ -1,0 +1,26 @@
+label: الألعاب
+display:
+  default:
+    display_options:
+      title: الألعاب
+      fields:
+        title:
+          label: الألعاب
+        field_year:
+          label: السنة
+        field_season:
+          label: الموسم
+        field_host_city:
+          label: المدينة
+        field_country:
+          label: البلد
+        field_athletes_count:
+          label: الرياضيون
+      exposed_form:
+        options:
+          submit_button: تصفية
+          reset_button_label: 'إعادة تعيين'
+  block_latest:
+    display_options:
+      title: 'آخر الألعاب'
+      block_description: 'آخر الألعاب'

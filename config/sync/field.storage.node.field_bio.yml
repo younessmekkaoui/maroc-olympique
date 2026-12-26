@@ -1,0 +1,21 @@
+uuid: 598639b5-7358-4e5b-b995-28b71ac34d92
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - text
+_core:
+  default_config_hash: WcIqMF1bO628gdcd8gWfbI14haa12tR3QPcWEzKs75Q
+id: node.field_bio
+field_name: field_bio
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

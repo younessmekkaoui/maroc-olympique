@@ -1,0 +1,24 @@
+uuid: 12bc3f96-6382-4bdc-a8e9-1b2d3eb18c83
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_bio
+    - node.type.athlete
+  module:
+    - text
+_core:
+  default_config_hash: spZb97fpa8kd1XFKtpQxWJ6v-obdJQacNUiJJpg25eI
+id: node.athlete.field_bio
+field_name: field_bio
+entity_type: node
+bundle: athlete
+label: Biographie
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

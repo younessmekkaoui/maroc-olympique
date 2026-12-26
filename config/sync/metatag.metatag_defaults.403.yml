@@ -1,0 +1,11 @@
+uuid: 5a6b61c9-35f2-45a6-b0e3-e8c54db6ec88
+langcode: fr
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: LvxVjof3cIMtLiLuTX7RwrzDMkzztGz8snF66lipmZw
+id: '403'
+label: 'page 403 accès refusé'
+tags:
+  canonical_url: '<none>'
+  shortlink: '<none>'

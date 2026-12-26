@@ -1,0 +1,36 @@
+uuid: e1b15ee2-cf9d-481d-9dac-6087d3dce581
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.sport.field_description
+    - field.field.node.sport.field_name_en
+    - node.type.sport
+  module:
+    - text
+    - user
+_core:
+  default_config_hash: '-Ye2zCSh1L3liBYjcl2t1EwaAddN4v2no1JctcOs9wg'
+id: node.sport.default
+targetEntityType: node
+bundle: sport
+mode: default
+content:
+  field_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_name_en:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  langcode: true
+  links: true

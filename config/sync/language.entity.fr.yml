@@ -1,0 +1,9 @@
+uuid: 23f96614-e8bb-4b85-840a-8b12eedebe3d
+langcode: fr
+status: true
+dependencies: {  }
+id: fr
+label: Français
+direction: ltr
+weight: 0
+locked: false

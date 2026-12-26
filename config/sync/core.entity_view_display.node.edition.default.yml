@@ -1,0 +1,74 @@
+uuid: ddf5234a-283d-4c59-b393-ad195744c2b6
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.edition.field_athletes_count
+    - field.field.node.edition.field_country
+    - field.field.node.edition.field_host_city
+    - field.field.node.edition.field_season
+    - field.field.node.edition.field_summary
+    - field.field.node.edition.field_year
+    - node.type.edition
+  module:
+    - options
+    - text
+    - user
+_core:
+  default_config_hash: tdkInG-NkzNcOlf17UcPJxc0xxxckGn15o6x08Mj53c
+id: node.edition.default
+targetEntityType: node
+bundle: edition
+mode: default
+content:
+  field_athletes_count:
+    type: number_integer
+    label: inline
+    settings:
+      thousand_separator: ''
+      prefix_suffix: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_country:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_host_city:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_season:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_summary:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_year:
+    type: number_integer
+    label: inline
+    settings:
+      thousand_separator: ''
+      prefix_suffix: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  langcode: true
+  links: true

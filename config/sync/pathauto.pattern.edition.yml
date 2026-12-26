@@ -1,0 +1,26 @@
+uuid: 863736c1-1566-4745-8481-1aedc42953cc
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.edition
+  module:
+    - node
+_core:
+  default_config_hash: aJpRzpAuPT9Hbk_8_KI468iWYfCllzQIIXDF7c-JUlU
+id: edition
+label: Édition
+type: 'canonical_entities:node'
+pattern: '/jeux/[node:field_year]-[node:field_season:value]'
+selection_criteria:
+  a2b02107-e073-59cb-a677-8fdf9ca6a736:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      edition: edition
+    uuid: a2b02107-e073-59cb-a677-8fdf9ca6a736
+selection_logic: and
+weight: -10
+relationships: {  }

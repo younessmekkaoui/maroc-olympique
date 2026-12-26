@@ -1,0 +1,546 @@
+athlete_id,name,sex,birth_year,sport_ids,edition_ids,is_medalist,source
+K45954,Abbes Harchi,M,1936,fencing,1960-ete,0,kaggle
+K65936,Abdallah Lahoucine,M,,cycling,1960-ete,0,kaggle
+W0071,Abde Ezzalzouli,M,,football,2024-ete,1,wikipedia
+K57820,Abdel Ali Kasbane,M,1963,athletics,1992-ete,0,kaggle
+K133709,Abdel Ali Zahraoui,M,,football,1972-ete,0,kaggle
+K33254,Abdel Aziz Essafoui,M,1971,wrestling,1996-ete,0,kaggle
+K104304,Abdel Aziz Sahre,M,1968,athletics,1988-ete|1996-ete,0,kaggle
+K117812,Abdel Aziz Tahir,M,1961,wrestling,1984-ete|1988-ete,0,kaggle
+K32052,Abdel Fattah El-Khattari,M,1977,football,2000-ete,0,kaggle
+K53296,Abdel Fattah Jafri,M,1950,football,1972-ete,0,kaggle
+K32075,Abdel Ghani El-Mansouri,M,,football,1964-ete,0,kaggle
+K43560,Abdel Ghani Guriguer,M,1970,athletics,1992-ete,0,kaggle
+K673,Abdel Hak Achik,M,1959,boxing,1988-ete,1,kaggle
+K111951,Abdel Hamid Slimani,M,1956,judo,1984-ete,0,kaggle
+K9523,Abdel Jabbar Bel Gnaoui,M,1942,basketball,1968-ete,0,kaggle
+K9592,Abdel Kader Belghiti,M,,boxing,1960-ete,0,kaggle
+K9894,Abdel Kader Ben Kamel,M,,weightlifting,1960-ete,0,kaggle
+K32094,Abdel Kader El-Mouaziz,M,1969,athletics,1996-ete|2000-ete,0,kaggle
+K38350,Abdel Kader Gangani,M,,boxing,1960-ete,0,kaggle
+K80879,Abdel Kader Mohamed,M,,football,1964-ete,0,kaggle
+K81863,Abdel Kader Morchid,M,,football,1964-ete,0,kaggle
+K82583,Abdel Kader Moukhtatif,M,,football,1964-ete,0,kaggle
+K32009,Abdel Krim El-Hadrioui,M,1972,football,1992-ete,0,kaggle
+K34227,Abdel Latif Fatihi,M,1951,boxing,1976-ete,0,kaggle
+K29203,Abdel Majid Al-Dolmy,M,1953,football,1984-ete,0,kaggle
+K44625,Abdel Majid Hadry,M,,football,1972-ete,0,kaggle
+K66263,Abdel Majid Lamris,M,1959,football,1984-ete,0,kaggle
+K81305,Abdel Majid Moncef,M,1961,athletics,1988-ete,0,kaggle
+K31916,Abdel Malek El-Aouad,M,1960,wrestling,1984-ete|1992-ete,0,kaggle
+K21146,Abdel Ouahed Idrissi Chorfi,M,1969,judo,1996-ete|2000-ete,0,kaggle
+K31994,Abdel Salem El-Ghrissi,M,1962,football,1984-ete,0,kaggle
+K80069,Abdel Wahed Ben Siamar Mimun,M,,basketball,1968-ete,0,kaggle
+K31891,Abdel-Karim El Haouari,M,1994,fencing,2012-ete,0,kaggle
+K25396,Abdelali Darra,M,1990,boxing,2012-ete,0,kaggle
+K32000,Abdelati El-Guesse,M,1993,athletics,2016-ete|2020-ete|2024-ete,0,kaggle|wikipedia
+K20146,Abdelatif Chemlal,M,1982,athletics,2004-ete,0,kaggle
+K87092,Abdelatif Noussir,M,1990,football,2012-ete,0,kaggle
+W0004,Abdelatif Sadiki,M,,athletics,2020-ete,0,wikipedia
+K8040,Abdelaziz Barrada,M,1989,football,2012-ete,0,kaggle
+K32706,Abdelaziz Ennaji El-Idrissi,M,1987,athletics,2008-ete,0,kaggle
+K68305,Abdelhadi Legdali,M,1966,table-tennis,1992-ete,0,kaggle
+K48,Abdelhak Aatakni,M,1988,boxing,2012-ete,0,kaggle
+K72764,Abdelhak Maach,M,,judo,1988-ete,0,kaggle
+K31896,Abdelhamid El Kaoutari,M,1990,football,2012-ete,0,kaggle
+W0011,Abdelhaq Nadir,M,,boxing,2020-ete,0,wikipedia
+K85761,Abdelillah Nhaila,M,1982,boxing,2008-ete,0,kaggle
+K135297,Abdelkader Al-Zrouri,M,1977,taekwondo,2004-ete|2008-ete,0,kaggle
+K44552,Abdelkader Hachlaf,M,1978,athletics,2008-ete,0,kaggle
+W0005,Abdelkarim Ben Zahra,M,,athletics,2020-ete,0,wikipedia
+K90052,Abdelkebir Ouaddar,M,1962,equestrianism,2016-ete|2020-ete,0,kaggle|wikipedia
+K33877,Abdellah Falil,M,1976,athletics,2008-ete,0,kaggle
+K66261,Abdellah Lamrani,M,,football,1972-ete,0,kaggle
+K118526,Abdellah Taouane,M,1967,boxing,1988-ete|1992-ete,0,kaggle
+K120228,Abdellah Tibazi,M,,boxing,1984-ete,0,kaggle
+K32020,Abdelmajid El-Hissouf,M,1993,athletics,2016-ete,0,kaggle
+K90116,Abdelmajid Oulmers,M,1978,football,2000-ete,0,kaggle
+K14084,Abderrahhime Bouramdane,M,1978,athletics,2008-ete|2012-ete,0,kaggle
+K42078,Abderrahim Al-Goumri,M,1976,athletics,2004-ete|2008-ete,0,kaggle
+K9917,Abderrahim Ben Redouane,M,1966,athletics,1996-ete,0,kaggle
+K65914,Abderrahim Lahcinia,M,1964,judo,1988-ete,0,kaggle
+W0037,Abderrahim Moum,M,,weightlifting,2020-ete,0,wikipedia
+K84255,Abderrahim Najm,M,1955,boxing,1976-ete,0,kaggle
+K118960,Abderrahim Tazi,M,,weightlifting,1960-ete|1964-ete,0,kaggle
+K83972,Abderrahman Naanaa,M,1965,wrestling,1988-ete|1992-ete,0,kaggle
+K108130,Abderrahman Sebti,M,1916,fencing,1960-ete,0,kaggle
+W0076,Abderrahmane Boushita,M,,judo,2024-ete,0,wikipedia
+K108107,Abderrahmane Sebbar,M,,basketball,1968-ete,0,kaggle
+K31969,Abderraouf El-Fassy,M,1940,fencing,1960-ete,0,kaggle
+K65879,Abderraouf Laghrissi,M,,basketball,1968-ete,0,kaggle
+K86173,Abderrazak Nijam,M,,football,1964-ete,0,kaggle
+K65930,Abdesselem Lahmidi,M,,shooting,1960-ete,0,kaggle
+K99601,Abdesselem Regragui,M,,gymnastics,1960-ete,0,kaggle
+K118961,Abdullah Tazi,M,,football,1972-ete,0,kaggle
+K67467,Aboubakr Al-Seddik Al-Lbida,M,1980,boxing,2012-ete,0,kaggle
+W0052,Achraf Ed Doghmy,M,,cycling,2024-ete,0,wikipedia
+W0051,Achraf El Aydi,M,,canoeing,2024-ete,0,wikipedia
+W0057,Achraf Hakimi,M,,football,2024-ete,1,wikipedia
+K59213,Achraf Kharroubi,M,1991,boxing,2016-ete,0,kaggle
+W0031,Achraf Mahboubi,M,,taekwondo,2020-ete,0,wikipedia
+W0077,Achraf Moutii,M,,judo,2024-ete,0,wikipedia
+K66206,Adam Lamhamedi,M,1996,alpine-skiing,2014-hiver,0,kaggle
+K20069,Adel Al-Chbouki,M,1971,football,2000-ete,0,kaggle
+K9522,Adil Bel Gaid,M,1971,judo,1996-ete|2000-ete|2004-ete,0,kaggle
+K9674,Adil Bellaz,M,1981,swimming,2004-ete,0,kaggle
+K57308,Adil El-Kaouch,M,1979,athletics,2000-ete|2004-ete,0,kaggle
+K54243,Adil Jelloul,M,1982,cycling,2012-ete,0,kaggle
+K56471,Adil Kaaba,M,1971,judo,1996-ete,0,kaggle
+W0060,Adil Tahif,M,,football,2024-ete,1,wikipedia
+K90049,Ahmad Ouachit,M,,alpine-skiing,1984-hiver|1988-hiver,0,kaggle
+K1524,Ahmed Ait Moulay,M,1965,alpine-skiing,1984-hiver|1988-hiver,0,kaggle
+K7900,Ahmed Al-Barki,M,1980,boxing,2012-ete,0,kaggle
+K6823,Ahmed Bahja,M,1971,football,1992-ete,0,kaggle
+K7710,Ahmed Barbach,M,,judo,1988-ete,0,kaggle
+K9530,Ahmed Bel Korchi,M,,football,1972-ete,0,kaggle
+K13905,Ahmed Bouazza,M,,boxing,1960-ete,0,kaggle
+K34021,Ahmed Faras,M,,football,1972-ete,0,kaggle
+K34572,Ahmed Fellat,M,,gymnastics,1960-ete,0,kaggle
+K67443,Ahmed Lazreg,M,1935,athletics,1960-ete,0,kaggle
+K84242,Ahmed Najah,M,,football,1972-ete,0,kaggle
+K89048,Ahmed Omar,M,,cycling,1960-ete,0,kaggle
+K100304,Ahmed Rhail,M,,cycling,1984-ete,0,kaggle
+K105800,Ahmed Sarir,M,1963,boxing,1992-ete,0,kaggle
+K82584,Aissa Moukrim,M,1964,boxing,1988-ete,0,kaggle
+K8166,Aissam Al-Barroudi,M,1978,football,2000-ete,0,kaggle
+K98621,Aissam Rami,M,1975,fencing,2004-ete|2008-ete,0,kaggle
+K102949,Akram Al-Roumani,M,1978,football,2000-ete,0,kaggle
+W0058,Akram Nakach,M,,football,2024-ete,1,wikipedia
+K80659,Al-Mahjoub M'jirih,M,,boxing,1984-ete|1988-ete,0,kaggle
+K59099,Al-Mehdi Al-Khalsi,M,1986,boxing,2008-ete|2012-ete,0,kaggle
+K118239,Al-Tahar Al-Tamsamani,M,1981,boxing,2000-ete|2004-ete|2008-ete,1,kaggle
+W0021,Ali Al-Ahrach,M,,equestrianism,2020-ete,0,wikipedia
+K9875,Ali Ben Dayan,M,,football,1964-ete,0,kaggle
+K13893,Ali Bouachra,M,1940,football,1964-ete,0,kaggle
+K33391,Ali Ettounsi,M,1966,athletics,1996-ete,0,kaggle
+K33606,Ali Ezzine,M,1978,athletics,2000-ete|2004-ete,1,kaggle
+K65728,Ali Lachkar,M,1950,wrestling,1972-ete|1976-ete|1984-ete,0,kaggle
+K90048,Ali Ouabbou,M,1941,boxing,1972-ete,0,kaggle
+K105683,Allah Saoudi,M,,athletics,1960-ete,0,kaggle
+K9521,Allal Bel Caid,M,1940,basketball,1968-ete,0,kaggle
+K9895,Allal Ben Kassou,M,,football,1964-ete,0,kaggle
+K9925,Amar Ben Siffedine,M,,football,1964-ete,0,kaggle
+K1521,"Amina ""Mina"" At Hammou",F,1978,athletics,2000-ete|2004-ete,0,kaggle
+K31899,Amine El Manaoui,M,1992,athletics,2012-ete,0,kaggle
+K32804,Amine Erbati,M,1981,football,2004-ete,0,kaggle
+K65617,Amine Lalou,M,1982,athletics,2004-ete|2008-ete,0,kaggle
+W0073,Amir Richardson,M,,football,2024-ete,1,wikipedia
+W0003,Anass Essayi,M,,athletics,2020-ete|2024-ete,0,wikipedia
+K1519,Anasse At El Abdia,M,1993,cycling,2016-ete,0,kaggle
+K108490,Anis Selmouni,M,1979,athletics,2008-ete,0,kaggle
+K57168,Anwar Kandafil,M,1973,wrestling,1996-ete,0,kaggle
+K68320,Asmae Leghzaoui,F,1976,athletics,2000-ete|2008-ete,0,kaggle
+W0043,Assia Raziki,F,,athletics,2024-ete,0,wikipedia
+K85773,Assmaa Niang,F,1983,judo,2016-ete|2020-ete,0,kaggle|wikipedia
+W0080,Aya Asaqas,F,,skateboarding,2024-ete,0,wikipedia
+K6320,Aziz Azim,M,1970,football,1992-ete,0,kaggle
+K59059,Aziz Khalfi,M,1973,wrestling,1996-ete,0,kaggle
+K65911,Aziz Lahbabi,M,1991,athletics,2012-ete,0,kaggle
+K90091,Aziz Ouhadi,M,1984,athletics,2012-ete|2016-ete,0,kaggle
+K98323,Azize Al-Raguig,M,1975,boxing,2000-ete,0,kaggle
+K90134,Azzeddine Ourahou,M,1985,football,2004-ete,0,kaggle
+K33586,Badou Ezaki,M,1959,football,1984-ete,0,kaggle
+K32034,Badr El-Kaddouri,M,1981,football,2004-ete,0,kaggle
+K44603,Badr-Eddine Haddioui,M,1989,boxing,2012-ete,0,kaggle
+K9849,Bakir Ben Aissa,M,1931,athletics,1960-ete|1964-ete,0,kaggle
+K31990,Ben Assou El-Ghazi,M,,athletics,1964-ete,0,kaggle
+W0061,Benjamin Bouchouari,M,,football,2024-ete,1,wikipedia
+W0063,Bilal El Khannous,M,,football,2024-ete,1,wikipedia
+W0049,Bilal Mallakh,M,,breaking,2024-ete,0,wikipedia
+K13962,Bouabid Bouden,M,1982,football,2004-ete,0,kaggle
+K31907,Boubker El-Afoui,M,1969,athletics,2000-ete,0,kaggle
+K111954,Boubker Slimani,M,1952,judo,1972-ete,0,kaggle
+K9527,Bouchaib Bel Kad,M,1967,athletics,1992-ete,0,kaggle
+K32095,Bouchaib El-Moubarki,M,1978,football,2000-ete|2004-ete,0,kaggle
+K134379,Bouchaib Zeroual,M,,shooting,1960-ete,0,kaggle
+K19506,Bouchra Chaabi,F,1981,athletics,2000-ete|2008-ete,0,kaggle
+K9899,Boujamaa Ben Khrief,M,,football,1972-ete,0,kaggle
+K48639,Boujemaa Hilmann,M,,boxing,1968-ete,0,kaggle
+K1528,Brahim Ait Sibrahim,M,1967,alpine-skiing,1984-hiver|1992-hiver,0,kaggle
+K56487,Brahim Al-Kaazouzi,M,1990,athletics,2016-ete,0,kaggle
+K9865,Brahim Ben Bouilla,M,1960,cycling,1984-ete,0,kaggle
+K14024,Brahim Boulami,M,1972,athletics,1996-ete|2000-ete,0,kaggle
+K51606,Brahim Id Abdellah,M,1968,alpine-skiing,1992-hiver,0,kaggle
+K52996,Brahim Izdag,M,1967,alpine-skiing,1992-hiver,0,kaggle
+K65925,Brahim Lahlafi,M,1968,athletics,1996-ete|2000-ete,1,kaggle
+K71114,Brahim Loksairi,M,,wrestling,1984-ete|1988-ete,0,kaggle
+K118104,Brahim Taleb,M,1982,athletics,2008-ete|2012-ete,0,kaggle
+K121452,Brahim Toughza,M,,wrestling,1976-ete,0,kaggle
+K66044,Btissam Boucif Lakhouad,F,1981,athletics,2008-ete|2012-ete,0,kaggle
+W0025,Btissam Sadini,F,,karate,2020-ete,0,wikipedia
+K4454,Chakir Ansari,M,1991,wrestling,2016-ete,0,kaggle
+K10109,Charles Bnitah,M,1907,fencing,1960-ete,0,kaggle
+K31999,Charles El-Gressy,M,1929,fencing,1960-ete,0,kaggle
+K5735,Choucri Atafi,M,1982,wrestling,2012-ete,0,kaggle
+W0018,Célia Jodar,F,,canoeing,2020-ete,0,wikipedia
+K118472,Darif Tanjaoui,M,,gymnastics,1960-ete,0,kaggle
+W0053,Dean Reeves,M,,cycling,2024-ete,0,wikipedia
+K7438,Driss Bamoos,M,1943,football,1964-ete,0,kaggle
+K32073,Driss El-Mamoun,M,,judo,1988-ete,0,kaggle
+K35100,Driss Fettouhi,M,1990,football,2012-ete,0,kaggle
+W0079,Driss Haffari,M,,shooting,2024-ete,0,wikipedia
+K65942,Driss Lahrichi,M,1998,swimming,2016-ete,0,kaggle
+K72802,Driss Maazouzi,M,1970,athletics,1996-ete,0,kaggle
+K82649,Driss Moussaid,M,1988,boxing,2008-ete,0,kaggle
+K82682,Driss Mouttaqui,M,1957,football,1984-ete,0,kaggle
+K73515,Driss Rahal Mahassine,M,1939,wrestling,1960-ete|1968-ete,0,kaggle
+W0022,El Ghali Boukaa,M,,equestrianism,2020-ete,0,wikipedia
+K74103,El Mehdi Al-Malki,M,1988,judo,2012-ete,0,kaggle
+W0070,El Mehdi Maouhoub,M,,football,2024-ete,1,wikipedia
+K59236,El-Arbi Khattabi,M,1967,athletics,1992-ete|2000-ete,0,kaggle
+K73614,El-Hassan Mahta,M,1966,alpine-skiing,1992-hiver,0,kaggle
+K25345,El-Hassania Darami,F,1954,athletics,1988-ete,0,kaggle
+K90069,El-Hussain Ouchla,M,1971,football,2000-ete,0,kaggle
+K44799,El-Mahjoub Hada,M,1970,athletics,1992-ete|2000-ete,0,kaggle
+K31991,El-Mehdi El-Ghazouani,M,1976,athletics,2000-ete,0,kaggle
+K44589,El-Moustafa Haddad,M,,sailing,1960-ete,0,kaggle
+W0062,Eliesse Ben Seghir,M,,football,2024-ete,1,wikipedia
+K32064,Embark Bouchaib El-Maachi,M,,athletics,1960-ete|1964-ete,0,kaggle
+K110193,Fadwa Sidi Madane,F,1995,athletics,2016-ete,0,kaggle
+W0039,Faid El Mostafa,M,,athletics,2024-ete,0,wikipedia
+K20507,Faissal Cherradi,M,1964,cross-country-skiing,1992-hiver,0,kaggle
+K65912,Faouzi Lahbi,M,1960,athletics,1984-ete|1988-ete,0,kaggle
+K118111,Farid Al-Talhaoui,M,1982,football,2004-ete,0,kaggle
+K28726,Farouk Al-Dioury,M,1943,basketball,1968-ete,0,kaggle
+K9878,Fatah Ben Farj,M,,boxing,1964-ete,0,kaggle
+K13906,Fathallah Bouazzaoui,M,,basketball,1968-ete,0,kaggle
+K4663,Fatima Aouam,F,1960,athletics,1988-ete,0,kaggle
+K31965,Fatima El-Faquir,F,,athletics,1972-ete,0,kaggle
+W0050,Fatima El-Mamouny,F,,breaking,2024-ete,0,wikipedia
+W0045,Fatima Ezzahra Gardadi,F,,athletics,2024-ete,0,wikipedia
+W0083,Fatima-Ezzahra Aboufaras,F,,taekwondo,2024-ete,0,wikipedia
+K32033,Fouad El-Kaam,M,1988,athletics,2016-ete,0,kaggle
+K33826,Fouad Fajari,M,1989,wrestling,2012-ete,0,kaggle
+K31949,Fouzi El-Brazi,M,1977,football,2000-ete,0,kaggle
+K108131,Ghalia Sebti,F,1969,alpine-skiing,1992-hiver,0,kaggle
+K82577,Ghazouani Mouhoub,M,,football,1972-ete,0,kaggle
+K120114,Ghizlane Thoudali,F,1984,taekwondo,2008-ete,0,kaggle
+K52999,Hafida Izem,F,1979,athletics,2004-ete,0,kaggle
+K44553,Halima Hachlaf,F,1989,athletics,2012-ete,0,kaggle
+K1517,Hamid Ait Bighrade,M,1976,boxing,2004-ete,0,kaggle
+K10583,Hamid Berhili,M,1964,boxing,1992-ete|1996-ete,0,kaggle
+K33607,Hamid Ezzine,M,1984,athletics,2008-ete|2012-ete|2016-ete,0,kaggle
+K53678,Hamid Janina,M,1959,football,1984-ete,0,kaggle
+K84682,Hamid Nater,M,1981,football,2000-ete,0,kaggle
+K90097,Hamid Oujebbad,M,,alpine-skiing,1984-hiver,0,kaggle
+K14173,Hammou Boutayeb,M,,athletics,1992-ete,0,kaggle
+K44599,Hammou Haddaoui Khadir,M,1937,wrestling,1960-ete,0,kaggle
+K29656,Hamza Doublali,M,1960,judo,1984-ete,0,kaggle
+W0009,Hamza Sahli,M,,athletics,2020-ete,0,wikipedia
+K90090,Hanane Ouhaddou,F,1982,athletics,2008-ete,0,kaggle
+K10098,Hasna Benhassi,F,1978,athletics,2000-ete|2004-ete|2008-ete,1,kaggle
+K65726,Hasnaa Lachgar,F,1990,boxing,2016-ete,0,kaggle
+K32085,Hassan El-Mech,M,,athletics,1968-ete,0,kaggle
+K45585,Hassan Hanini,M,1959,football,1984-ete,0,kaggle
+K65926,Hassan Lahmaoui,M,,alpine-skiing,1968-hiver,0,kaggle
+K65927,Hassan Lahmar,M,,boxing,1984-ete,0,kaggle
+K90066,Hassan Oucheikh,M,1976,boxing,2000-ete,0,kaggle
+K66130,Hayat Lambarki,F,1988,athletics,2012-ete|2016-ete,0,kaggle
+W0074,Haytam Manaout,M,,football,2024-ete,1,wikipedia
+K2169,Hicham Al-Siguni,M,1993,athletics,2012-ete|2016-ete,0,kaggle
+K4875,Hicham Arazi,M,1974,tennis,1996-ete|2004-ete,0,kaggle
+K9671,Hicham Bellani,M,1980,athletics,2004-ete,0,kaggle
+K13902,Hicham Bouaouiche,M,1974,athletics,1996-ete,0,kaggle
+K28382,Hicham Diddou,M,1975,alpine-skiing,1992-hiver,0,kaggle
+K28898,Hicham Dmiai,M,1971,football,1992-ete,0,kaggle
+K31890,Hicham El Guerrouj,M,1975,athletics,1996-ete|2000-ete|2004-ete,1,kaggle
+K79010,Hicham Mesbahi,M,1981,boxing,2000-ete|2004-ete|2008-ete,0,kaggle
+K84051,Hicham Nafil,M,1975,boxing,1996-ete|2004-ete,0,kaggle
+K53537,Hind Jamili,F,1999,canoeing,2016-ete,0,kaggle
+W0023,Houssam El-Kord,M,,fencing,2020-ete|2024-ete,0,wikipedia
+K59202,Houssine Kharja,M,1983,football,2012-ete,0,kaggle
+K3480,Hussain Ammouta,M,1970,football,1992-ete,0,kaggle
+W0027,Ibtissam Marirhi,F,,shooting,2020-ete,0,wikipedia
+W0065,Ilias Akhomach,M,,football,2024-ete,1,wikipedia
+W0081,Ilias El Fallaki,M,,swimming,2024-ete,0,wikipedia
+K8499,Imad Bassou,M,1993,judo,2016-ete,0,kaggle
+K84243,Imad Najah,M,1991,football,2012-ete,0,kaggle
+W0082,Imane El Barodi,F,,swimming,2024-ete,0,wikipedia
+W0075,Ines Laklalech,F,,golf,2024-ete,0,wikipedia
+K109056,"Ismal ""Smail"" Sghyr",M,1972,athletics,1996-ete,0,kaggle
+K20477,Issam Al-Chernoubi,M,1988,taekwondo,2012-ete,0,kaggle
+K9881,Jacques Ben Gualid,M,1918,fencing,1960-ete,0,kaggle
+K44606,Jaddor Hamadi Ben Haddou,M,,athletics,1968-ete,0,kaggle
+K2752,Jamal Al-Alioui,M,1982,football,2004-ete,0,kaggle
+K39944,Jaouad Gharib,M,1972,athletics,2004-ete|2008-ete,1,kaggle
+W0084,Jawad Abdelmoula,M,,triathlon,2024-ete,0,wikipedia
+K133725,Jawad Al-Zairi,M,1982,football,2000-ete,0,kaggle
+K104995,Jihane Samlal,F,1984,canoeing,2012-ete,0,kaggle
+K65944,Kabil Lahsen,M,1972,boxing,1996-ete,0,kaggle
+K13898,Kacem Bouallouche,M,1964,wrestling,1988-ete,0,kaggle
+K61230,Kacem Klifa,M,,gymnastics,1960-ete,0,kaggle
+K13891,Kaltoum Bouaasayriya,F,1983,athletics,2012-ete,0,kaggle
+K75144,Kamal Marjouane,M,1965,boxing,1988-ete|1992-ete,0,kaggle
+W0044,Kaoutar Farkoussi,F,,athletics,2024-ete,0,wikipedia
+K9900,Kareem Ben Kouar,M,1980,football,2000-ete,0,kaggle
+K2235,Karim Alami,M,1973,tennis,1992-ete|2000-ete,0,kaggle
+K14022,Kawtar Boulaid,F,1990,athletics,2016-ete,0,kaggle
+K118962,Kenza Tazi,F,1996,alpine-skiing,2014-hiver,0,kaggle
+K127932,Kenza Wahbi,F,1971,athletics,2004-ete,0,kaggle
+K154,Khadija Abbouda,F,1968,archery,2008-ete,0,kaggle
+K74900,Khadija Al-Mardi,F,1991,boxing,2016-ete,0,kaggle
+W0016,Khadija El-Mardi,F,,boxing,2020-ete|2024-ete,0,wikipedia
+K14025,Khalid Boulami,M,1970,athletics,1996-ete,1,kaggle
+K31901,Khalid El-Aabidi,M,1996,weightlifting,2016-ete,0,kaggle
+K31946,Khalid El-Bied,M,1956,football,1984-ete,0,kaggle
+K31948,Khalid El-Boumlili,M,1978,athletics,2004-ete,0,kaggle
+K120416,Khalid Mohamed Timoumi,M,1960,football,1984-ete,0,kaggle
+K98308,Khalid Raghib,M,1970,football,1992-ete,0,kaggle
+K98339,Khalid Rahilou,M,1966,boxing,1988-ete,0,kaggle
+K111568,Khalid Skah,M,1967,athletics,1992-ete|1996-ete,1,kaggle
+K120286,Khalid Tighazouine,M,1977,athletics,2000-ete,0,kaggle
+K31935,Khalifa El-Bakhti,M,,football,1972-ete,0,kaggle
+K57689,Khalifa Karouane,M,,wrestling,1968-ete,0,kaggle
+K32194,Khalil El-Yamani,M,1944,basketball,1968-ete,0,kaggle
+K536,Lahcen Abrami,M,1970,football,1992-ete,0,kaggle
+K1329,Lahcen Ahidous,M,1945,boxing,1964-ete|1968-ete,0,kaggle
+K73408,Lahcen Maghfour,M,1950,boxing,1972-ete,0,kaggle
+K90051,Lahcen Ouadani,M,1960,football,1984-ete,0,kaggle
+K1695,Lahcen Samsam Akka,M,1942,athletics,1964-ete|1972-ete,0,kaggle
+K9935,Lahlou Ben Youns,M,1965,athletics,1992-ete|1996-ete,0,kaggle
+K2684,Lahoussine Xavier Ali,M,1975,fencing,2008-ete|2012-ete,0,kaggle
+K51730,Larbi Ihardane,M,,football,1972-ete,0,kaggle
+K90099,Larbi Oukada,M,1946,athletics,1968-ete,0,kaggle
+K134380,Larbi Zroual,M,1971,athletics,1996-ete,0,kaggle
+W0030,Lina Khiyara,F,,swimming,2020-ete,0,wikipedia
+K50264,Lotfi Housnialaoui,M,1973,alpine-skiing,1988-hiver,0,kaggle
+K44604,Maha Haddioui,F,1988,golf,2016-ete|2020-ete,0,kaggle|wikipedia
+K90060,Mahdi Ouatine,M,1988,boxing,2008-ete,0,kaggle
+K90065,Mahjouba Oubtil,F,1983,boxing,2012-ete,0,kaggle
+W0078,Majdouline El Allaoui,F,,rowing,2024-ete,0,wikipedia
+K1696,Malika Al-Akkaoui,F,1988,athletics,2012-ete|2016-ete,0,kaggle
+K44619,Malika Hadky,F,,athletics,1972-ete,0,kaggle
+K2258,Mariem Alaoui Selsouli,F,1984,athletics,2008-ete,0,kaggle
+W0017,Mathis Soudi,M,,canoeing,2020-ete|2024-ete,0,wikipedia
+K134049,Mbarek Zarrougui,M,1954,boxing,1976-ete,0,kaggle
+K118528,Mehdi Al-Taouil,M,1983,football,2004-ete,0,kaggle
+W0059,Mehdi Boukamir,M,,football,2024-ete,1,wikipedia
+W0034,Mehdi Essadiq,M,,triathlon,2020-ete,0,wikipedia
+K82579,Mehdi Mouidi,M,1941,alpine-skiing,1968-hiver,0,kaggle
+K11320,Meriem Bidani,F,1972,taekwondo,2000-ete,0,kaggle
+K134328,Merouane Rajamakki Zemmama,M,1984,football,2004-ete,0,kaggle
+K32068,Messaoud El-Mahadi,M,1990,wrestling,2016-ete,0,kaggle
+K9851,Michel Ben Akoun,M,1936,wrestling,1960-ete,0,kaggle
+K1520,Miloud Ait Hammi,M,1978,boxing,2004-ete,0,kaggle
+K82811,Miloud M'Sellek,M,,gymnastics,1960-ete,0,kaggle
+K90096,Mimoun Ouitot,M,,alpine-skiing,1968-hiver,0,kaggle
+K135283,Mohamed Abdel Rahman Tati Zouita,M,,football,1972-ete,0,kaggle
+K674,Mohamed Abdelhak Achik,M,1965,boxing,1988-ete|1992-ete|1996-ete,1,kaggle
+K421,Mohamed Aberhoune,M,1989,football,2012-ete,0,kaggle
+W0035,Mohamed Abicha,M,,beach-volleyball,2020-ete|2024-ete,0,wikipedia
+K5092,Mohamed Al-Arjaoui,M,1987,boxing,2008-ete|2012-ete|2016-ete,0,kaggle
+K46917,Mohamed Al-Hazzaz,M,,football,1972-ete,0,kaggle
+K73829,Mohamed Al-Makdouf Layachi,M,1949,athletics,1972-ete,0,kaggle
+K3283,Mohamed Amanissi,M,1981,boxing,2008-ete,0,kaggle
+K3542,Mohamed Amsif,M,1989,football,2012-ete,0,kaggle
+K3562,Mohamed Amyn,M,1976,athletics,2004-ete,0,kaggle
+K4656,Mohamed Aomar,M,,alpine-skiing,1968-hiver,0,kaggle
+W0012,Mohamed Assaghir,M,,boxing,2020-ete,0,wikipedia
+K5837,Mohamed Atmani,M,1937,boxing,1960-ete,0,kaggle
+K104931,Mohamed Aziz Samadi,M,1970,football,1992-ete,0,kaggle
+K6814,Mohamed Bahamou,M,1945,wrestling,1972-ete|1976-ete,0,kaggle
+K8473,Mohamed Basri,M,1971,wrestling,1996-ete,0,kaggle
+K9866,Mohamed Ben Boujemaa,M,,shooting,1960-ete,0,kaggle
+K9869,Mohamed Ben Checkroun,M,1937,modern-pentathlon,1960-ete,0,kaggle
+K9892,Mohamed Ben Joullon,M,1926,fencing,1960-ete,0,kaggle
+K31889,Mohamed Ben Mohamed El Gourch,M,1936,cycling,1960-ete,0,kaggle
+K13910,Mohamed Boubekeur,M,,boxing,1960-ete,0,kaggle
+K13913,Mohamed Bouboud,M,1953,athletics,1972-ete,0,kaggle
+K13919,Mohamed Bouchara,M,,boxing,1968-ete,0,kaggle
+K31922,Mohamed El-Assri,M,1976,judo,2008-ete,0,kaggle
+K31933,Mohamed El-Badrioui,M,1971,football,1992-ete,0,kaggle
+K31970,Mohamed El-Filali,M,1945,football,1972-ete,0,kaggle
+K32002,Mohamed El-Hachimi,M,1981,athletics,2008-ete,0,kaggle
+K65723,Mohamed Gandoura Lacheb,M,,cycling,1960-ete,0,kaggle
+K45385,Mohamed Hamout,M,1994,boxing,2016-ete|2020-ete,0,kaggle|wikipedia
+K46492,Mohamed Hassane,M,,boxing,1960-ete,0,kaggle
+K52636,Mohamed Issangar,M,1965,athletics,1992-ete,0,kaggle
+K57672,Mohamed Karmous,M,1949,wrestling,1968-ete|1972-ete|1976-ete,0,kaggle
+K59192,Mohamed Kharbouch,M,1977,football,2000-ete,0,kaggle
+K65913,Mohamed Lahcen,M,,athletics,1960-ete,0,kaggle
+K66117,Mohamed Lamari,M,,football,1964-ete,0,kaggle
+K72765,Mohamed Maach,M,1958,judo,1984-ete,0,kaggle
+K78995,Mohamed Merzaq,M,,football,1972-ete,0,kaggle
+K79011,Mohamed Mesbahi,M,1969,boxing,1992-ete|1996-ete|2000-ete,0,kaggle
+K79274,Mohamed Meziane,M,1967,weightlifting,1992-ete,0,kaggle
+K80034,Mohamed Miloud,M,,weightlifting,1960-ete,0,kaggle
+K9907,Mohamed Moukrim Ben Mansour,M,1938,wrestling,1960-ete|1968-ete,0,kaggle
+K82671,Mohamed Moustaoui,M,1985,athletics,2008-ete|2012-ete,0,kaggle
+K90064,Mohamed Oubahim,M,1959,cross-country-skiing,1992-hiver,0,kaggle
+K98429,Mohamed Rais,M,1952,boxing,1976-ete,0,kaggle
+K98578,Mohamed Ramah,M,1986,shooting,2016-ete,0,kaggle
+K6374,Mohamed Rashid Azzouzi,M,1971,football,1992-ete,0,kaggle
+W0007,Mohamed Reda El Aaraby,M,,athletics,2020-ete,0,wikipedia
+K104342,Mohamed Sad,M,1935,athletics,1960-ete,0,kaggle
+K32191,Mohamed Sad El-Wardi,M,1972,athletics,2000-ete,0,kaggle
+K105682,Mohamed Saoud,M,1950,boxing,1976-ete,0,kaggle
+K108405,Mohamed Sekkat,M,,gymnastics,1960-ete,0,kaggle
+K113457,Mohamed Sourour,M,1940,boxing,1968-ete|1972-ete,0,kaggle
+W0006,Mohamed Tindouft,M,,athletics,2020-ete|2024-ete,0,wikipedia
+K134167,Mohamed Zbir,M,1966,boxing,1992-ete|1996-ete,0,kaggle
+K135276,Mohamed Zouaki Ben Tahar,M,1942,athletics,1960-ete,0,kaggle
+K2257,Mohammed Al-Alaoui,M,1944,basketball,1968-ete,0,kaggle
+K98057,Mohammed Rabii,M,1993,boxing,2016-ete,1,kaggle
+W0019,Mohcine El Kouraji,M,,cycling,2020-ete,0,wikipedia
+K134374,Moncef Zerka,M,1982,football,2004-ete,0,kaggle
+K112038,"Mostafa Al-Ismaili ""Smaili""",M,1997,athletics,2016-ete,0,kaggle
+W0002,Mostafa Smaili,M,,athletics,2020-ete,0,wikipedia
+K14006,Mouhcine Bouhlal,M,1970,football,1992-ete,0,kaggle
+K65943,Mouhcine Lahsaini,M,1986,cycling,2012-ete|2016-ete,0,kaggle
+W0041,Mouhcine Outalha,M,,athletics,2024-ete,0,wikipedia
+K20119,Mouhssin Al-Chehibi,M,1978,athletics,2000-ete|2004-ete|2008-ete,0,kaggle
+K106374,Moukhtar Sayed,M,1942,basketball,1968-ete,0,kaggle
+K100368,Moulay Ahmed Riadh,M,1948,basketball,1968-ete,0,kaggle
+K14172,Moulay Brahim Boutayeb,M,1967,athletics,1988-ete|1992-ete,1,kaggle
+K82563,Mouloud Moudakkar,M,1972,football,1992-ete,0,kaggle
+K9847,Mouna Ben Abderassoul,F,1984,taekwondo,2004-ete|2008-ete,0,kaggle
+K14121,Mounia Bourguigue,F,1975,taekwondo,2000-ete|2004-ete,0,kaggle
+K75255,Mourad Marofit,M,1982,athletics,2008-ete,0,kaggle
+K9595,Moustafa Belhmira,M,1950,judo,1972-ete,0,kaggle
+K9902,Moustafa Ben Lahbib,M,,boxing,1960-ete,0,kaggle
+K16254,Moustafa Buihamghet,M,1964,weightlifting,1996-ete,0,kaggle
+K31947,Moustafa El-Biyaz,M,1960,football,1984-ete,0,kaggle
+K32111,Moustafa El-Nechchadi,M,1963,athletics,1988-ete,0,kaggle
+K65717,Moustafa Lachaal,M,1964,athletics,1988-ete,0,kaggle
+K132153,Moustafa Yaghcha,M,,football,1972-ete,0,kaggle
+K90121,Mryem Oumezdi,F,1968,athletics,1988-ete,0,kaggle
+W0056,Munir El Kajoui,M,,football,2024-ete,1,wikipedia
+K659,Mustapha Achab,M,1970,football,1992-ete,0,kaggle
+K988,Mustapha Adnane,M,,weightlifting,1960-ete|1964-ete,0,kaggle
+K1073,Mustapha Afandi,M,1958,cycling,1984-ete,0,kaggle
+K32003,Mustapha El-Hadaoui,M,1961,football,1984-ete,0,kaggle
+K32197,Mustapha El-Zaghrari,M,,football,1972-ete,0,kaggle
+K33701,Mustapha Fadli,M,,boxing,1984-ete,0,kaggle
+K33753,Mustapha Fahim,M,,football,1964-ete,0,kaggle
+K84232,Mustapha Jaafar Naitlhou,M,1969,alpine-skiing,1992-hiver,0,kaggle
+K78967,Mustapha Merry,M,1958,football,1984-ete,0,kaggle
+K84254,Mustapha Najjari,M,,cycling,1984-ete,0,kaggle
+K108065,Mustapha Sdad,M,1970,athletics,2000-ete,0,kaggle
+K121486,Mustapha Tourki,M,1966,cross-country-skiing,1992-hiver,0,kaggle
+W0033,Nada Laaraj,F,,taekwondo,2020-ete,0,wikipedia
+K87083,Nadia Noujani,F,1982,athletics,2012-ete,0,kaggle
+K66270,Nadir Lamyaghri,M,1976,football,2004-ete,0,kaggle
+K7061,Naima Bakkal,F,1991,taekwondo,2016-ete,0,kaggle
+K32123,Naima El-Rhouati,F,1976,gymnastics,1996-ete,0,kaggle
+K32087,Naji El-Mekki,M,1935,modern-pentathlon|shooting,1960-ete,0,kaggle
+K32098,Nawal El-Moutawakel (-Bennis),F,1962,athletics,1984-ete,1,kaggle
+K111887,Nawal Slaoui,F,1967,alpine-skiing,1992-hiver,0,kaggle
+K11335,Nezha Bidouane,F,1970,athletics,1992-ete|2000-ete|2004-ete,1,kaggle
+K104996,Nizar Samlal,M,1979,canoeing,2000-ete,0,kaggle
+W0054,Noor Slaoui,F,,equestrianism,2024-ete,0,wikipedia
+W0042,Noura Ennadi,F,,athletics,2024-ete,0,wikipedia
+K74276,Noura Mana,F,1998,swimming,2016-ete,0,kaggle
+K84817,Noureddine Al-Naybet,M,1972,football,1992-ete,0,kaggle
+K3533,Noureddine Amrabat,M,1987,football,2012-ete,0,kaggle
+K13917,Noureddine Bouchaal,M,1971,alpine-skiing,1992-hiver,0,kaggle
+K14213,Noureddine Bouyahiaoui,M,1955,football,1984-ete,0,kaggle
+K20508,Noureddine Cherradi,M,,basketball,1968-ete,0,kaggle
+K56525,Noureddine Kacemi,M,1978,football,2000-ete,0,kaggle
+K112641,Noureddine Sobhi,M,1962,athletics,1988-ete,0,kaggle
+K21103,Omar Chokhmane,M,1948,athletics,1972-ete,0,kaggle
+K31895,Omar El Kaddouri,M,1991,football,2012-ete,0,kaggle
+K40034,Omar Ghizlat,M,1951,athletics,1968-ete|1972-ete,0,kaggle
+K44866,Omar Hajjami,M,1990,taekwondo,2016-ete,0,kaggle
+W0008,Othmane El Goumri,M,,athletics,2020-ete|2024-ete,0,wikipedia
+K31921,Otmane El-Assas,M,1979,football,2000-ete|2004-ete,0,kaggle
+W0032,Oumaima El-Bouchti,F,,taekwondo,2020-ete|2024-ete,0,wikipedia
+W0015,Oumayma Bel Ahbib,F,,boxing,2020-ete,0,wikipedia
+K113392,Oussama Al-Souaidy,M,1982,football,2004-ete,0,kaggle
+W0085,Oussama Assad,M,,wrestling,2024-ete,0,wikipedia
+W0072,Oussama El Azzouzi,M,,football,2024-ete,1,wikipedia
+W0001,Oussama Nabil,M,,athletics,2020-ete,0,wikipedia
+W0069,Oussama Targhalline,M,,football,2024-ete,1,wikipedia
+W0014,Rabab Cheddar,F,,boxing,2020-ete,0,wikipedia
+K4776,Rababe Arafi,F,1991,athletics,2016-ete|2020-ete,0,kaggle|wikipedia
+K31940,Rachid El-Basir,M,1969,athletics,1992-ete|1996-ete,1,kaggle
+K31986,Rachid El-Ghanmouni,M,1979,athletics,2004-ete,0,kaggle
+K32007,Rachid El-Haddak,M,1974,boxing,2004-ete,0,kaggle
+W0067,Rachid Ghanimi,M,,football,2024-ete,1,wikipedia
+K59269,Rachid Khdar,M,1968,wrestling,1992-ete,0,kaggle
+K60831,Rachid Kisri,M,1975,athletics,2012-ete|2016-ete,0,kaggle
+K100303,Rachid Rguig,M,1981,judo,2008-ete,0,kaggle
+K102967,Rachid Roussafi,M,1971,sailing,2000-ete,0,kaggle
+W0046,Rahma Tahiri,F,,athletics,2024-ete,0,wikipedia
+W0028,Ramzi Boukhiam,M,,surfing,2020-ete|2024-ete,0,wikipedia
+K9520,Rashid Bel Aziz,M,1968,wrestling,1996-ete,0,kaggle
+K51721,Reda Abdalaati Iguider,M,1987,athletics,2008-ete|2012-ete|2016-ete,1,kaggle
+K13953,Redouane Bouchtouk,M,1977,boxing,2004-ete|2008-ete,0,kaggle
+K9848,Rhadi Ben Abdesselam,M,1929,athletics,1960-ete,1,kaggle
+K135275,Rizlen Al-Zouak,F,1986,judo,2012-ete|2016-ete,0,kaggle
+W0010,Rkia El Moukim,F,,athletics,2020-ete,0,wikipedia
+K24827,Saad Dahan,M,1956,football,1984-ete,0,kaggle
+K59094,Saad Khalloqi,M,1978,swimming,2000-ete,0,kaggle
+K4667,Sad Aouita,M,1960,athletics,1984-ete|1988-ete,1,kaggle
+K10594,Sad Brioui,M,1975,athletics,2000-ete,0,kaggle
+K102102,Sad Rokbi,M,1970,football,1992-ete,0,kaggle
+K113393,Sad Souaken,M,,wrestling,1984-ete|1988-ete,0,kaggle
+K118448,Sad Tango,M,1971,wrestling,1992-ete,0,kaggle
+K5842,Safouane Attaf,M,1984,judo,2008-ete|2012-ete,0,kaggle
+K50263,Said Housni,M,,alpine-skiing,1968-hiver,0,kaggle
+K98076,Said Rachidi,M,1986,boxing,2008-ete,0,kaggle
+K35099,Salah Fettouh,M,1948,athletics,1972-ete,0,kaggle
+K48851,Salah Hissou,M,1972,athletics,1996-ete,1,kaggle
+K97788,Salah Qoqache,M,1967,athletics,1992-ete,0,kaggle
+K4751,Salaheddine Aqqal,M,1984,football,2004-ete,0,kaggle
+K2236,Salima El Ouali Al-Alami,F,1984,athletics,2012-ete|2016-ete,0,kaggle
+K6347,Sam Azoulay,M,,wrestling,1960-ete,0,kaggle
+K6367,Samir Azzimani,M,1978,alpine-skiing,2010-hiver,0,kaggle
+K2106,Samira Al-Raf,F,1974,athletics,2012-ete,0,kaggle
+K90058,Samira Ouass,F,1992,weightlifting,2016-ete,0,kaggle
+W0029,Samy Boutouil,M,,swimming,2020-ete,0,wikipedia
+K5734,Sanaa Atabrour,F,1989,taekwondo,2012-ete,0,kaggle
+K31945,Sara El-Bekri,F,1987,swimming,2008-ete|2012-ete,0,kaggle
+W0026,Sarah Fraincart,F,,rowing,2020-ete,0,wikipedia
+K90061,Seloua Ouaziz,F,1974,athletics,2000-ete,0,kaggle
+K1522,Seltana At Hammou,F,1980,athletics,2004-ete,0,kaggle
+K48520,Siham Al-Hilali,F,1986,athletics,2008-ete|2012-ete|2016-ete,0,kaggle
+K31893,Soufian El Hassnaoui,M,1989,football,2012-ete,0,kaggle
+K11322,Soufiane Bidaoui,M,1990,football,2012-ete,0,kaggle
+K31936,Soufiane El-Bakkali,M,1996,athletics,2016-ete|2020-ete|2024-ete,1,kaggle|wikipedia
+K44601,Soufiane Haddi,M,1991,cycling,2012-ete|2016-ete,0,kaggle
+W0064,Soufiane Rahimi,M,,football,2024-ete,1,wikipedia
+K14077,Soufiyan Bouqantar,M,1994,athletics,2012-ete|2016-ete|2020-ete,0,kaggle|wikipedia
+W0024,Soumiya Iraoui,F,,judo,2020-ete|2024-ete,0,wikipedia
+K65638,Soumiya Labani,F,1975,athletics,2012-ete,0,kaggle
+K6330,Tahar Aziz,M,1951,boxing,1968-ete,0,kaggle
+K104979,Tajeddine Sami,M,1982,football,2004-ete,0,kaggle
+K13999,Tarik Bouguetab,M,1981,athletics,2004-ete|2008-ete,0,kaggle
+K32031,Tarik El-Jarmouni,M,1978,football,2000-ete,0,kaggle
+K9896,Tijini Ben Kassou,M,1951,judo,1972-ete,0,kaggle
+K28752,Wiam Dislam,F,1988,taekwondo,2012-ete|2016-ete,0,kaggle
+W0048,Widad Bertal,F,,boxing,2024-ete,0,wikipedia
+K135277,Yacine Al-Zouaki,M,1980,weightlifting,2004-ete,0,kaggle
+K10781,Yahya Berrabah,M,1982,athletics,2004-ete|2008-ete,0,kaggle
+K79018,Yasmina Al-Mesfioui,F,1976,shooting,2012-ete,0,kaggle
+W0047,Yasmine Moutaqui,F,,boxing,2024-ete,0,wikipedia
+K98377,Yassine Al-Rahmouni,M,1985,equestrianism,2012-ete,0,kaggle
+K10211,Yassine Bensghir,M,1983,athletics,2008-ete,0,kaggle
+K54132,Yassine Jebbour,M,1992,football,2012-ete,0,kaggle
+W0068,Yassine Kechta,M,,football,2024-ete,1,wikipedia
+K82564,Yassine Moudatir,M,1989,judo,2012-ete,0,kaggle
+K56722,Yazid Kaissi,M,1981,football,2004-ete,0,kaggle
+W0020,Yessin Rahmouni,M,,equestrianism,2020-ete|2024-ete,0,wikipedia
+K1317,Younes Al-Ahamdi,M,1976,judo,2004-ete|2008-ete,0,kaggle
+W0013,Youness Baala,M,,boxing,2020-ete,0,wikipedia
+K31927,Youns El-Aynaoui,M,1972,tennis,1992-ete|2004-ete,0,kaggle
+K33089,Youns Es-Salhi,M,1993,athletics,2016-ete,0,kaggle
+K82566,Youns Moudrik,M,1978,athletics,2000-ete,0,kaggle
+K108406,Youns Sekkat,M,1974,taekwondo,2000-ete,0,kaggle
+K104241,Youssef Al-Safri,M,1977,football,2000-ete,0,kaggle
+K6408,Youssef Baba,M,1979,athletics,2000-ete|2004-ete|2008-ete,0,kaggle
+K20818,Youssef Chippo,M,1973,football,1992-ete,0,kaggle
+K133752,Youssra Zakarani,F,1995,fencing,2016-ete,0,kaggle
+W0055,Youssra Zekrani,F,,fencing,2024-ete,0,wikipedia
+K486,Zakaria Aboub,M,1980,football,2000-ete,0,kaggle
+W0066,Zakaria El Ouahdi,M,,football,2024-ete,1,wikipedia
+K65695,Zakaria Labyad,M,1993,football,2012-ete,0,kaggle
+K10420,Zakarya Bergdich,M,1989,football,2012-ete,0,kaggle
+K32040,Zhor El-Kamch,F,1973,athletics,2000-ete,0,kaggle
+K1525,Zied Ait Ouagram,M,1989,wrestling,2016-ete,0,kaggle
+W0038,Zied Ayet Ikram,M,,wrestling,2020-ete,0,wikipedia
+K33584,Zohra Ez Zahraoui,F,1984,boxing,2016-ete,0,kaggle
+K90062,Zohra Ouaziz (-Colombello),F,1970,athletics,1996-ete,0,kaggle
+K32117,Zouhair El-Ouardi,M,1977,athletics,2004-ete,0,kaggle
+K34391,Zouhair Feddal,M,1989,football,2012-ete,0,kaggle
+W0040,Zouhair Talbi,M,,athletics,2024-ete,0,wikipedia
+W0036,Zouheir El Graoui,M,,beach-volleyball,2020-ete|2024-ete,0,wikipedia

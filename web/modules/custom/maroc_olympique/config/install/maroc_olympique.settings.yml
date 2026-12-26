@@ -1,0 +1,6 @@
+# Countdown target. Verified: the LA28 opening ceremony is on Friday
+# 14 July 2028 (LA28 / IOC announcement). The ceremony time is not used:
+# the countdown targets the start of that day, Los Angeles time.
+countdown:
+  games: 'Los Angeles 2028'
+  date: '2028-07-14T00:00:00-07:00'

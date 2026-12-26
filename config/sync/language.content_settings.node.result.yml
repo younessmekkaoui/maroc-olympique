@@ -1,0 +1,20 @@
+uuid: 6951a644-8148-46ac-8c7e-9a4a1474fc3e
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.result
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+_core:
+  default_config_hash: 2Rwhl48kCa-8pDCkh69DEkMhn3RPpmxvKm-cNJkUJ8A
+id: node.result
+target_entity_type_id: node
+target_bundle: result
+default_langcode: site_default
+language_alterable: false

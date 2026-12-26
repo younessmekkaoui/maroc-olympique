@@ -1,0 +1,20 @@
+uuid: 81d3082b-ec04-4e04-b3c3-9892a2b9d7cc
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: zTH7xkMbg9kSkmxEGZkp3uym4cBOUo5EOKdXtQcXwm0
+id: node.field_medalist
+field_name: field_medalist
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

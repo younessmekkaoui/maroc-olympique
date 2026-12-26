@@ -1,0 +1,22 @@
+uuid: 67cfc3e4-0cb6-4dc3-9242-2f4ee5fcc73e
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: TxIFIswGHDOnjRorVbs9BZgvEzqOYM--OtxlvNvWSVg
+id: node.field_athletes_count
+field_name: field_athletes_count
+entity_type: node
+type: integer
+settings:
+  unsigned: true
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

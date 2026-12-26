@@ -1,0 +1,29 @@
+uuid: 59f688a5-c01e-4b28-90ac-a1c4d94df396
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: uuEsAq14ymaMKE2Li1aerb-Yn80Yjb-ndZAfoLFue_c
+id: node.field_sex
+field_name: field_sex
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: M
+      label: Homme
+    -
+      value: F
+      label: Femme
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

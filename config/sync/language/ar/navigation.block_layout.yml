@@ -1,0 +1,9 @@
+sections:
+  -
+    components:
+      3ff7be01-c8b0-4444-88f3-2364d7a8054e:
+        configuration:
+          label: المحتوى
+      283da777-e051-4571-8089-47633a9ce706:
+        configuration:
+          label: مستخدم

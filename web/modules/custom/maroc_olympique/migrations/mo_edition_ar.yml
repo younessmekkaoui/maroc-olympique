@@ -1,0 +1,40 @@
+# Arabic translation of the editions.
+id: mo_edition_ar
+label: 'Maroc Olympique : éditions (traduction arabe)'
+migration_tags:
+  - maroc_olympique
+source:
+  plugin: csv
+  path: 'mo-data://clean/editions.csv'
+  ids: [edition_id]
+process:
+  nid:
+    plugin: migration_lookup
+    migration: mo_edition
+    source: edition_id
+    no_stub: true
+  type:
+    plugin: default_value
+    default_value: edition
+  langcode:
+    plugin: default_value
+    default_value: ar
+  title:
+    plugin: skip_on_empty
+    method: row
+    source: title_ar
+  field_host_city: city_ar
+  field_country: country_ar
+  field_summary/value: summary_ar
+  field_summary/format:
+    plugin: default_value
+    default_value: basic_html
+  content_translation_source:
+    plugin: default_value
+    default_value: fr
+destination:
+  plugin: 'entity:node'
+  translations: true
+migration_dependencies:
+  required:
+    - mo_edition

@@ -1,0 +1,40 @@
+{#
+/**
+ * @file
+ * Chart of athletes and medals per Games.
+ *
+ * The <canvas> is drawn by js/medals-chart.js (Chart.js). The table holds
+ * the same data for screen readers and for visitors without JavaScript.
+ *
+ * Available variables:
+ * - caption: description of the chart.
+ * - rows: list of [Games, athletes, medals].
+ */
+#}
+<figure class="mo-medals-chart">
+  <div class="mo-medals-chart__canvas">
+    <canvas role="img" aria-label="{{ caption }}"></canvas>
+  </div>
+  <figcaption>{{ caption }}</figcaption>
+  <details class="mo-medals-chart__data">
+    <summary>{{ 'Show the data as a table'|t }}</summary>
+    <table class="mo-table">
+      <thead>
+        <tr>
+          <th scope="col">{{ 'Games'|t }}</th>
+          <th scope="col">{{ 'Athletes'|t }}</th>
+          <th scope="col">{{ 'Medals'|t }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in rows %}
+          <tr>
+            <th scope="row">{{ row.0 }}</th>
+            <td>{{ row.1 }}</td>
+            <td>{{ row.2 }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </details>
+</figure>

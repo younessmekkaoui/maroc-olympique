@@ -1,0 +1,21 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.storage.node.field_summary
+  - node.type.edition
+  module:
+  - text
+id: node.edition.field_summary
+field_name: field_summary
+entity_type: node
+bundle: edition
+label: Résumé
+description: ''
+required: false
+translatable: true
+default_value: []
+default_value_callback: ''
+settings:
+  allowed_formats: []
+field_type: text_long

@@ -1,0 +1,23 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - node.type.athlete
+  module:
+  - node
+id: athlete
+label: Athlète
+type: canonical_entities:node
+pattern: athletes/[node:title]
+selection_criteria:
+  6fb4c350-1af6-5215-82b1-4a9a5875eff4:
+    id: entity_bundle:node
+    negate: false
+    uuid: 6fb4c350-1af6-5215-82b1-4a9a5875eff4
+    context_mapping:
+      node: node
+    bundles:
+      athlete: athlete
+selection_logic: and
+weight: -9
+relationships: {}

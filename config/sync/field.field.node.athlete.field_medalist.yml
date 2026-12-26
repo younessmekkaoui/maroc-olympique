@@ -1,0 +1,23 @@
+uuid: fa61d4f7-8365-4742-97f9-ab1d09f184df
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_medalist
+    - node.type.athlete
+_core:
+  default_config_hash: MuSYwLBx7-eKbGMvfi8GIQjp3XnlRESAwkFyNHuf5to
+id: node.athlete.field_medalist
+field_name: field_medalist
+entity_type: node
+bundle: athlete
+label: Médaillé
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Oui
+  off_label: Non
+field_type: boolean

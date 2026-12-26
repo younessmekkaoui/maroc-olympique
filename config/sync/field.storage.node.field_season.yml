@@ -1,0 +1,29 @@
+uuid: 1e2b9075-38d7-45f8-ad51-cb6e96da7d72
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: VO_I7Tcnhno7UTlV8Okyd4gStKMAO4Z0zId_NPlkol8
+id: node.field_season
+field_name: field_season
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: ete
+      label: Été
+    -
+      value: hiver
+      label: Hiver
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

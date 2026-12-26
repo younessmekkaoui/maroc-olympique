@@ -1,0 +1,54 @@
+# Athletes. Names stay as in the sources: they are not translated.
+id: mo_athlete
+label: 'Maroc Olympique : athlètes'
+migration_tags:
+  - maroc_olympique
+source:
+  plugin: csv
+  path: 'mo-data://clean/athletes.csv'
+  ids: [athlete_id]
+process:
+  type:
+    plugin: default_value
+    default_value: athlete
+  langcode:
+    plugin: default_value
+    default_value: fr
+  title: name
+  field_sex: sex
+  field_birth_year:
+    plugin: skip_on_empty
+    method: process
+    source: birth_year
+  # "athletics|boxing" -> [nid, nid]
+  field_sports:
+    - plugin: skip_on_empty
+      method: process
+      source: sport_ids
+    - plugin: explode
+      delimiter: '|'
+    - plugin: migration_lookup
+      migration: mo_sport
+      no_stub: true
+  field_editions:
+    - plugin: skip_on_empty
+      method: process
+      source: edition_ids
+    - plugin: explode
+      delimiter: '|'
+    - plugin: migration_lookup
+      migration: mo_edition
+      no_stub: true
+  field_medalist: is_medalist
+  status:
+    plugin: default_value
+    default_value: 1
+  uid:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: 'entity:node'
+migration_dependencies:
+  required:
+    - mo_sport
+    - mo_edition

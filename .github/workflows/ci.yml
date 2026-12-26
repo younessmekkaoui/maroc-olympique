@@ -1,0 +1,49 @@
+# Runs the coding standards and the tests on every push.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  php:
+    name: phpcs + PHPUnit (PHP 8.3)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: gd, pdo_sqlite, sqlite3, mbstring, xml
+          coverage: none
+          tools: composer:v2
+
+      - name: Cache Composer packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/composer
+          key: composer-${{ hashFiles('composer.json', 'composer.lock') }}
+
+      - name: Install dependencies
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      - name: Coding standards (Drupal, DrupalPractice)
+        run: vendor/bin/phpcs
+
+      - name: Kernel tests
+        env:
+          # Kernel tests need a database: SQLite is enough.
+          SIMPLETEST_DB: 'sqlite://localhost//tmp/drupal-tests.sqlite'
+        run: vendor/bin/phpunit -c web/core/phpunit.xml.dist --testdox web/modules/custom/maroc_olympique/tests
+
+  python:
+    name: Data script tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas
+      - run: python -m unittest discover -s scripts -p "test_*.py" -v

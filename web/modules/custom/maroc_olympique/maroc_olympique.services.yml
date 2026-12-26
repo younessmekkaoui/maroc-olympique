@@ -1,0 +1,19 @@
+services:
+  # Computes the statistics (medals, editions, athletes...). Cached.
+  maroc_olympique.stats:
+    class: Drupal\maroc_olympique\StatsService
+    arguments: ['@entity_type.manager', '@cache.default', '@entity.repository']
+  # Alias so hooks and other classes can autowire the service by class name.
+  Drupal\maroc_olympique\StatsService: '@maroc_olympique.stats'
+
+  # One-off site settings applied on install (front page, Arabic, blocks).
+  maroc_olympique.site_setup:
+    class: Drupal\maroc_olympique\SiteSetup
+    arguments: ['@entity_type.manager', '@config.factory', '@theme_handler']
+  Drupal\maroc_olympique\SiteSetup: '@maroc_olympique.site_setup'
+
+  # Restricts JSON:API to the four Olympic content types.
+  maroc_olympique.jsonapi_route_subscriber:
+    class: Drupal\maroc_olympique\Routing\JsonApiRouteSubscriber
+    tags:
+      - { name: event_subscriber }

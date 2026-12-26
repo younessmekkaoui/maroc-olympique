@@ -1,0 +1,28 @@
+# Sports (French = original language of the node).
+# The "mo-data://" prefix is replaced by the real data folder in
+# MarocOlympiqueHooks::migrationPluginsAlter().
+id: mo_sport
+label: 'Maroc Olympique : sports'
+migration_tags:
+  - maroc_olympique
+source:
+  plugin: csv
+  path: 'mo-data://clean/sports.csv'
+  ids: [sport_id]
+process:
+  type:
+    plugin: default_value
+    default_value: sport
+  langcode:
+    plugin: default_value
+    default_value: fr
+  title: name_fr
+  field_name_en: name_en
+  status:
+    plugin: default_value
+    default_value: 1
+  uid:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: 'entity:node'

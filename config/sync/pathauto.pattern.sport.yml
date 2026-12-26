@@ -1,0 +1,26 @@
+uuid: 71d9299b-382c-4642-bdb4-2b3ca0b7ee70
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.sport
+  module:
+    - node
+_core:
+  default_config_hash: gJIFXDGTXOa3_HjbxznQAbuKXmgOPHWnch-CTLDF3yE
+id: sport
+label: Sport
+type: 'canonical_entities:node'
+pattern: '/sports/[node:title]'
+selection_criteria:
+  ec5facdb-10d2-54d3-8694-b7a03f6904af:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      sport: sport
+    uuid: ec5facdb-10d2-54d3-8694-b7a03f6904af
+selection_logic: and
+weight: -8
+relationships: {  }

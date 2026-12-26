@@ -1,0 +1,22 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.storage.node.field_year
+  - node.type.edition
+id: node.edition.field_year
+field_name: field_year
+entity_type: node
+bundle: edition
+label: Année
+description: ''
+required: true
+translatable: false
+default_value: []
+default_value_callback: ''
+settings:
+  min: 1896
+  max: 2100
+  prefix: ''
+  suffix: ''
+field_type: integer

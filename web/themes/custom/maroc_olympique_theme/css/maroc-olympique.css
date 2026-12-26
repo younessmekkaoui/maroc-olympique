@@ -1,0 +1,230 @@
+/**
+ * @file
+ * Maroc Olympique: styles added on top of Olivero.
+ *
+ * Colours: red #c1272d and green #006233 (flag of Morocco). Both pass
+ * WCAG AA contrast on white (5.6:1 and 7.6:1).
+ *
+ * Only logical properties are used (margin-inline-start, inset-inline-end,
+ * text-align: start...) so the layout flips by itself in Arabic (dir="rtl").
+ */
+
+:root {
+  --mo-red: #c1272d;
+  --mo-red-dark: #8f1d22;
+  --mo-green: #006233;
+  --mo-green-light: #e6f0ea;
+  --mo-gold: #8a6d00;
+  --mo-silver: #5f6770;
+  --mo-bronze: #8c4a1f;
+  --mo-radius: 0.5rem;
+}
+
+/* Arabic: a font with good Arabic glyphs, and slightly larger text. */
+[lang="ar"] body,
+html[lang="ar"] {
+  font-family: "Noto Naskh Arabic", "Segoe UI", Tahoma, "Arial", sans-serif;
+}
+html[lang="ar"] .text-content,
+html[lang="ar"] .mo-intro {
+  font-size: 1.125rem;
+  line-height: 1.9;
+}
+
+/* Thin green line under the header: a discreet Moroccan accent. */
+.site-header__fixable {
+  border-block-end: 4px solid var(--mo-green);
+}
+
+/* Keyboard focus is always clearly visible. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--mo-green);
+  outline-offset: 2px;
+}
+
+/* ---------- Sections of the home page ---------- */
+.mo-intro {
+  max-width: 60ch;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+.mo-section {
+  margin-block: 2.5rem;
+}
+.mo-section > h2,
+.mo-related > h2 {
+  padding-inline-start: 0.75rem;
+  border-inline-start: 6px solid var(--mo-red);
+}
+
+/* ---------- Key figures ---------- */
+.mo-key-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mo-key-stats__item {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border-block-start: 5px solid var(--mo-green);
+  border-radius: var(--mo-radius);
+  background: var(--mo-green-light);
+}
+.mo-key-stats__item:nth-child(even) {
+  border-block-start-color: var(--mo-red);
+}
+.mo-key-stats__value {
+  color: var(--mo-green);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.mo-key-stats__label {
+  font-weight: 600;
+}
+.mo-key-stats__detail {
+  color: #3d4248;
+  font-size: 0.875rem;
+}
+
+/* ---------- Chart ---------- */
+.mo-medals-chart {
+  margin: 0;
+}
+.mo-medals-chart__canvas {
+  position: relative;
+  height: 22rem;
+}
+.mo-medals-chart figcaption {
+  margin-block-start: 0.5rem;
+  color: #3d4248;
+  font-size: 0.875rem;
+}
+.mo-medals-chart__data summary {
+  cursor: pointer;
+  color: var(--mo-green);
+  font-weight: 600;
+}
+
+/* ---------- Countdown ---------- */
+.mo-countdown {
+  padding: 1.5rem;
+  color: #fff;
+  border-radius: var(--mo-radius);
+  background: linear-gradient(135deg, var(--mo-red-dark), var(--mo-red));
+}
+.mo-countdown p {
+  margin: 0;
+}
+.mo-countdown__value {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.mo-countdown__days {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.mo-countdown__unit {
+  font-size: 1.25rem;
+}
+
+/* ---------- Tables (Views and chart data) ---------- */
+.mo-table,
+.views-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.mo-table th,
+.mo-table td,
+.views-table th,
+.views-table td {
+  padding: 0.5rem 0.75rem;
+  text-align: start;
+  border-block-end: 1px solid #d3d7db;
+}
+.mo-table thead th,
+.views-table thead th {
+  color: #fff;
+  background: var(--mo-green);
+}
+.views-table thead th a {
+  color: #fff;
+}
+.views-table tbody tr:nth-child(even) {
+  background: #f6f7f8;
+}
+
+/* Medal labels in tables. */
+.field--name-field-medal {
+  font-weight: 700;
+}
+
+/* Exposed filters of the Views pages. */
+.views-exposed-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem 1.25rem;
+  margin-block-end: 1.5rem;
+  padding: 1rem;
+  border-radius: var(--mo-radius);
+  background: var(--mo-green-light);
+}
+
+/* Medal count on an edition page. */
+.mo-edition-medals {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  border-radius: var(--mo-radius);
+  background: var(--mo-green);
+  font-weight: 600;
+}
+
+/* ---------- Language switcher (header) ---------- */
+.language-switcher-language-url ul.links,
+#block-maroc-olympique-theme-language-switcher ul {
+  display: flex;
+  gap: 0.25rem 1rem;
+  margin-block: 0;
+  margin-inline: 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+.language-switcher-language-url li {
+  margin: 0;
+}
+.language-switcher-language-url a {
+  font-weight: 600;
+  text-decoration: none;
+}
+.language-switcher-language-url a.is-active {
+  color: var(--mo-green);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+/* ---------- Footer notice ---------- */
+.mo-disclaimer {
+  margin-block: 1rem 0;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 0.875rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

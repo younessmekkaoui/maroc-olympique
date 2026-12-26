@@ -1,0 +1,22 @@
+uuid: 0d640dea-77b2-4de2-8757-911d0700b202
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: KMee2tQNMkMFyo09kBgcf4zATDkWoVcyQP9esiE0rCY
+id: node.field_rank
+field_name: field_rank
+entity_type: node
+type: integer
+settings:
+  unsigned: true
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

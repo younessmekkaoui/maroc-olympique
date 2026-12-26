@@ -1,0 +1,23 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - node.type.sport
+  module:
+  - node
+id: sport
+label: Sport
+type: canonical_entities:node
+pattern: sports/[node:title]
+selection_criteria:
+  ec5facdb-10d2-54d3-8694-b7a03f6904af:
+    id: entity_bundle:node
+    negate: false
+    uuid: ec5facdb-10d2-54d3-8694-b7a03f6904af
+    context_mapping:
+      node: node
+    bundles:
+      sport: sport
+selection_logic: and
+weight: -8
+relationships: {}

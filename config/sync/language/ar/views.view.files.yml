@@ -1,0 +1,28 @@
+display:
+  default:
+    display_title: الافتراضي
+    display_options:
+      fields:
+        filename:
+          label: الاسم
+        filemime:
+          label: 'نوع MIME'
+        status:
+          label: الحالة
+        operations:
+          label: العمليات
+      exposed_form:
+        options:
+          reset_button_label: 'إعادة تعيين'
+      filters:
+        filemime:
+          expose:
+            label: 'نوع MIME'
+        status:
+          expose:
+            label: الحالة
+  page_2:
+    display_options:
+      fields:
+        type:
+          label: 'نوع الكيان'

@@ -1,0 +1,22 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.storage.node.field_birth_year
+  - node.type.athlete
+id: node.athlete.field_birth_year
+field_name: field_birth_year
+entity_type: node
+bundle: athlete
+label: Année de naissance (approx.)
+description: ''
+required: false
+translatable: false
+default_value: []
+default_value_callback: ''
+settings:
+  min: 1850
+  max: 2100
+  prefix: ''
+  suffix: ''
+field_type: integer

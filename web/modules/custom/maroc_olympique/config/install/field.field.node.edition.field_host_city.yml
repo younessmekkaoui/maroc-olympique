@@ -1,0 +1,18 @@
+langcode: fr
+status: true
+dependencies:
+  config:
+  - field.storage.node.field_host_city
+  - node.type.edition
+id: node.edition.field_host_city
+field_name: field_host_city
+entity_type: node
+bundle: edition
+label: Ville hôte
+description: ''
+required: false
+translatable: true
+default_value: []
+default_value_callback: ''
+settings: {}
+field_type: string

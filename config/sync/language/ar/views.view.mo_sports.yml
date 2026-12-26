@@ -1,0 +1,16 @@
+label: الرياضات
+display:
+  default:
+    display_options:
+      title: الرياضات
+      fields:
+        title:
+          label: الرياضة
+        mo_sport_athletes:
+          label: الرياضيون
+        mo_sport_medals:
+          label: الميداليات
+      exposed_form:
+        options:
+          submit_button: تصفية
+          reset_button_label: 'إعادة تعيين'

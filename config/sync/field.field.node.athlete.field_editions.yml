@@ -1,0 +1,31 @@
+uuid: 8e1d4797-f4d9-420e-adcd-fb036ab95247
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_editions
+    - node.type.athlete
+    - node.type.edition
+_core:
+  default_config_hash: y1sZjg3vHZjH9ghqUV67bdryodE3SKLS1wHPHwK4FwE
+id: node.athlete.field_editions
+field_name: field_editions
+entity_type: node
+bundle: athlete
+label: Éditions
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      edition: edition
+    sort:
+      field: field_year
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,35 @@
+label: جدول الميداليات
+display:
+  default:
+    display_options:
+      title: جدول الميداليات
+      fields:
+        field_year:
+          label: السنة
+        title:
+          label: الألعاب
+        title_1:
+          label: الرياضي
+        field_sport:
+          label: الرياضة
+        field_event:
+          label: المسابقة
+        field_medal:
+          label: الميدالية
+      exposed_form:
+        options:
+          submit_button: تصفية
+          reset_button_label: إعادة تعيين
+      filters:
+        field_edition_target_id:
+          expose:
+            label: الدورة
+        field_sport_target_id:
+          expose:
+            label: الرياضة
+        field_medal_value_1:
+          expose:
+            label: الميدالية
+      empty:
+        area_text_custom:
+          content: لا توجد ميداليات مطابقة لهذه المرشحات.

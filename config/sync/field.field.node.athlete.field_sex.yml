@@ -1,0 +1,23 @@
+uuid: 8ff424e1-035f-414d-b817-f1428f714625
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sex
+    - node.type.athlete
+  module:
+    - options
+_core:
+  default_config_hash: kQvd09qrSALZz20fq4xafWCfebXddRi7y0SREo2nxpc
+id: node.athlete.field_sex
+field_name: field_sex
+entity_type: node
+bundle: athlete
+label: Sexe
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

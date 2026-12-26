@@ -1,0 +1,114 @@
+year,season,athlete_name,sex,sport,event,rank,medal,todo_verify,note
+2020,Summer,Abdelati El Guesse,M,Athletics,Athletics Men's 800 metres,,,,Éliminé en demi-finale
+2020,Summer,Oussama Nabil,M,Athletics,Athletics Men's 800 metres,,,,Éliminé en demi-finale
+2020,Summer,Mostafa Smaili,M,Athletics,Athletics Men's 800 metres,,,,Éliminé en séries
+2020,Summer,Soufiane El Bakkali,M,Athletics,"Athletics Men's 1,500 metres",,,,Abandon en séries (DNF)
+2020,Summer,Anass Essayi,M,Athletics,"Athletics Men's 1,500 metres",,,,Éliminé en séries
+2020,Summer,Abdelatif Sadiki,M,Athletics,"Athletics Men's 1,500 metres",,,,Éliminé en demi-finale
+2020,Summer,Soufiyan Bouqantar,M,Athletics,"Athletics Men's 5,000 metres",,,,Éliminé en séries
+2020,Summer,Abdelkarim Ben Zahra,M,Athletics,"Athletics Men's 3,000 metres Steeplechase",,,,Éliminé en séries
+2020,Summer,Soufiane El Bakkali,M,Athletics,"Athletics Men's 3,000 metres Steeplechase",1,Gold,,Champion olympique (8:08.90)
+2020,Summer,Mohamed Tindouft,M,Athletics,"Athletics Men's 3,000 metres Steeplechase",13,,,Finale
+2020,Summer,Mohamed Reda El Aaraby,M,Athletics,Athletics Men's Marathon,11,,,
+2020,Summer,Othmane El Goumri,M,Athletics,Athletics Men's Marathon,9,,,
+2020,Summer,Hamza Sahli,M,Athletics,Athletics Men's Marathon,18,,,
+2020,Summer,Rababe Arafi,F,Athletics,Athletics Women's 800 metres,,,,Éliminée en demi-finale
+2020,Summer,Rababe Arafi,F,Athletics,"Athletics Women's 1,500 metres",,,,Abandon en séries (DNF)
+2020,Summer,Rkia El Moukim,F,Athletics,Athletics Women's Marathon,56,,,
+2020,Summer,Mohamed Hamout,M,Boxing,Boxing Men's Featherweight,,,,Battu en 1/16 de finale
+2020,Summer,Abdelhaq Nadir,M,Boxing,Boxing Men's Lightweight,,,,Battu en 1/16 de finale
+2020,Summer,Mohamed Assaghir,M,Boxing,Boxing Men's Light-Heavyweight,,,,Battu en 1/16 de finale
+2020,Summer,Youness Baala,M,Boxing,Boxing Men's Heavyweight,,,,Battu en 1/8 de finale
+2020,Summer,Rabab Cheddar,F,Boxing,Boxing Women's Flyweight,,,,Battue en 1/16 de finale
+2020,Summer,Oumayma Bel Ahbib,F,Boxing,Boxing Women's Welterweight,,,,Battue en 1/8 de finale
+2020,Summer,Khadija El-Mardi,F,Boxing,Boxing Women's Middleweight,,,,"Forfait (blessure), aucun combat"
+2020,Summer,Mathis Soudi,M,Canoeing,"Canoeing Men's Kayak Singles, Slalom",18,,,Éliminé en demi-finale
+2020,Summer,Célia Jodar,F,Canoeing,"Canoeing Women's Kayak Singles, Slalom",27,,,Éliminée en qualifications
+2020,Summer,Mohcine El Kouraji,M,Cycling,"Cycling Men's Road Race, Individual",,,,Abandon (DNF)
+2020,Summer,Yessin Rahmouni,M,Equestrianism,"Equestrianism Mixed Dressage, Individual",44,,,
+2020,Summer,Ali Al-Ahrach,M,Equestrianism,"Equestrianism Mixed Jumping, Individual",,,,Éliminé en qualifications
+2020,Summer,El Ghali Boukaa,M,Equestrianism,"Equestrianism Mixed Jumping, Individual",60,,,60e ex aequo
+2020,Summer,Abdelkebir Ouaddar,M,Equestrianism,"Equestrianism Mixed Jumping, Individual",63,,,
+2020,Summer,Ali Al-Ahrach,M,Equestrianism,"Equestrianism Mixed Jumping, Team",13,,,Concours par équipes
+2020,Summer,El Ghali Boukaa,M,Equestrianism,"Equestrianism Mixed Jumping, Team",13,,,Concours par équipes
+2020,Summer,Abdelkebir Ouaddar,M,Equestrianism,"Equestrianism Mixed Jumping, Team",13,,,Concours par équipes
+2020,Summer,Houssam El-Kord,M,Fencing,"Fencing Men's epee, Individual",,,,Battu en 1/8 de finale
+2020,Summer,Maha Haddioui,F,Golf,Golf Women's Individual,43,,,43e ex aequo
+2020,Summer,Soumiya Iraoui,F,Judo,Judo Women's Half-Lightweight,,,,-52 kg ; battue en 1/8 de finale
+2020,Summer,Assmaa Niang,F,Judo,Judo Women's Middleweight,,,,-70 kg ; battue en 1/16 de finale
+2020,Summer,Btissam Sadini,F,Karate,Karate Women's Kumite -61 kg,,,,"5e de sa poule, non qualifiée"
+2020,Summer,Sarah Fraincart,F,Rowing,Rowing Women's Single Sculls,29,,,
+2020,Summer,Ibtissam Marirhi,F,Shooting,Shooting Women's Skeet,16,,,16e des qualifications
+2020,Summer,Ramzi Boukhiam,M,Surfing,Surfing Men's Shortboard,,,,Battu au 3e tour
+2020,Summer,Samy Boutouil,M,Swimming,Swimming Men's 100 metres Freestyle,43,,,Séries
+2020,Summer,Lina Khiyara,F,Swimming,Swimming Women's 200 metres Freestyle,28,,,Séries
+2020,Summer,Achraf Mahboubi,M,Taekwondo,Taekwondo Men's Welterweight,7,,,-80 kg ; battu en repêchage
+2020,Summer,Oumaima El-Bouchti,F,Taekwondo,Taekwondo Women's Flyweight,,,,-49 kg ; battue en 1/8 de finale
+2020,Summer,Nada Laaraj,F,Taekwondo,Taekwondo Women's Featherweight,7,,,-57 kg ; battue en repêchage
+2020,Summer,Mehdi Essadiq,M,Triathlon,Triathlon Men's Olympic Distance,45,,,
+2020,Summer,Mohamed Abicha,M,Beach Volleyball,Beach Volleyball Men's Beach Volleyball,,,,"4e de poule, non qualifiés"
+2020,Summer,Zouheir El Graoui,M,Beach Volleyball,Beach Volleyball Men's Beach Volleyball,,,,"4e de poule, non qualifiés"
+2020,Summer,Abderrahim Moum,M,Weightlifting,Weightlifting Men's Lightweight,14,,,-73 kg
+2020,Summer,Zied Ayet Ikram,M,Wrestling,"Wrestling Men's Welterweight, Greco-Roman",16,,,-77 kg
+2024,Summer,Abdelati El Guesse,M,Athletics,Athletics Men's 800 metres,,,,Éliminé en séries (forfait au repêchage)
+2024,Summer,Anass Essayi,M,Athletics,"Athletics Men's 1,500 metres",,,,Éliminé en demi-finale
+2024,Summer,Mohamed Tindouft,M,Athletics,"Athletics Men's 3,000 metres Steeplechase",12,,,Finale
+2024,Summer,Soufiane El Bakkali,M,Athletics,"Athletics Men's 3,000 metres Steeplechase",1,Gold,,Champion olympique (8:06.05)
+2024,Summer,Faid El Mostafa,M,Athletics,"Athletics Men's 3,000 metres Steeplechase",,,1,Éliminé en séries ; vérifier l'ordre prénom/nom
+2024,Summer,Othmane El Goumri,M,Athletics,Athletics Men's Marathon,18,,,
+2024,Summer,Zouhair Talbi,M,Athletics,Athletics Men's Marathon,35,,,
+2024,Summer,Mouhcine Outalha,M,Athletics,Athletics Men's Marathon,,,,Abandon (DNF)
+2024,Summer,Noura Ennadi,F,Athletics,Athletics Women's 400 metres Hurdles,,,,Éliminée en demi-finale
+2024,Summer,Assia Raziki,F,Athletics,Athletics Women's 800 metres,,,,Disqualifiée (DSQ)
+2024,Summer,Kaoutar Farkoussi,F,Athletics,Athletics Women's Marathon,39,,,
+2024,Summer,Fatima Ezzahra Gardadi,F,Athletics,Athletics Women's Marathon,11,,,
+2024,Summer,Rahma Tahiri,F,Athletics,Athletics Women's Marathon,,,,Abandon (DNF)
+2024,Summer,Yasmine Moutaqui,F,Boxing,Boxing Women's 50 kg,,,,Battue en 1/16 de finale
+2024,Summer,Widad Bertal,F,Boxing,Boxing Women's 54 kg,,,,Battue en quart de finale
+2024,Summer,Khadija El-Mardi,F,Boxing,Boxing Women's 75 kg,,,,Battue en quart de finale
+2024,Summer,Bilal Mallakh,M,Breaking,Breaking B-Boys,15,,,Nom de scène : Billy
+2024,Summer,Fatima El-Mamouny,F,Breaking,Breaking B-Girls,15,,,Nom de scène : Elmamouny
+2024,Summer,Mathis Soudi,M,Canoeing,"Canoeing Men's Kayak Singles, Slalom",,,1,16e de la demi-finale ; rang final à confirmer
+2024,Summer,Mathis Soudi,M,Canoeing,Canoeing Men's Kayak Cross,33,,,
+2024,Summer,Achraf El Aydi,M,Canoeing,"Canoeing Men's Kayak Singles, 1,000 metres",,,,Éliminé en quart de finale
+2024,Summer,Achraf Ed Doghmy,M,Cycling,"Cycling Men's Road Race, Individual",,,,Abandon (DNF)
+2024,Summer,Dean Reeves,M,Cycling,Cycling Men's BMX Racing,,,1,22e des quarts de finale ; rang final à confirmer
+2024,Summer,Yessin Rahmouni,M,Equestrianism,"Equestrianism Mixed Dressage, Individual",42,,,
+2024,Summer,Noor Slaoui,F,Equestrianism,"Equestrianism Mixed Three-Day Event, Individual",45,,1,"Sexe déduit du tableau (1 homme, 1 femme)"
+2024,Summer,Houssam El Kord,M,Fencing,"Fencing Men's epee, Individual",,,,Battu en 1/16 de finale
+2024,Summer,Youssra Zekrani,F,Fencing,"Fencing Women's Foil, Individual",,,,Battue en 1/32 de finale
+2024,Summer,Munir El Kajoui,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Achraf Hakimi,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Akram Nakach,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Mehdi Boukamir,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Adil Tahif,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Benjamin Bouchouari,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Eliesse Ben Seghir,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Bilal El Khannous,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Soufiane Rahimi,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Ilias Akhomach,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Zakaria El Ouahdi,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Rachid Ghanimi,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Yassine Kechta,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Oussama Targhalline,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,El Mehdi Maouhoub,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Abde Ezzalzouli,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Oussama El Azzouzi,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Amir Richardson,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Haytam Manaout,M,Football,Football Men's Football,3,Bronze,1,Wikipedia : 18 joueurs dans le tableau des sports mais 19 dans l'effectif ; vérifier qui a joué
+2024,Summer,Ines Laklalech,F,Golf,Golf Women's Individual,52,,,
+2024,Summer,Abderrahmane Boushita,M,Judo,Judo Men's Half-Lightweight,,,,-66 kg ; battu en 1/16 de finale
+2024,Summer,Achraf Moutii,M,Judo,Judo Men's Half-Middleweight,,,,-81 kg ; battu en 1/16 de finale
+2024,Summer,Soumiya Iraoui,F,Judo,Judo Women's Half-Lightweight,,,,-52 kg ; battue en 1/16 de finale
+2024,Summer,Majdouline El Allaoui,F,Rowing,Rowing Women's Single Sculls,31,,,
+2024,Summer,Driss Haffari,M,Shooting,Shooting Men's Trap,10,,,10e des qualifications
+2024,Summer,Aya Asaqas,F,Skateboarding,Skateboarding Women's Park,22,,,Qualifications
+2024,Summer,Ramzi Boukhiam,M,Surfing,Surfing Men's Shortboard,,,,Battu au 3e tour
+2024,Summer,Ilias El Fallaki,M,Swimming,Swimming Men's 400 metres Freestyle,33,,,Séries
+2024,Summer,Imane El Barodi,F,Swimming,Swimming Women's 100 metres Breaststroke,34,,,Séries
+2024,Summer,Oumaima El-Bouchti,F,Taekwondo,Taekwondo Women's Flyweight,,,,-49 kg ; battue en 1/8 de finale puis en repêchage
+2024,Summer,Fatima-Ezzahra Aboufaras,F,Taekwondo,Taekwondo Women's Heavyweight,,,,+67 kg ; battue en 1/8 de finale
+2024,Summer,Jawad Abdelmoula,M,Triathlon,Triathlon Men's Olympic Distance,,,,"Doublé (LAP), pas de classement"
+2024,Summer,Mohamed Abicha,M,Beach Volleyball,Beach Volleyball Men's Beach Volleyball,19,,,
+2024,Summer,Zouheir El Graoui,M,Beach Volleyball,Beach Volleyball Men's Beach Volleyball,19,,,
+2024,Summer,Oussama Assad,M,Wrestling,"Wrestling Men's Super-Heavyweight, Greco-Roman",,,,-130 kg ; battu en 1/8 de finale

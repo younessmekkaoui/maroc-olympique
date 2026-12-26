@@ -1,0 +1,6 @@
+_core:
+  default_config_hash: 6jxn7R_DjDRoUoY2d5xH3GvQo5bD8QRCa6c19VPbkig
+langcode: fr
+countdown:
+  games: 'Los Angeles 2028'
+  date: '2028-07-14T00:00:00-07:00'

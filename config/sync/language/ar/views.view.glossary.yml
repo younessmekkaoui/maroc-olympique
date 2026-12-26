@@ -1,0 +1,12 @@
+display:
+  default:
+    display_title: الافتراضي
+    display_options:
+      fields:
+        title:
+          label: العنوان
+        name:
+          label: المؤلف
+      exposed_form:
+        options:
+          reset_button_label: 'إعادة تعيين'

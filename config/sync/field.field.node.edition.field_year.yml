@@ -1,0 +1,25 @@
+uuid: 9e1e933a-834b-443b-84a2-6b8b4d2059eb
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_year
+    - node.type.edition
+_core:
+  default_config_hash: FLiRlFGZDpdifypZoYjLMxRLGmONi2dwNgWOtm3U0lg
+id: node.edition.field_year
+field_name: field_year
+entity_type: node
+bundle: edition
+label: Année
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 1896
+  max: 2100
+  prefix: ''
+  suffix: ''
+field_type: integer

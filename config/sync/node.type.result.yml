@@ -1,0 +1,13 @@
+uuid: 1424eddc-42ab-405a-a7dc-352a53bff91c
+langcode: fr
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: rTFoHncsCDaPSJFsidWez1i7m9gxzWBefOCsqic0eOw
+name: Résultat
+type: result
+description: "Le résultat d'un athlète dans une épreuve d'une édition."
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,39 @@
+label: الرياضيون
+display:
+  default:
+    display_options:
+      title: الرياضيون
+      fields:
+        title:
+          label: الرياضي
+        field_sex:
+          label: الجنس
+        field_birth_year:
+          label: الميلاد (تقريبي)
+        field_sports:
+          label: الرياضات
+        field_medalist:
+          label: حائز على ميدالية
+      exposed_form:
+        options:
+          submit_button: تصفية
+          reset_button_label: إعادة تعيين
+      filters:
+        title:
+          expose:
+            label: الاسم
+        field_sports_target_id:
+          expose:
+            label: الرياضة
+        field_sex_value:
+          expose:
+            label: الجنس
+        field_editions_target_id:
+          expose:
+            label: الدورة
+        field_medalist_value:
+          expose:
+            label: الحائزون على ميداليات فقط
+      empty:
+        area_text_custom:
+          content: لا يوجد رياضي مطابق لهذه المعايير.

@@ -1,0 +1,10 @@
+# Olivero builds its colour palette from base_primary_color.
+# #c1272d is the red of the Moroccan flag (contrast 5.6:1 on white).
+mobile_menu_all_widths: 0
+site_branding_bg_color: default
+base_primary_color: '#c1272d'
+# No logo image: the site name is the brand (Olivero's logo file is not
+# available to a sub-theme, and no Olympic or CNOM logo may be used).
+logo:
+  use_default: false
+  path: ''

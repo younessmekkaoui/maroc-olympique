@@ -1,0 +1,25 @@
+uuid: 84e79b8c-2d54-4b3d-8372-b95c3dfebc2d
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_rank
+    - node.type.result
+_core:
+  default_config_hash: m52i5y-vsonE0oUduFOcIChcbnMci8dy60VBs0f3pec
+id: node.result.field_rank
+field_name: field_rank
+entity_type: node
+bundle: result
+label: Rang
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 1
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

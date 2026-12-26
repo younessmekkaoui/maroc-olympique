@@ -1,0 +1,31 @@
+uuid: 9f5ae2a8-1b48-4862-ba13-f32cbd7bc592
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_edition
+    - node.type.edition
+    - node.type.result
+_core:
+  default_config_hash: qUdfSyk9A-Qwh-42eqrvN1oDfQLEgRVR1pmXhfYvF_M
+id: node.result.field_edition
+field_name: field_edition
+entity_type: node
+bundle: result
+label: Édition
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      edition: edition
+    sort:
+      field: field_year
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

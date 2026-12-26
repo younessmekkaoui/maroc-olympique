@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: 8Dt5RwcCjBWPI26uQwNdylRsMslnf_lXx8DlHKso6BQ
+langcode: fr
+uuid: 658ae53a-5570-4b3b-8cd1-f1c580afde9d
+name: 'Maroc Olympique'
+mail: admin@example.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /accueil
+weight_select_max: 100
+default_langcode: fr
+mail_notification: null

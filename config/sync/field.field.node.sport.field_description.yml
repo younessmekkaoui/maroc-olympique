@@ -1,0 +1,24 @@
+uuid: 5e8cf636-6464-45a1-81c4-65df6d4a3e81
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - node.type.sport
+  module:
+    - text
+_core:
+  default_config_hash: 8xSRoHv8u4eVp97tX-nuXOdKDM-WOkUYl6BDtIIP4_c
+id: node.sport.field_description
+field_name: field_description
+entity_type: node
+bundle: sport
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

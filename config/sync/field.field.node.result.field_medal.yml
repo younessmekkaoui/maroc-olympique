@@ -1,0 +1,23 @@
+uuid: 0e01a44e-90af-42b5-9e3a-e0ff99512901
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_medal
+    - node.type.result
+  module:
+    - options
+_core:
+  default_config_hash: nKWC9ax03RYB_vZEkGaz2TVihJ4fBi9_66z-2FbLLBE
+id: node.result.field_medal
+field_name: field_medal
+entity_type: node
+bundle: result
+label: Médaille
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

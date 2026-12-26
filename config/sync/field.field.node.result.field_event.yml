@@ -1,0 +1,21 @@
+uuid: cceee3ee-5e0e-4d77-85e8-9a155b305b9a
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_event
+    - node.type.result
+_core:
+  default_config_hash: ev9-5fuHDfGTUICZ8h8BwMNU-ZcjCncwPI1FHLCUmX4
+id: node.result.field_event
+field_name: field_event
+entity_type: node
+bundle: result
+label: Épreuve
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

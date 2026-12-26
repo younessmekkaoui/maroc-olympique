@@ -1,0 +1,21 @@
+uuid: fb021b28-ff19-48fe-9cdf-c8de75e3f7d9
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_name_en
+    - node.type.sport
+_core:
+  default_config_hash: 6pFrHq2KC-S_U1exBsCGc2hzbx7ZGWP4fHAbkddcy_0
+id: node.sport.field_name_en
+field_name: field_name_en
+entity_type: node
+bundle: sport
+label: 'Nom anglais (source)'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

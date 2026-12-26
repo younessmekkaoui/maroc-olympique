@@ -1,0 +1,35 @@
+# Main navigation. Titles are English source strings, translated by the
+# .po files in translations/ (French is the site's default language).
+# "Home" comes from the standard install profile (it points to the front
+# page, which is /accueil).
+maroc_olympique.editions:
+  title: 'The Games'
+  route_name: view.mo_editions.page_1
+  menu_name: main
+  weight: 1
+maroc_olympique.medals:
+  title: 'Medal table'
+  route_name: view.mo_medals.page_1
+  menu_name: main
+  weight: 2
+maroc_olympique.athletes:
+  title: 'Athletes'
+  route_name: view.mo_athletes.page_1
+  menu_name: main
+  weight: 3
+maroc_olympique.sports:
+  title: 'Sports'
+  route_name: view.mo_sports.page_1
+  menu_name: main
+  weight: 4
+maroc_olympique.sources:
+  title: 'Sources'
+  route_name: maroc_olympique.sources
+  menu_name: main
+  weight: 5
+
+maroc_olympique.settings:
+  title: 'Maroc Olympique'
+  description: 'Countdown date and target Games.'
+  route_name: maroc_olympique.settings
+  parent: system.admin_config_system

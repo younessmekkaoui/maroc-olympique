@@ -1,0 +1,57 @@
+# Results: one node per athlete x event x edition. Imported last because
+# they reference athletes, editions and sports.
+id: mo_result
+label: 'Maroc Olympique : résultats'
+migration_tags:
+  - maroc_olympique
+source:
+  plugin: csv
+  path: 'mo-data://clean/results.csv'
+  ids: [result_id]
+process:
+  type:
+    plugin: default_value
+    default_value: result
+  langcode:
+    plugin: default_value
+    default_value: fr
+  title: title
+  field_athlete:
+    plugin: migration_lookup
+    migration: mo_athlete
+    source: athlete_id
+    no_stub: true
+  field_edition:
+    plugin: migration_lookup
+    migration: mo_edition
+    source: edition_id
+    no_stub: true
+  field_sport:
+    plugin: migration_lookup
+    migration: mo_sport
+    source: sport_id
+    no_stub: true
+  field_event: event
+  # Kaggle has no rank for non-medallists: leave the field empty.
+  field_rank:
+    plugin: skip_on_empty
+    method: process
+    source: rank
+  # Empty medal = no medal.
+  field_medal:
+    plugin: skip_on_empty
+    method: process
+    source: medal
+  status:
+    plugin: default_value
+    default_value: 1
+  uid:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: 'entity:node'
+migration_dependencies:
+  required:
+    - mo_athlete
+    - mo_edition
+    - mo_sport
