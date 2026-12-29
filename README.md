@@ -1,5 +1,7 @@
 # Maroc Olympique
 
+![CI](https://github.com/younessmekkaoui/maroc-olympique/actions/workflows/ci.yml/badge.svg)
+
 Site Drupal 11 bilingue (français / arabe) qui présente l'histoire olympique du Maroc : toutes les éditions des Jeux auxquelles le Maroc a participé, ses athlètes, ses sports, ses épreuves, ses résultats et ses médailles.
 
 > **Projet personnel — non affilié au Comité National Olympique Marocain.**
@@ -79,7 +81,7 @@ Le script :
 - garde les lignes `NOC == "MAR"` (Jeux d'été et d'hiver) ;
 - ajoute Tokyo 2020 et Paris 2024 depuis `data/manual/2020_2024.csv`, saisi à la main d'après Wikipédia. Les lignes à vérifier ont `todo_verify=1` et une note ;
 - produit `data/clean/sports.csv`, `editions.csv`, `athletes.csv` et `results.csv`, avec des identifiants stables (`1984-ete`, `K12345` pour un athlète Kaggle, `W0001` pour un athlète ajouté depuis Wikipédia) ;
-- affiche un résumé (éditions, athlètes, résultats, médailles par édition) et **compare les médailles au tableau Wikipédia** (8 or, 5 argent, 13 bronze en 2024). Il s'arrête avec le code 1 s'il trouve un écart.
+- affiche un résumé (éditions, athlètes, résultats, médailles par édition) et **compare les médailles au tableau Wikipédia** (26 médailles au total de 1960 à 2024 : 8 or, 5 argent, 13 bronze). Il s'arrête avec le code 1 s'il trouve un écart.
 
 Règles appliquées :
 
